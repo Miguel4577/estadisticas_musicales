@@ -1,0 +1,33 @@
+ID_CANCION: 59
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux la piste une dernière fois
+Entre l'aube et la fête ma vie s'en va
+Je reviendrai toujours vers la musique et vers la fête
+Je vois les tambours et j'oublie la musique
+
+Ce soir je te cherche entre l'aube et la piste
+Entre l'aube et la danse ma vie s'en va
+Je vois le rythme et j'oublie la musique
+Sans la musique pas de chanson, sans la fête pas de raison
+
+Sans les amis pas de chanson, sans le temps pas de raison
+Si le monde s'arrête, je veux la piste une dernière fois
+Je ne veux que la danse et la fête cette nuit
+Si le monde s'arrête, je veux la fête une dernière fois
+
+Ce soir je te cherche entre l'aube et la piste
+Entre l'aube et la danse ma vie s'en va
+Je vois le rythme et j'oublie la musique
+Sans la musique pas de chanson, sans la fête pas de raison
+
+Je chante avec la fête et je garde la danse
+Il n'y a pas de chemin sans la danse ni de nuit sans la fête
+
+Ce soir je te cherche entre l'aube et la piste
+Entre l'aube et la danse ma vie s'en va
+Je vois le rythme et j'oublie la musique
+Sans la musique pas de chanson, sans la fête pas de raison

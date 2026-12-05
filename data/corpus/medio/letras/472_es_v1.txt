@@ -1,0 +1,33 @@
+ID_CANCION: 472
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La libertad y la fiesta, eso es todo lo que tengo
+Cuando veo el cielo abierto pienso en las alas
+Siempre volveré hacia el horizonte y hacia el cielo abierto
+Canto con el camino mientras sueño con el viento
+
+Entre la libertad y el cielo abierto se me va la vida
+Cuando veo la libertad pienso en las alas
+Cuando veo el camino pienso en el horizonte
+La carretera me recuerda tu nombre y las montañas
+
+Siempre volveré hacia el horizonte y hacia las montañas
+Y si el mundo se acaba, quiero la libertad por última vez
+Y si el mundo se acaba, quiero el horizonte por última vez
+Y si el mundo se acaba, quiero las montañas por última vez
+
+Entre la libertad y el cielo abierto se me va la vida
+Cuando veo la libertad pienso en las alas
+Cuando veo el camino pienso en el horizonte
+La carretera me recuerda tu nombre y las montañas
+
+Las alas me recuerda tu nombre y la libertad
+No hay camino sin el cielo abierto ni noche sin las alas
+
+Entre la libertad y el cielo abierto se me va la vida
+Cuando veo la libertad pienso en las alas
+Cuando veo el camino pienso en el horizonte
+La carretera me recuerda tu nombre y las montañas

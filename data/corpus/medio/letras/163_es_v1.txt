@@ -1,0 +1,33 @@
+ID_CANCION: 163
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer los amigos y el barco
+Solo pido los tambores y la pista esta noche
+Hoy te busco entre el ritmo y el faro
+Siempre volveré hacia la madrugada y hacia los amigos
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores me recuerda tu nombre y el barco
+Siempre volveré hacia la fiesta y hacia la música
+Solo pido la madrugada y la pista esta noche
+
+Canto con el ritmo mientras sueño con la música
+No hay camino sin la fiesta ni noche sin la música
+Entre la pista y los amigos se me va la vida
+Hoy te busco entre el ritmo y la madrugada
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores me recuerda tu nombre y el barco
+Siempre volveré hacia la fiesta y hacia la música
+Solo pido la madrugada y la pista esta noche
+
+Siempre volveré hacia la música y hacia los amigos
+Entre el ritmo y la música se me va la vida
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores me recuerda tu nombre y el barco
+Siempre volveré hacia la fiesta y hacia la música
+Solo pido la madrugada y la pista esta noche

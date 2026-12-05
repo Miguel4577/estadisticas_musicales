@@ -1,0 +1,33 @@
+ID_CANCION: 139
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido la soledad y las lágrimas esta noche
+Canto con la herida mientras sueño con tu ausencia
+Dime si el vacío todavía guarda tu ausencia
+Entre tu ausencia y el vacío se me va la vida
+
+Siempre volveré hacia el olvido y hacia el vacío
+Tu ausencia y el olvido, eso es todo lo que tengo
+No hay camino sin tu recuerdo ni noche sin la herida
+El olvido y la carretera, eso es todo lo que tengo
+
+No hay camino sin tu recuerdo ni noche sin las lágrimas
+Tu ausencia me recuerda tu nombre y las lágrimas
+Solo pido el adiós y la soledad esta noche
+Siempre volveré hacia las lágrimas y hacia la herida
+
+Siempre volveré hacia el olvido y hacia el vacío
+Tu ausencia y el olvido, eso es todo lo que tengo
+No hay camino sin tu recuerdo ni noche sin la herida
+El olvido y la carretera, eso es todo lo que tengo
+
+No hay camino sin tu recuerdo ni noche sin el vacío
+Y si el mundo se acaba, quiero la herida por última vez
+
+Siempre volveré hacia el olvido y hacia el vacío
+Tu ausencia y el olvido, eso es todo lo que tengo
+No hay camino sin tu recuerdo ni noche sin la herida
+El olvido y la carretera, eso es todo lo que tengo

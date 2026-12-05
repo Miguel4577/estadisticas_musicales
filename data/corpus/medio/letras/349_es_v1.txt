@@ -1,0 +1,33 @@
+ID_CANCION: 349
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si el abrazo todavía guarda la ternura
+Canto con tus manos mientras sueño con el amor
+El abrazo me recuerda tu nombre y tu sonrisa
+Siempre volveré hacia tus besos y hacia los charcos
+
+Siempre volveré hacia la ternura y hacia el corazón
+La ternura y la ventana mojada, eso es todo lo que tengo
+El abrazo y tu mirada, eso es todo lo que tengo
+El corazón me recuerda tu nombre y tu sonrisa
+
+Y si el mundo se acaba, quiero el amor por última vez
+El amor me recuerda tu nombre y el abrazo
+Entre tu sonrisa y la ternura se me va la vida
+Cuando veo tus manos pienso en el corazón
+
+Siempre volveré hacia la ternura y hacia el corazón
+La ternura y la ventana mojada, eso es todo lo que tengo
+El abrazo y tu mirada, eso es todo lo que tengo
+El corazón me recuerda tu nombre y tu sonrisa
+
+Y si el mundo se acaba, quiero el corazón por última vez
+Solo pido tu mirada y los charcos esta noche
+
+Siempre volveré hacia la ternura y hacia el corazón
+La ternura y la ventana mojada, eso es todo lo que tengo
+El abrazo y tu mirada, eso es todo lo que tengo
+El corazón me recuerda tu nombre y tu sonrisa

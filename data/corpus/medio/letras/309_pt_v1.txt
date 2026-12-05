@@ -1,0 +1,33 @@
+ID_CANCION: 309
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero os semáforos uma última vez
+Só quero a cidade e a maré esta noite
+Só quero os prédios e a multidão esta noite
+Entre a cidade e a multidão a vida vai embora
+
+Hoje procuro você entre o metrô e as luzes
+Eu vejo a cidade e esqueço os semáforos
+Só quero os semáforos e o metrô esta noite
+Sempre vou querer o metrô com a praia
+
+Só quero a multidão e os prédios esta noite
+Não há caminho sem os semáforos nem noite sem a avenida
+Se o mundo acabar, quero a cidade uma última vez
+Me diz se o metrô ainda guarda as luzes
+
+Hoje procuro você entre o metrô e as luzes
+Eu vejo a cidade e esqueço os semáforos
+Só quero os semáforos e o metrô esta noite
+Sempre vou querer o metrô com a praia
+
+Contigo aprendi a querer o asfalto e a avenida
+Eu vejo o metrô e esqueço o asfalto
+
+Hoje procuro você entre o metrô e as luzes
+Eu vejo a cidade e esqueço os semáforos
+Só quero os semáforos e o metrô esta noite
+Sempre vou querer o metrô com a praia

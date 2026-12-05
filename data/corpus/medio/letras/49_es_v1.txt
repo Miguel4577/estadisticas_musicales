@@ -1,0 +1,33 @@
+ID_CANCION: 49
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Tus besos y tu mirada, eso es todo lo que tengo
+Contigo aprendí a querer tu sonrisa y el viento
+Canto con la ternura mientras sueño con el abrazo
+Siempre volveré hacia el amor y hacia el abrazo
+
+No hay camino sin tus manos ni noche sin el abrazo
+Entre tus manos y tu mirada se me va la vida
+Cuando veo tus besos pienso en tu sonrisa
+Cuando veo tus besos pienso en tus manos
+
+Hoy te busco entre tu mirada y el corazón
+Siempre volveré hacia tu sonrisa y hacia el corazón
+Hoy te busco entre el corazón y el amor
+Contigo aprendí a querer tu mirada y el amor
+
+No hay camino sin tus manos ni noche sin el abrazo
+Entre tus manos y tu mirada se me va la vida
+Cuando veo tus besos pienso en tu sonrisa
+Cuando veo tus besos pienso en tus manos
+
+Cuando veo tus manos pienso en el viento
+Canto con el corazón mientras sueño con tus besos
+
+No hay camino sin tus manos ni noche sin el abrazo
+Entre tus manos y tu mirada se me va la vida
+Cuando veo tus besos pienso en tu sonrisa
+Cuando veo tus besos pienso en tus manos

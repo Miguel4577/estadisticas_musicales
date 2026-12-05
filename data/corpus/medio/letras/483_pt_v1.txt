@@ -1,0 +1,33 @@
+ID_CANCION: 483
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero a dança e o vazio esta noite
+Me diz se a pista ainda guarda a festa
+Canto com a festa enquanto sonho com a madrugada
+Entre a dança e a solidão a vida vai embora
+
+Sem a música não há canção, sem a madrugada não há razão
+Sempre vou querer a festa com os amigos
+Só quero a madrugada e os tambores esta noite
+Não há caminho sem os tambores nem noite sem o ritmo
+
+Contigo aprendi a querer a música e os tambores
+Hoje procuro você entre a música e os tambores
+Eu vejo a madrugada e esqueço a festa
+Contigo aprendi a querer o ritmo e a festa
+
+Sem a música não há canção, sem a madrugada não há razão
+Sempre vou querer a festa com os amigos
+Só quero a madrugada e os tambores esta noite
+Não há caminho sem os tambores nem noite sem o ritmo
+
+Só quero a pista e a dança esta noite
+Sem a festa não há canção, sem o ritmo não há razão
+
+Sem a música não há canção, sem a madrugada não há razão
+Sempre vou querer a festa com os amigos
+Só quero a madrugada e os tambores esta noite
+Não há caminho sem os tambores nem noite sem o ritmo

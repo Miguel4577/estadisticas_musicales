@@ -1,0 +1,33 @@
+ID_CANCION: 50
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Tell me if the wings still keeps freedom
+Tell me if the horizon still keeps the open sky
+The road and the mountains, that's all I have
+Tell me if the open sky still keeps time
+
+I only ask for the wind and the wings tonight
+If the world ends, let it be with the horizon one last time
+Between the road and the open sky my life slips away
+If the world ends, let it be with the open sky one last time
+
+Between the road and the horizon my life slips away
+You taught me to love the wind and the years gone by
+Tonight I'm looking for you between the horizon and the wings
+The wind and the open sky, that's all I have
+
+I only ask for the wind and the wings tonight
+If the world ends, let it be with the horizon one last time
+Between the road and the open sky my life slips away
+If the world ends, let it be with the open sky one last time
+
+Freedom reminds me of your name and the mountains
+If the world ends, let it be with the horizon one last time
+
+I only ask for the wind and the wings tonight
+If the world ends, let it be with the horizon one last time
+Between the road and the open sky my life slips away
+If the world ends, let it be with the open sky one last time

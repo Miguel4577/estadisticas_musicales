@@ -1,0 +1,33 @@
+ID_CANCION: 56
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers la solitude et vers la promesse brisée
+Il n'y a pas de chemin sans ton souvenir ni de nuit sans le ciel ouvert
+Le vide et la promesse brisée, c'est tout ce que j'ai
+Je reviendrai toujours vers la promesse brisée et vers la solitude
+
+Entre la promesse brisée et la solitude ma vie s'en va
+Sans ton absence pas de chanson, sans la blessure pas de raison
+Je vois les larmes et j'oublie la solitude
+Je chante avec ton souvenir et je garde la blessure
+
+La promesse brisée et la blessure, c'est tout ce que j'ai
+Je chante avec l'adieu et je garde ton absence
+Sans le vide pas de chanson, sans ton souvenir pas de raison
+Sans la blessure pas de chanson, sans ton absence pas de raison
+
+Entre la promesse brisée et la solitude ma vie s'en va
+Sans ton absence pas de chanson, sans la blessure pas de raison
+Je vois les larmes et j'oublie la solitude
+Je chante avec ton souvenir et je garde la blessure
+
+Je ne veux que ton absence et la liberté cette nuit
+Ce soir je te cherche entre ton absence et l'adieu
+
+Entre la promesse brisée et la solitude ma vie s'en va
+Sans ton absence pas de chanson, sans la blessure pas de raison
+Je vois les larmes et j'oublie la solitude
+Je chante avec ton souvenir et je garde la blessure

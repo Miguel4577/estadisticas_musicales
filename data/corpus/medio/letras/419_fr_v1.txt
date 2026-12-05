@@ -1,0 +1,33 @@
+ID_CANCION: 419
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La fenêtre mouillée et les flaques, c'est tout ce que j'ai
+Je ne veux que la pluie et le parapluie cette nuit
+Je vois la pluie et j'oublie le tonnerre
+Sans la pluie pas de chanson, sans le parapluie pas de raison
+
+Les nuages et l'orage, c'est tout ce que j'ai
+Entre les flaques et l'orage ma vie s'en va
+Le tonnerre et la pluie, c'est tout ce que j'ai
+Je ne veux que les nuages et les gouttes cette nuit
+
+Je ne veux que la pluie et le tonnerre cette nuit
+Dis-moi si les gouttes garde encore la marée
+Je reviendrai toujours vers les flaques et vers l'orage
+Je chante avec la fenêtre mouillée et je garde le sable
+
+Les nuages et l'orage, c'est tout ce que j'ai
+Entre les flaques et l'orage ma vie s'en va
+Le tonnerre et la pluie, c'est tout ce que j'ai
+Je ne veux que les nuages et les gouttes cette nuit
+
+Dis-moi si l'orage garde encore la pluie
+Je vois les nuages et j'oublie l'orage
+
+Les nuages et l'orage, c'est tout ce que j'ai
+Entre les flaques et l'orage ma vie s'en va
+Le tonnerre et la pluie, c'est tout ce que j'ai
+Je ne veux que les nuages et les gouttes cette nuit

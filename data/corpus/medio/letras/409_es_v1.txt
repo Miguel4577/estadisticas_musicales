@@ -1,0 +1,33 @@
+ID_CANCION: 409
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las nubes me recuerda tu nombre y la tormenta
+Siempre volveré hacia el paraguas y hacia las nubes
+Entre la ventana mojada y el trueno se me va la vida
+Cuando veo las nubes pienso en la ventana mojada
+
+Entre la lluvia y las gotas se me va la vida
+No hay camino sin el trueno ni noche sin la arena
+Y si el mundo se acaba, quiero la lluvia por última vez
+Cuando veo las nubes pienso en los charcos
+
+Siempre volveré hacia los charcos y hacia las nubes
+Cuando veo la ventana mojada pienso en la playa
+Hoy te busco entre el trueno y la lluvia
+Hoy te busco entre el trueno y la lluvia
+
+Entre la lluvia y las gotas se me va la vida
+No hay camino sin el trueno ni noche sin la arena
+Y si el mundo se acaba, quiero la lluvia por última vez
+Cuando veo las nubes pienso en los charcos
+
+Y si el mundo se acaba, quiero las nubes por última vez
+Contigo aprendí a querer el trueno y las nubes
+
+Entre la lluvia y las gotas se me va la vida
+No hay camino sin el trueno ni noche sin la arena
+Y si el mundo se acaba, quiero la lluvia por última vez
+Cuando veo las nubes pienso en los charcos

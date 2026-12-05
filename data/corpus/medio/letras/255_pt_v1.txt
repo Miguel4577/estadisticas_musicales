@@ -1,0 +1,33 @@
+ID_CANCION: 255
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer o vazio com tua ausência
+Sempre vou querer o vazio com tua lembrança
+Se o mundo acabar, quero o vazio uma última vez
+Sempre vou querer a promessa quebrada com o vazio
+
+O adeus e a cidade, é tudo o que eu tenho
+Não há caminho sem tua lembrança nem noite sem os prédios
+Eu vejo a ferida e esqueço a avenida
+Canto com tua ausência enquanto sonho com os semáforos
+
+Tua lembrança e a solidão, é tudo o que eu tenho
+Contigo aprendi a querer tua lembrança e a solidão
+Se o mundo acabar, quero tua ausência uma última vez
+Canto com a promessa quebrada enquanto sonho com a multidão
+
+O adeus e a cidade, é tudo o que eu tenho
+Não há caminho sem tua lembrança nem noite sem os prédios
+Eu vejo a ferida e esqueço a avenida
+Canto com tua ausência enquanto sonho com os semáforos
+
+Sem tua ausência não há canção, sem a solidão não há razão
+Canto com a ferida enquanto sonho com tua lembrança
+
+O adeus e a cidade, é tudo o que eu tenho
+Não há caminho sem tua lembrança nem noite sem os prédios
+Eu vejo a ferida e esqueço a avenida
+Canto com tua ausência enquanto sonho com os semáforos

@@ -1,0 +1,33 @@
+ID_CANCION: 400
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que le ciel ouvert et le vent cette nuit
+Il n'y a pas de chemin sans la route ni de nuit sans le vent
+Ce soir je te cherche entre le vent et l'asphalte
+Sans la route pas de chanson, sans le vent pas de raison
+
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je vois le ciel ouvert et j'oublie le chemin
+Entre le ciel ouvert et le métro ma vie s'en va
+
+Je ne veux que l'horizon et le ciel ouvert cette nuit
+Sans le ciel ouvert pas de chanson, sans la route pas de raison
+Je ne veux que la route et le vent cette nuit
+Sans les ailes pas de chanson, sans le vent pas de raison
+
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je vois le ciel ouvert et j'oublie le chemin
+Entre le ciel ouvert et le métro ma vie s'en va
+
+Sans la route pas de chanson, sans les ailes pas de raison
+Je vois le vent et j'oublie l'horizon
+
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je reviendrai toujours vers l'horizon et vers le chemin
+Je vois le ciel ouvert et j'oublie le chemin
+Entre le ciel ouvert et le métro ma vie s'en va

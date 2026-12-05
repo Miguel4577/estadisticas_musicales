@@ -1,0 +1,33 @@
+ID_CANCION: 350
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre los semáforos y los edificios se me va la vida
+El metro me recuerda tu nombre y la multitud
+Cuando veo la ciudad pienso en la avenida
+Cuando veo los edificios pienso en los semáforos
+
+La ciudad me recuerda tu nombre y el metro
+Entre el metro y las luces se me va la vida
+Entre los edificios y la multitud se me va la vida
+Siempre volveré hacia los edificios y hacia el asfalto
+
+Dime si los semáforos todavía guarda la multitud
+Dime si el asfalto todavía guarda los edificios
+Cuando veo la avenida pienso en las luces
+Solo pido la multitud y los semáforos esta noche
+
+La ciudad me recuerda tu nombre y el metro
+Entre el metro y las luces se me va la vida
+Entre los edificios y la multitud se me va la vida
+Siempre volveré hacia los edificios y hacia el asfalto
+
+Y si el mundo se acaba, quiero las luces por última vez
+Contigo aprendí a querer los semáforos y los edificios
+
+La ciudad me recuerda tu nombre y el metro
+Entre el metro y las luces se me va la vida
+Entre los edificios y la multitud se me va la vida
+Siempre volveré hacia los edificios y hacia el asfalto

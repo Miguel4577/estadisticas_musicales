@@ -1,0 +1,33 @@
+ID_CANCION: 529
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a praia nem noite sem o mar
+Contigo aprendi a querer o barco e as ondas
+Entre o farol e a maré a vida vai embora
+Entre as ondas e a areia a vida vai embora
+
+Canto com as gaivotas enquanto sonho com o mar
+Entre as ondas e a praia a vida vai embora
+As ondas e as gaivotas, é tudo o que eu tenho
+Sempre vou querer a areia com a maré
+
+Se o mundo acabar, quero a areia uma última vez
+Hoje procuro você entre as gaivotas e a areia
+Só quero o farol e o amor esta noite
+Contigo aprendi a querer o barco e a praia
+
+Canto com as gaivotas enquanto sonho com o mar
+Entre as ondas e a praia a vida vai embora
+As ondas e as gaivotas, é tudo o que eu tenho
+Sempre vou querer a areia com a maré
+
+Hoje procuro você entre a maré e a areia
+Contigo aprendi a querer o barco e as ondas
+
+Canto com as gaivotas enquanto sonho com o mar
+Entre as ondas e a praia a vida vai embora
+As ondas e as gaivotas, é tudo o que eu tenho
+Sempre vou querer a areia com a maré

@@ -1,0 +1,33 @@
+ID_CANCION: 172
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero o mar e o barco esta noite
+Canto com o barco enquanto sonho com as gaivotas
+Sempre vou querer a maré com tuas mãos
+Sempre vou querer a praia com o farol
+
+Sem a praia não há canção, sem o mar não há razão
+Sem as gaivotas não há canção, sem a areia não há razão
+O barco e a areia, é tudo o que eu tenho
+Contigo aprendi a querer a praia e a maré
+
+Canto com o mar enquanto sonho com a areia
+Contigo aprendi a querer a maré e o amor
+Contigo aprendi a querer o farol e o barco
+Se o mundo acabar, quero a areia uma última vez
+
+Sem a praia não há canção, sem o mar não há razão
+Sem as gaivotas não há canção, sem a areia não há razão
+O barco e a areia, é tudo o que eu tenho
+Contigo aprendi a querer a praia e a maré
+
+Eu vejo o barco e esqueço a areia
+Canto com o mar enquanto sonho com a praia
+
+Sem a praia não há canção, sem o mar não há razão
+Sem as gaivotas não há canção, sem a areia não há razão
+O barco e a areia, é tudo o que eu tenho
+Contigo aprendi a querer a praia e a maré

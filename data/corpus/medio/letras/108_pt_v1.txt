@@ -1,0 +1,33 @@
+ID_CANCION: 108
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem as montanhas nem noite sem o horizonte
+Sem o vento não há canção, sem o caminho não há razão
+Me diz se as asas ainda guarda as montanhas
+Só quero o caminho e a estrada esta noite
+
+Me diz se o céu aberto ainda guarda a estrada
+Sem as asas não há canção, sem a estrada não há razão
+Eu vejo as asas e esqueço a estrada
+Me diz se as asas ainda guarda a liberdade
+
+Se o mundo acabar, quero as montanhas uma última vez
+Entre o vento e a liberdade a vida vai embora
+Sempre vou querer o céu aberto com as montanhas
+Canto com o horizonte enquanto sonho com o céu aberto
+
+Me diz se o céu aberto ainda guarda a estrada
+Sem as asas não há canção, sem a estrada não há razão
+Eu vejo as asas e esqueço a estrada
+Me diz se as asas ainda guarda a liberdade
+
+Só quero a liberdade e o vento esta noite
+Contigo aprendi a querer o vento e os semáforos
+
+Me diz se o céu aberto ainda guarda a estrada
+Sem as asas não há canção, sem a estrada não há razão
+Eu vejo as asas e esqueço a estrada
+Me diz se as asas ainda guarda a liberdade

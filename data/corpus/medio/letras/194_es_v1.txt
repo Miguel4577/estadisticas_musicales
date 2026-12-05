@@ -1,0 +1,33 @@
+ID_CANCION: 194
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si los semáforos todavía guarda la avenida
+Contigo aprendí a querer la multitud y la avenida
+No hay camino sin el asfalto ni noche sin las luces
+Siempre volveré hacia los edificios y hacia la multitud
+
+No hay camino sin las luces ni noche sin el metro
+Cuando veo las luces pienso en los semáforos
+Las luces y la vieja casa, eso es todo lo que tengo
+Entre las luces y el ayer se me va la vida
+
+Entre los semáforos y la ciudad se me va la vida
+Canto con la multitud mientras sueño con la infancia
+Cuando veo el metro pienso en las luces
+Siempre volveré hacia el metro y hacia los años idos
+
+No hay camino sin las luces ni noche sin el metro
+Cuando veo las luces pienso en los semáforos
+Las luces y la vieja casa, eso es todo lo que tengo
+Entre las luces y el ayer se me va la vida
+
+Canto con la ciudad mientras sueño con los edificios
+Contigo aprendí a querer la multitud y los años idos
+
+No hay camino sin las luces ni noche sin el metro
+Cuando veo las luces pienso en los semáforos
+Las luces y la vieja casa, eso es todo lo que tengo
+Entre las luces y el ayer se me va la vida

@@ -1,0 +1,33 @@
+ID_CANCION: 181
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que le temps et les années passées cette nuit
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans le village
+Il n'y a pas de chemin sans les vieilles photos ni de nuit sans l'adieu
+Ce soir je te cherche entre les années passées et l'enfance
+
+Je vois les vieilles photos et j'oublie la solitude
+Ce soir je te cherche entre les années passées et la promesse brisée
+Si le monde s'arrête, je veux les années passées une dernière fois
+Je vois les années passées et j'oublie l'enfance
+
+Si le monde s'arrête, je veux le village une dernière fois
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans les vieilles photos
+Ce soir je te cherche entre l'enfance et le temps
+Il n'y a pas de chemin sans les années passées ni de nuit sans le village
+
+Je vois les vieilles photos et j'oublie la solitude
+Ce soir je te cherche entre les années passées et la promesse brisée
+Si le monde s'arrête, je veux les années passées une dernière fois
+Je vois les années passées et j'oublie l'enfance
+
+Je ne veux que la vieille maison et les années passées cette nuit
+Je vois les années passées et j'oublie le temps
+
+Je vois les vieilles photos et j'oublie la solitude
+Ce soir je te cherche entre les années passées et la promesse brisée
+Si le monde s'arrête, je veux les années passées une dernière fois
+Je vois les années passées et j'oublie l'enfance

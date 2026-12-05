@@ -1,0 +1,33 @@
+ID_CANCION: 143
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se o horizonte ainda guarda a liberdade
+Hoje procuro você entre o vento e o caminho
+Só quero a liberdade e o vento esta noite
+Entre o horizonte e o céu aberto a vida vai embora
+
+Se o mundo acabar, quero a liberdade uma última vez
+As asas e as montanhas, é tudo o que eu tenho
+Se o mundo acabar, quero o horizonte uma última vez
+Canto com o céu aberto enquanto sonho com o horizonte
+
+Sem o caminho não há canção, sem o céu aberto não há razão
+Não há caminho sem as montanhas nem noite sem o céu aberto
+Só quero o caminho e as ondas esta noite
+Não há caminho sem as montanhas nem noite sem o mar
+
+Se o mundo acabar, quero a liberdade uma última vez
+As asas e as montanhas, é tudo o que eu tenho
+Se o mundo acabar, quero o horizonte uma última vez
+Canto com o céu aberto enquanto sonho com o horizonte
+
+Sem as asas não há canção, sem a liberdade não há razão
+Sem as montanhas não há canção, sem o vento não há razão
+
+Se o mundo acabar, quero a liberdade uma última vez
+As asas e as montanhas, é tudo o que eu tenho
+Se o mundo acabar, quero o horizonte uma última vez
+Canto com o céu aberto enquanto sonho com o horizonte

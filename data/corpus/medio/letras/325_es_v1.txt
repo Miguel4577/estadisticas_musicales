@@ -1,0 +1,33 @@
+ID_CANCION: 325
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si la ternura todavía guarda tus manos
+Canto con tus manos mientras sueño con tu recuerdo
+Hoy te busco entre el corazón y el amor
+El corazón y el adiós, eso es todo lo que tengo
+
+Entre el corazón y tus besos se me va la vida
+Tus besos me recuerda tu nombre y el amor
+Hoy te busco entre el corazón y tu sonrisa
+Cuando veo tu mirada pienso en el abrazo
+
+Contigo aprendí a querer el corazón y tu mirada
+Canto con tus besos mientras sueño con tu mirada
+Solo pido el amor y tus manos esta noche
+Y si el mundo se acaba, quiero tus besos por última vez
+
+Entre el corazón y tus besos se me va la vida
+Tus besos me recuerda tu nombre y el amor
+Hoy te busco entre el corazón y tu sonrisa
+Cuando veo tu mirada pienso en el abrazo
+
+No hay camino sin tus besos ni noche sin el abrazo
+Solo pido tu sonrisa y tu mirada esta noche
+
+Entre el corazón y tus besos se me va la vida
+Tus besos me recuerda tu nombre y el amor
+Hoy te busco entre el corazón y tu sonrisa
+Cuando veo tu mirada pienso en el abrazo

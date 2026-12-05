@@ -1,0 +1,33 @@
+ID_CANCION: 22
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo a avenida e esqueço o asfalto
+Contigo aprendi a querer a multidão e as luzes
+Se o mundo acabar, quero os prédios uma última vez
+Não há caminho sem a multidão nem noite sem a avenida
+
+Sem a cidade não há canção, sem as luzes não há razão
+Só quero o asfalto e a cidade esta noite
+Só quero o asfalto e a avenida esta noite
+Entre a cidade e o asfalto a vida vai embora
+
+Entre a cidade e a avenida a vida vai embora
+Os prédios e as luzes, é tudo o que eu tenho
+Eu vejo os semáforos e esqueço a multidão
+Só quero as luzes e os prédios esta noite
+
+Sem a cidade não há canção, sem as luzes não há razão
+Só quero o asfalto e a cidade esta noite
+Só quero o asfalto e a avenida esta noite
+Entre a cidade e o asfalto a vida vai embora
+
+Sempre vou querer o asfalto com o coração
+Me diz se os semáforos ainda guarda a ternura
+
+Sem a cidade não há canção, sem as luzes não há razão
+Só quero o asfalto e a cidade esta noite
+Só quero o asfalto e a avenida esta noite
+Entre a cidade e o asfalto a vida vai embora

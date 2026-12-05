@@ -1,0 +1,33 @@
+ID_CANCION: 128
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+No hay camino sin la libertad ni noche sin tu ausencia
+Dime si las montañas todavía guarda el viento
+Hoy te busco entre el cielo abierto y el olvido
+El camino y las montañas, eso es todo lo que tengo
+
+Contigo aprendí a querer la carretera y el camino
+Cuando veo la carretera pienso en el horizonte
+Solo pido el viento y las montañas esta noche
+Dime si el viento todavía guarda la libertad
+
+Cuando veo el camino pienso en la herida
+Dime si las montañas todavía guarda las alas
+Las alas y el camino, eso es todo lo que tengo
+Entre el cielo abierto y las lágrimas se me va la vida
+
+Contigo aprendí a querer la carretera y el camino
+Cuando veo la carretera pienso en el horizonte
+Solo pido el viento y las montañas esta noche
+Dime si el viento todavía guarda la libertad
+
+Y si el mundo se acaba, quiero las montañas por última vez
+Entre el horizonte y el camino se me va la vida
+
+Contigo aprendí a querer la carretera y el camino
+Cuando veo la carretera pienso en el horizonte
+Solo pido el viento y las montañas esta noche
+Dime si el viento todavía guarda la libertad

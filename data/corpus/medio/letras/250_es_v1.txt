@@ -1,0 +1,33 @@
+ID_CANCION: 250
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero tu ausencia por última vez
+Solo pido el adiós y tu recuerdo esta noche
+La soledad me recuerda tu nombre y la herida
+Entre tu ausencia y el adiós se me va la vida
+
+Hoy te busco entre tu ausencia y la herida
+Entre el olvido y el adiós se me va la vida
+Entre tu ausencia y el vacío se me va la vida
+Cuando veo el vacío pienso en tu recuerdo
+
+Contigo aprendí a querer el vacío y la herida
+Siempre volveré hacia el adiós y hacia la herida
+La soledad y tu ausencia, eso es todo lo que tengo
+Las lágrimas y el vacío, eso es todo lo que tengo
+
+Hoy te busco entre tu ausencia y la herida
+Entre el olvido y el adiós se me va la vida
+Entre tu ausencia y el vacío se me va la vida
+Cuando veo el vacío pienso en tu recuerdo
+
+Siempre volveré hacia tu recuerdo y hacia la herida
+Siempre volveré hacia el vacío y hacia la herida
+
+Hoy te busco entre tu ausencia y la herida
+Entre el olvido y el adiós se me va la vida
+Entre tu ausencia y el vacío se me va la vida
+Cuando veo el vacío pienso en tu recuerdo

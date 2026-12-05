@@ -1,0 +1,33 @@
+ID_CANCION: 505
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si la abuela todavía guarda los años idos
+Siempre volveré hacia el ayer y hacia la infancia
+Contigo aprendí a querer las fotos viejas y la abuela
+Siempre volveré hacia el pueblo y hacia la infancia
+
+Cuando veo la infancia pienso en el tiempo
+Dime si el tiempo todavía guarda el ayer
+Cuando veo las fotos viejas pienso en la infancia
+Y si el mundo se acaba, quiero el tiempo por última vez
+
+Canto con la vieja casa mientras sueño con el abrazo
+Cuando veo el tiempo pienso en la infancia
+Canto con la infancia mientras sueño con las fotos viejas
+Y si el mundo se acaba, quiero el pueblo por última vez
+
+Cuando veo la infancia pienso en el tiempo
+Dime si el tiempo todavía guarda el ayer
+Cuando veo las fotos viejas pienso en la infancia
+Y si el mundo se acaba, quiero el tiempo por última vez
+
+Dime si la abuela todavía guarda las fotos viejas
+Siempre volveré hacia el tiempo y hacia la infancia
+
+Cuando veo la infancia pienso en el tiempo
+Dime si el tiempo todavía guarda el ayer
+Cuando veo las fotos viejas pienso en la infancia
+Y si el mundo se acaba, quiero el tiempo por última vez

@@ -1,0 +1,33 @@
+ID_CANCION: 345
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre las montañas y las alas se me va la vida
+Dime si el horizonte todavía guarda la carretera
+Canto con el cielo abierto mientras sueño con las montañas
+Y si el mundo se acaba, quiero las alas por última vez
+
+Las alas me recuerda tu nombre y el viento
+Dime si las montañas todavía guarda el camino
+Contigo aprendí a querer el camino y el cielo abierto
+Siempre volveré hacia las montañas y hacia el cielo abierto
+
+No hay camino sin el horizonte ni noche sin la libertad
+Entre el cielo abierto y la carretera se me va la vida
+Las alas y el camino, eso es todo lo que tengo
+El camino y la carretera, eso es todo lo que tengo
+
+Las alas me recuerda tu nombre y el viento
+Dime si las montañas todavía guarda el camino
+Contigo aprendí a querer el camino y el cielo abierto
+Siempre volveré hacia las montañas y hacia el cielo abierto
+
+El camino y la libertad, eso es todo lo que tengo
+Solo pido el camino y los semáforos esta noche
+
+Las alas me recuerda tu nombre y el viento
+Dime si las montañas todavía guarda el camino
+Contigo aprendí a querer el camino y el cielo abierto
+Siempre volveré hacia las montañas y hacia el cielo abierto

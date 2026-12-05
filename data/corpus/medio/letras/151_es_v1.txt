@@ -1,0 +1,33 @@
+ID_CANCION: 151
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La madrugada y la fiesta, eso es todo lo que tengo
+La fiesta me recuerda tu nombre y el baile
+Y si el mundo se acaba, quiero el baile por última vez
+Contigo aprendí a querer el baile y la música
+
+Dime si los amigos todavía guarda el baile
+Hoy te busco entre el baile y las lágrimas
+Solo pido la pista y la música esta noche
+Entre los tambores y los amigos se me va la vida
+
+Solo pido los amigos y los tambores esta noche
+Cuando veo la pista pienso en el ritmo
+Solo pido el baile y los amigos esta noche
+Siempre volveré hacia los tambores y hacia la pista
+
+Dime si los amigos todavía guarda el baile
+Hoy te busco entre el baile y las lágrimas
+Solo pido la pista y la música esta noche
+Entre los tambores y los amigos se me va la vida
+
+Canto con los tambores mientras sueño con el ritmo
+Cuando veo la madrugada pienso en el baile
+
+Dime si los amigos todavía guarda el baile
+Hoy te busco entre el baile y las lágrimas
+Solo pido la pista y la música esta noche
+Entre los tambores y los amigos se me va la vida

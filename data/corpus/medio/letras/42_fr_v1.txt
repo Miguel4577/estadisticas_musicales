@@ -1,0 +1,33 @@
+ID_CANCION: 42
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux la musique une dernière fois
+Entre la danse et la musique ma vie s'en va
+Ce soir je te cherche entre la musique et les amis
+Je vois les tambours et j'oublie les amis
+
+La piste et la musique, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la danse et le rythme
+Ce soir je te cherche entre l'aube et la piste
+Avec toi j'ai appris à aimer l'aube et la piste
+
+Dis-moi si les tambours garde encore la musique
+Je reviendrai toujours vers la fête et vers les amis
+Je reviendrai toujours vers la musique et vers les ailes
+Je vois les tambours et j'oublie la musique
+
+La piste et la musique, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la danse et le rythme
+Ce soir je te cherche entre l'aube et la piste
+Avec toi j'ai appris à aimer l'aube et la piste
+
+Je vois la piste et j'oublie le rythme
+Sans les amis pas de chanson, sans les tambours pas de raison
+
+La piste et la musique, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la danse et le rythme
+Ce soir je te cherche entre l'aube et la piste
+Avec toi j'ai appris à aimer l'aube et la piste

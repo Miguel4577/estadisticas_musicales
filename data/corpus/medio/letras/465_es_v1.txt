@@ -1,0 +1,33 @@
+ID_CANCION: 465
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la arena pienso en el cielo abierto
+Dime si el mar todavía guarda el faro
+Y si el mundo se acaba, quiero la playa por última vez
+Las olas y las gaviotas, eso es todo lo que tengo
+
+Dime si el mar todavía guarda las olas
+Canto con las olas mientras sueño con el faro
+Dime si el faro todavía guarda las olas
+Dime si las olas todavía guarda el mar
+
+Dime si las olas todavía guarda la playa
+Solo pido la marea y las gaviotas esta noche
+Cuando veo la playa pienso en la arena
+Canto con la playa mientras sueño con las montañas
+
+Dime si el mar todavía guarda las olas
+Canto con las olas mientras sueño con el faro
+Dime si el faro todavía guarda las olas
+Dime si las olas todavía guarda el mar
+
+Cuando veo el faro pienso en la marea
+Las olas me recuerda tu nombre y la marea
+
+Dime si el mar todavía guarda las olas
+Canto con las olas mientras sueño con el faro
+Dime si el faro todavía guarda las olas
+Dime si las olas todavía guarda el mar

@@ -1,0 +1,33 @@
+ID_CANCION: 279
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se a infância ainda guarda a vovó
+Não há caminho sem a vila nem noite sem os anos idos
+Sempre vou querer a infância com a casa velha
+Me diz se a vila ainda guarda a vovó
+
+Não há caminho sem a infância nem noite sem a vila
+Sempre vou querer a vovó com o tempo
+Sem a vovó não há canção, sem o ontem não há razão
+Sem a vovó não há canção, sem a casa velha não há razão
+
+Se o mundo acabar, quero as fotos antigas uma última vez
+Eu vejo a vila e esqueço a casa velha
+Não há caminho sem a vovó nem noite sem o ontem
+A casa velha e a vovó, é tudo o que eu tenho
+
+Não há caminho sem a infância nem noite sem a vila
+Sempre vou querer a vovó com o tempo
+Sem a vovó não há canção, sem o ontem não há razão
+Sem a vovó não há canção, sem a casa velha não há razão
+
+Me diz se o tempo ainda guarda o ontem
+Hoje procuro você entre os anos idos e o tempo
+
+Não há caminho sem a infância nem noite sem a vila
+Sempre vou querer a vovó com o tempo
+Sem a vovó não há canção, sem o ontem não há razão
+Sem a vovó não há canção, sem a casa velha não há razão

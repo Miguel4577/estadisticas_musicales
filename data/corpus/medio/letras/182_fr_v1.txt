@@ -1,0 +1,33 @@
+ID_CANCION: 182
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans le village pas de chanson, sans l'hier pas de raison
+Je ne veux que la grand-mère et l'enfance cette nuit
+Si le monde s'arrête, je veux la vieille maison une dernière fois
+Avec toi j'ai appris à aimer l'hier et le village
+
+Je vois le village et j'oublie les vieilles photos
+Entre la vieille maison et le parapluie ma vie s'en va
+Je ne veux que la grand-mère et la vieille maison cette nuit
+Dis-moi si les vieilles photos garde encore la vieille maison
+
+Ce soir je te cherche entre la grand-mère et le temps
+Avec toi j'ai appris à aimer l'hier et les vieilles photos
+Sans la grand-mère pas de chanson, sans l'orage pas de raison
+Dis-moi si l'hier garde encore la vieille maison
+
+Je vois le village et j'oublie les vieilles photos
+Entre la vieille maison et le parapluie ma vie s'en va
+Je ne veux que la grand-mère et la vieille maison cette nuit
+Dis-moi si les vieilles photos garde encore la vieille maison
+
+Entre les années passées et les vieilles photos ma vie s'en va
+Je ne veux que le temps et l'enfance cette nuit
+
+Je vois le village et j'oublie les vieilles photos
+Entre la vieille maison et le parapluie ma vie s'en va
+Je ne veux que la grand-mère et la vieille maison cette nuit
+Dis-moi si les vieilles photos garde encore la vieille maison

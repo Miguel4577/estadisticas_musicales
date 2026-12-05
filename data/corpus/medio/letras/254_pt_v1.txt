@@ -1,0 +1,33 @@
+ID_CANCION: 254
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se a casa velha ainda guarda teus beijos
+Não há caminho sem a casa velha nem noite sem a vovó
+Sempre vou querer a vila com a casa velha
+Hoje procuro você entre a vila e a vovó
+
+Sem os anos idos não há canção, sem a infância não há razão
+Contigo aprendi a querer os anos idos e a ternura
+Me diz se a casa velha ainda guarda a infância
+A infância e as fotos antigas, é tudo o que eu tenho
+
+Se o mundo acabar, quero a vila uma última vez
+Me diz se a vovó ainda guarda o coração
+Sempre vou querer a vila com a ternura
+Sem o ontem não há canção, sem a vovó não há razão
+
+Sem os anos idos não há canção, sem a infância não há razão
+Contigo aprendi a querer os anos idos e a ternura
+Me diz se a casa velha ainda guarda a infância
+A infância e as fotos antigas, é tudo o que eu tenho
+
+Sempre vou querer o ontem com o tempo
+Me diz se a infância ainda guarda o tempo
+
+Sem os anos idos não há canção, sem a infância não há razão
+Contigo aprendi a querer os anos idos e a ternura
+Me diz se a casa velha ainda guarda a infância
+A infância e as fotos antigas, é tudo o que eu tenho

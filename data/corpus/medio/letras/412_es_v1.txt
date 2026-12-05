@@ -1,0 +1,33 @@
+ID_CANCION: 412
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero el corazón por última vez
+Contigo aprendí a querer tus manos y la ternura
+El corazón me recuerda tu nombre y el tiempo
+No hay camino sin tus manos ni noche sin el abrazo
+
+Entre tus besos y el amor se me va la vida
+Solo pido tus besos y tus manos esta noche
+Entre el abrazo y el corazón se me va la vida
+Hoy te busco entre tus manos y el amor
+
+Y si el mundo se acaba, quiero el abrazo por última vez
+No hay camino sin tus manos ni noche sin tu mirada
+Canto con el amor mientras sueño con tus besos
+Siempre volveré hacia la ternura y hacia el abrazo
+
+Entre tus besos y el amor se me va la vida
+Solo pido tus besos y tus manos esta noche
+Entre el abrazo y el corazón se me va la vida
+Hoy te busco entre tus manos y el amor
+
+Entre el corazón y tu sonrisa se me va la vida
+Siempre volveré hacia tu sonrisa y hacia el corazón
+
+Entre tus besos y el amor se me va la vida
+Solo pido tus besos y tus manos esta noche
+Entre el abrazo y el corazón se me va la vida
+Hoy te busco entre tus manos y el amor

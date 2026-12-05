@@ -1,0 +1,33 @@
+ID_CANCION: 225
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La tormenta me recuerda tu nombre y las gotas
+Cuando veo las nubes pienso en la lluvia
+Siempre volveré hacia las nubes y hacia el trueno
+El trueno y la ventana mojada, eso es todo lo que tengo
+
+Solo pido el trueno y las nubes esta noche
+Hoy te busco entre la tormenta y la playa
+Los charcos me recuerda tu nombre y la ventana mojada
+Cuando veo la lluvia pienso en la tormenta
+
+Y si el mundo se acaba, quiero los charcos por última vez
+No hay camino sin la lluvia ni noche sin la ventana mojada
+Las gotas y el paraguas, eso es todo lo que tengo
+La tormenta me recuerda tu nombre y las nubes
+
+Solo pido el trueno y las nubes esta noche
+Hoy te busco entre la tormenta y la playa
+Los charcos me recuerda tu nombre y la ventana mojada
+Cuando veo la lluvia pienso en la tormenta
+
+Entre las gotas y la tormenta se me va la vida
+Siempre volveré hacia el trueno y hacia la ventana mojada
+
+Solo pido el trueno y las nubes esta noche
+Hoy te busco entre la tormenta y la playa
+Los charcos me recuerda tu nombre y la ventana mojada
+Cuando veo la lluvia pienso en la tormenta

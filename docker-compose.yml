@@ -1,0 +1,47 @@
+# Music Statistics · ejecución con Docker
+#
+# La base de datos principal es Neon (DATABASE_URL en .env). El contenedor `app` ejecuta el código;
+# no hay nada que instalar en tu máquina salvo Docker.
+#
+#   docker compose build
+#   docker compose run --rm app init-db                      # crea el esquema en Neon
+#   docker compose run --rm app --perfil medio generate      # corpus sintético
+#   docker compose run --rm app --perfil medio ingest        # carga + embeddings
+#   docker compose run --rm app ask "canciones sobre el mar"
+#
+# Para trabajar sin Neon, usa el perfil "local" (Postgres + pgvector en un contenedor):
+#   docker compose --profile local up -d db-local
+#   y en .env: DATABASE_URL=postgresql://postgres:postgres@db-local:5432/musica
+
+services:
+  app:
+    build:
+      context: .
+      args:
+        INSTALAR_ML: "true"      # "false" = solo backend sintético (imagen mucho más liviana)
+    env_file: .env
+    volumes:
+      - ./data:/app/data               # corpus generado y resultados de experimentos
+      - modelos:/models                # caché de modelos de Hugging Face (se descargan una sola vez)
+
+  db-local:
+    profiles: ["local"]
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: musica
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # El esquema se crea solo la primera vez que arranca el contenedor
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d musica"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  modelos:
+  pgdata:

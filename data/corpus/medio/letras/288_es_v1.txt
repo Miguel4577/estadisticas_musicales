@@ -1,0 +1,33 @@
+ID_CANCION: 288
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con el metro mientras sueño con la avenida
+Canto con los edificios mientras sueño con el metro
+La ciudad me recuerda tu nombre y las fotos viejas
+Los semáforos y el asfalto, eso es todo lo que tengo
+
+Contigo aprendí a querer el asfalto y los semáforos
+Entre la multitud y el asfalto se me va la vida
+Solo pido el metro y la avenida esta noche
+Y si el mundo se acaba, quiero la ciudad por última vez
+
+Solo pido los edificios y el asfalto esta noche
+Canto con los semáforos mientras sueño con los edificios
+Hoy te busco entre la avenida y las luces
+La multitud me recuerda tu nombre y la ciudad
+
+Contigo aprendí a querer el asfalto y los semáforos
+Entre la multitud y el asfalto se me va la vida
+Solo pido el metro y la avenida esta noche
+Y si el mundo se acaba, quiero la ciudad por última vez
+
+Dime si los semáforos todavía guarda la ciudad
+No hay camino sin los semáforos ni noche sin la ciudad
+
+Contigo aprendí a querer el asfalto y los semáforos
+Entre la multitud y el asfalto se me va la vida
+Solo pido el metro y la avenida esta noche
+Y si el mundo se acaba, quiero la ciudad por última vez

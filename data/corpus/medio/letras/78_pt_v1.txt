@@ -1,0 +1,33 @@
+ID_CANCION: 78
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com o caminho enquanto sonho com a estrada
+Contigo aprendi a querer o caminho e o vazio
+Contigo aprendi a querer a estrada e o vento
+Hoje procuro você entre as asas e a estrada
+
+Contigo aprendi a querer o céu aberto e a liberdade
+Eu vejo o vento e esqueço a liberdade
+Só quero o caminho e o horizonte esta noite
+Canto com as asas enquanto sonho com o vento
+
+Entre a estrada e a liberdade a vida vai embora
+Sempre vou querer o caminho com o horizonte
+Canto com o horizonte enquanto sonho com a liberdade
+Não há caminho sem a estrada nem noite sem a liberdade
+
+Contigo aprendi a querer o céu aberto e a liberdade
+Eu vejo o vento e esqueço a liberdade
+Só quero o caminho e o horizonte esta noite
+Canto com as asas enquanto sonho com o vento
+
+Eu vejo a estrada e esqueço o caminho
+Só quero a estrada e o céu aberto esta noite
+
+Contigo aprendi a querer o céu aberto e a liberdade
+Eu vejo o vento e esqueço a liberdade
+Só quero o caminho e o horizonte esta noite
+Canto com as asas enquanto sonho com o vento

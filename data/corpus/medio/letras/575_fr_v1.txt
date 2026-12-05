@@ -1,0 +1,33 @@
+ID_CANCION: 575
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La pluie et la route, c'est tout ce que j'ai
+Je chante avec le parapluie et je garde l'orage
+Je ne veux que les flaques et la route cette nuit
+Sans le tonnerre pas de chanson, sans l'orage pas de raison
+
+Sans les gouttes pas de chanson, sans la fenêtre mouillée pas de raison
+Dis-moi si le tonnerre garde encore la fenêtre mouillée
+Sans le parapluie pas de chanson, sans l'orage pas de raison
+Avec toi j'ai appris à aimer la pluie et les gouttes
+
+Entre la fenêtre mouillée et le tonnerre ma vie s'en va
+Avec toi j'ai appris à aimer la pluie et les flaques
+Si le monde s'arrête, je veux la fenêtre mouillée une dernière fois
+Je reviendrai toujours vers la pluie et vers le parapluie
+
+Sans les gouttes pas de chanson, sans la fenêtre mouillée pas de raison
+Dis-moi si le tonnerre garde encore la fenêtre mouillée
+Sans le parapluie pas de chanson, sans l'orage pas de raison
+Avec toi j'ai appris à aimer la pluie et les gouttes
+
+Il n'y a pas de chemin sans la pluie ni de nuit sans la fenêtre mouillée
+Sans l'orage pas de chanson, sans les gouttes pas de raison
+
+Sans les gouttes pas de chanson, sans la fenêtre mouillée pas de raison
+Dis-moi si le tonnerre garde encore la fenêtre mouillée
+Sans le parapluie pas de chanson, sans l'orage pas de raison
+Avec toi j'ai appris à aimer la pluie et les gouttes

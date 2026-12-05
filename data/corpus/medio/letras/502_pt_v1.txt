@@ -1,0 +1,33 @@
+ID_CANCION: 502
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer a praia com o farol
+Só quero o farol e a maré esta noite
+As ondas e o barco, é tudo o que eu tenho
+Me diz se as gaivotas ainda guarda o farol
+
+Não há caminho sem o farol nem noite sem a areia
+Não há caminho sem a maré nem noite sem o mar
+Entre as ondas e a praia a vida vai embora
+Canto com o farol enquanto sonho com a praia
+
+Hoje procuro você entre as gaivotas e o barco
+Só quero a areia e as nuvens esta noite
+Contigo aprendi a querer o barco e a praia
+Sem a praia não há canção, sem o barco não há razão
+
+Não há caminho sem o farol nem noite sem a areia
+Não há caminho sem a maré nem noite sem o mar
+Entre as ondas e a praia a vida vai embora
+Canto com o farol enquanto sonho com a praia
+
+Contigo aprendi a querer o mar e a maré
+Contigo aprendi a querer as ondas e a praia
+
+Não há caminho sem o farol nem noite sem a areia
+Não há caminho sem a maré nem noite sem o mar
+Entre as ondas e a praia a vida vai embora
+Canto com o farol enquanto sonho com a praia

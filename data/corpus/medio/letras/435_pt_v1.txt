@@ -1,0 +1,33 @@
+ID_CANCION: 435
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a areia nem noite sem a praia
+As gaivotas e o farol, é tudo o que eu tenho
+Entre as gaivotas e o asfalto a vida vai embora
+Sempre vou querer a areia com o farol
+
+Entre a areia e a praia a vida vai embora
+Entre o mar e a avenida a vida vai embora
+Não há caminho sem o mar nem noite sem a praia
+Só quero o mar e o metrô esta noite
+
+As gaivotas e as ondas, é tudo o que eu tenho
+Sempre vou querer o barco com as luzes
+Sem as gaivotas não há canção, sem a maré não há razão
+Se o mundo acabar, quero as gaivotas uma última vez
+
+Entre a areia e a praia a vida vai embora
+Entre o mar e a avenida a vida vai embora
+Não há caminho sem o mar nem noite sem a praia
+Só quero o mar e o metrô esta noite
+
+Só quero as gaivotas e a praia esta noite
+Não há caminho sem as gaivotas nem noite sem a areia
+
+Entre a areia e a praia a vida vai embora
+Entre o mar e a avenida a vida vai embora
+Não há caminho sem o mar nem noite sem a praia
+Só quero o mar e o metrô esta noite

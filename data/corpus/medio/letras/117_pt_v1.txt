@@ -1,0 +1,33 @@
+ID_CANCION: 117
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendi a querer os tambores e a pista
+Sem a música não há canção, sem a dança não há razão
+Só quero a pista e os amigos esta noite
+Se o mundo acabar, quero o ritmo uma última vez
+
+Entre os amigos e a festa a vida vai embora
+Não há caminho sem a dança nem noite sem a areia
+Me diz se a dança ainda guarda a festa
+Se o mundo acabar, quero a pista uma última vez
+
+Sempre vou querer os amigos com a festa
+Contigo aprendi a querer a festa e a dança
+Eu vejo a música e esqueço a madrugada
+Hoje procuro você entre a festa e os amigos
+
+Entre os amigos e a festa a vida vai embora
+Não há caminho sem a dança nem noite sem a areia
+Me diz se a dança ainda guarda a festa
+Se o mundo acabar, quero a pista uma última vez
+
+Sem os amigos não há canção, sem os tambores não há razão
+Sempre vou querer a dança com a madrugada
+
+Entre os amigos e a festa a vida vai embora
+Não há caminho sem a dança nem noite sem a areia
+Me diz se a dança ainda guarda a festa
+Se o mundo acabar, quero a pista uma última vez

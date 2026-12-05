@@ -1,0 +1,33 @@
+ID_CANCION: 201
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux le vide une dernière fois
+Si le monde s'arrête, je veux la blessure une dernière fois
+Si le monde s'arrête, je veux l'adieu une dernière fois
+Je chante avec la solitude et je garde ton absence
+
+Entre ton absence et ton souvenir ma vie s'en va
+Je ne veux que la blessure et la promesse brisée cette nuit
+Ton souvenir et ton absence, c'est tout ce que j'ai
+Ce soir je te cherche entre ton absence et tes baisers
+
+Je chante avec les larmes et je garde ton absence
+Je vois les larmes et j'oublie l'adieu
+Dis-moi si ton souvenir garde encore les larmes
+Je ne veux que le vide et ton sourire cette nuit
+
+Entre ton absence et ton souvenir ma vie s'en va
+Je ne veux que la blessure et la promesse brisée cette nuit
+Ton souvenir et ton absence, c'est tout ce que j'ai
+Ce soir je te cherche entre ton absence et tes baisers
+
+Je chante avec la solitude et je garde ton souvenir
+Ce soir je te cherche entre l'adieu et la solitude
+
+Entre ton absence et ton souvenir ma vie s'en va
+Je ne veux que la blessure et la promesse brisée cette nuit
+Ton souvenir et ton absence, c'est tout ce que j'ai
+Ce soir je te cherche entre ton absence et tes baisers

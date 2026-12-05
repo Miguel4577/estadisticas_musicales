@@ -1,0 +1,33 @@
+ID_CANCION: 415
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux la blessure une dernière fois
+Ce soir je te cherche entre ton souvenir et la blessure
+Dis-moi si ton souvenir garde encore la promesse brisée
+Entre l'adieu et la solitude ma vie s'en va
+
+Ce soir je te cherche entre la solitude et la promesse brisée
+Je reviendrai toujours vers l'adieu et vers la solitude
+Je ne veux que la promesse brisée et l'adieu cette nuit
+Avec toi j'ai appris à aimer le vide et la blessure
+
+Entre les larmes et la blessure ma vie s'en va
+Je chante avec l'adieu et je garde ton absence
+Il n'y a pas de chemin sans la blessure ni de nuit sans la solitude
+Je reviendrai toujours vers le vide et vers ton absence
+
+Ce soir je te cherche entre la solitude et la promesse brisée
+Je reviendrai toujours vers l'adieu et vers la solitude
+Je ne veux que la promesse brisée et l'adieu cette nuit
+Avec toi j'ai appris à aimer le vide et la blessure
+
+Sans la solitude pas de chanson, sans la blessure pas de raison
+Sans le vide pas de chanson, sans les larmes pas de raison
+
+Ce soir je te cherche entre la solitude et la promesse brisée
+Je reviendrai toujours vers l'adieu et vers la solitude
+Je ne veux que la promesse brisée et l'adieu cette nuit
+Avec toi j'ai appris à aimer le vide et la blessure

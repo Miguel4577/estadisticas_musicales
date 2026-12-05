@@ -1,0 +1,33 @@
+ID_CANCION: 455
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se a chuva ainda guarda a janela molhada
+Sempre vou querer o trovão com a tempestade
+Hoje procuro você entre as nuvens e o ritmo
+Canto com o trovão enquanto sonho com a dança
+
+Me diz se as nuvens ainda guarda o guarda-chuva
+Hoje procuro você entre as nuvens e a madrugada
+Só quero o trovão e as poças esta noite
+Me diz se a janela molhada ainda guarda o guarda-chuva
+
+As gotas e a janela molhada, é tudo o que eu tenho
+Me diz se a tempestade ainda guarda as poças
+Sempre vou querer as gotas com o trovão
+Hoje procuro você entre o trovão e a chuva
+
+Me diz se as nuvens ainda guarda o guarda-chuva
+Hoje procuro você entre as nuvens e a madrugada
+Só quero o trovão e as poças esta noite
+Me diz se a janela molhada ainda guarda o guarda-chuva
+
+Canto com o trovão enquanto sonho com as gotas
+Não há caminho sem a tempestade nem noite sem as nuvens
+
+Me diz se as nuvens ainda guarda o guarda-chuva
+Hoje procuro você entre as nuvens e a madrugada
+Só quero o trovão e as poças esta noite
+Me diz se a janela molhada ainda guarda o guarda-chuva

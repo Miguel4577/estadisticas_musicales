@@ -1,0 +1,33 @@
+ID_CANCION: 358
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre la ciudad y los semáforos
+No hay camino sin la ciudad ni noche sin la avenida
+Canto con la multitud mientras sueño con la abuela
+Cuando veo la ciudad pienso en el metro
+
+Dime si la multitud todavía guarda el metro
+Entre los semáforos y el asfalto se me va la vida
+Entre los semáforos y los años idos se me va la vida
+No hay camino sin la ciudad ni noche sin los semáforos
+
+Canto con las luces mientras sueño con el ayer
+Entre los semáforos y las luces se me va la vida
+Canto con los semáforos mientras sueño con los edificios
+El asfalto y las luces, eso es todo lo que tengo
+
+Dime si la multitud todavía guarda el metro
+Entre los semáforos y el asfalto se me va la vida
+Entre los semáforos y los años idos se me va la vida
+No hay camino sin la ciudad ni noche sin los semáforos
+
+Dime si el asfalto todavía guarda la ciudad
+No hay camino sin los edificios ni noche sin la ciudad
+
+Dime si la multitud todavía guarda el metro
+Entre los semáforos y el asfalto se me va la vida
+Entre los semáforos y los años idos se me va la vida
+No hay camino sin la ciudad ni noche sin los semáforos

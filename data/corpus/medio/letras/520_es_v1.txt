@@ -1,0 +1,33 @@
+ID_CANCION: 520
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La avenida me recuerda tu nombre y la ciudad
+Dime si el asfalto todavía guarda los edificios
+Entre el asfalto y la multitud se me va la vida
+Solo pido los edificios y la avenida esta noche
+
+Entre la avenida y la ciudad se me va la vida
+El asfalto y los semáforos, eso es todo lo que tengo
+Entre el asfalto y la avenida se me va la vida
+Los edificios me recuerda tu nombre y los semáforos
+
+Entre la multitud y la ventana mojada se me va la vida
+Y si el mundo se acaba, quiero el metro por última vez
+Y si el mundo se acaba, quiero el asfalto por última vez
+Entre la multitud y los edificios se me va la vida
+
+Entre la avenida y la ciudad se me va la vida
+El asfalto y los semáforos, eso es todo lo que tengo
+Entre el asfalto y la avenida se me va la vida
+Los edificios me recuerda tu nombre y los semáforos
+
+Canto con los semáforos mientras sueño con el metro
+La ciudad me recuerda tu nombre y la tormenta
+
+Entre la avenida y la ciudad se me va la vida
+El asfalto y los semáforos, eso es todo lo que tengo
+Entre el asfalto y la avenida se me va la vida
+Los edificios me recuerda tu nombre y los semáforos

@@ -1,0 +1,33 @@
+ID_CANCION: 295
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux la ville une dernière fois
+Je chante avec la foule et je garde l'avenue
+Je chante avec la foule et je garde la ville
+Avec toi j'ai appris à aimer la ville et les lumières
+
+Si le monde s'arrête, je veux les lumières une dernière fois
+Si le monde s'arrête, je veux le métro une dernière fois
+Je chante avec l'avenue et je garde les feux rouges
+Les feux rouges et le métro, c'est tout ce que j'ai
+
+Je chante avec la ville et je garde la foule
+Sans les feux rouges pas de chanson, sans l'asphalte pas de raison
+Entre la foule et la ville ma vie s'en va
+Je reviendrai toujours vers le métro et vers les feux rouges
+
+Si le monde s'arrête, je veux les lumières une dernière fois
+Si le monde s'arrête, je veux le métro une dernière fois
+Je chante avec l'avenue et je garde les feux rouges
+Les feux rouges et le métro, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer l'avenue et la foule
+Entre la foule et la promesse brisée ma vie s'en va
+
+Si le monde s'arrête, je veux les lumières une dernière fois
+Si le monde s'arrête, je veux le métro une dernière fois
+Je chante avec l'avenue et je garde les feux rouges
+Les feux rouges et le métro, c'est tout ce que j'ai

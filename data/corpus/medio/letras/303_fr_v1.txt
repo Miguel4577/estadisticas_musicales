@@ -1,0 +1,33 @@
+ID_CANCION: 303
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que la plage et les mouettes cette nuit
+Il n'y a pas de chemin sans les vagues ni de nuit sans les mouettes
+Je reviendrai toujours vers le bateau et vers les vagues
+Sans le sable pas de chanson, sans la plage pas de raison
+
+Je ne veux que la marée et les mouettes cette nuit
+Dis-moi si le bateau garde encore les vagues
+Je reviendrai toujours vers la marée et vers les mouettes
+Dis-moi si le sable garde encore la marée
+
+Entre le phare et le sable ma vie s'en va
+Si le monde s'arrête, je veux le bateau une dernière fois
+Je reviendrai toujours vers le bateau et vers les mouettes
+Il n'y a pas de chemin sans la plage ni de nuit sans les mouettes
+
+Je ne veux que la marée et les mouettes cette nuit
+Dis-moi si le bateau garde encore les vagues
+Je reviendrai toujours vers la marée et vers les mouettes
+Dis-moi si le sable garde encore la marée
+
+Je vois le sable et j'oublie le phare
+Je vois les vagues et j'oublie le sable
+
+Je ne veux que la marée et les mouettes cette nuit
+Dis-moi si le bateau garde encore les vagues
+Je reviendrai toujours vers la marée et vers les mouettes
+Dis-moi si le sable garde encore la marée

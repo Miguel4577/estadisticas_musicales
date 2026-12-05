@@ -1,0 +1,33 @@
+ID_CANCION: 161
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si el faro todavía guarda el mar
+Dime si el mar todavía guarda el faro
+Hoy te busco entre las gaviotas y las luces
+El faro me recuerda tu nombre y las olas
+
+Canto con las olas mientras sueño con la marea
+Canto con la marea mientras sueño con la playa
+Hoy te busco entre las gaviotas y el barco
+Contigo aprendí a querer las olas y la marea
+
+Dime si el barco todavía guarda el faro
+La playa me recuerda tu nombre y la arena
+Contigo aprendí a querer la arena y el barco
+Cuando veo la marea pienso en el faro
+
+Canto con las olas mientras sueño con la marea
+Canto con la marea mientras sueño con la playa
+Hoy te busco entre las gaviotas y el barco
+Contigo aprendí a querer las olas y la marea
+
+Y si el mundo se acaba, quiero el mar por última vez
+Contigo aprendí a querer la arena y la marea
+
+Canto con las olas mientras sueño con la marea
+Canto con la marea mientras sueño con la playa
+Hoy te busco entre las gaviotas y el barco
+Contigo aprendí a querer las olas y la marea

@@ -1,0 +1,33 @@
+ID_CANCION: 434
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo a estrada e esqueço as montanhas
+Me diz se o caminho ainda guarda os prédios
+Me diz se o vento ainda guarda a liberdade
+Se o mundo acabar, quero as asas uma última vez
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o horizonte uma última vez
+Entre o céu aberto e o vento a vida vai embora
+Não há caminho sem as asas nem noite sem a avenida
+
+Hoje procuro você entre o céu aberto e as montanhas
+Eu vejo a liberdade e esqueço a estrada
+Me diz se o vento ainda guarda o caminho
+Hoje procuro você entre as montanhas e as asas
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o horizonte uma última vez
+Entre o céu aberto e o vento a vida vai embora
+Não há caminho sem as asas nem noite sem a avenida
+
+Se o mundo acabar, quero o vento uma última vez
+Hoje procuro você entre as asas e a liberdade
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o horizonte uma última vez
+Entre o céu aberto e o vento a vida vai embora
+Não há caminho sem as asas nem noite sem a avenida

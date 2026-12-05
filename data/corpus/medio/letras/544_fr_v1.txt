@@ -1,0 +1,33 @@
+ID_CANCION: 544
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre les vieilles photos et la grand-mère
+Je vois les vieilles photos et j'oublie la grand-mère
+Entre la grand-mère et l'enfance ma vie s'en va
+Sans la grand-mère pas de chanson, sans l'enfance pas de raison
+
+Je chante avec les vieilles photos et je garde le temps
+Je ne veux que le village et les vieilles photos cette nuit
+Dis-moi si l'enfance garde encore le temps
+Dis-moi si l'enfance garde encore les vieilles photos
+
+Avec toi j'ai appris à aimer le temps et les vieilles photos
+Ce soir je te cherche entre les années passées et le village
+Ce soir je te cherche entre l'enfance et la vieille maison
+Sans la vieille maison pas de chanson, sans l'hier pas de raison
+
+Je chante avec les vieilles photos et je garde le temps
+Je ne veux que le village et les vieilles photos cette nuit
+Dis-moi si l'enfance garde encore le temps
+Dis-moi si l'enfance garde encore les vieilles photos
+
+Je reviendrai toujours vers l'hier et vers les vieilles photos
+Dis-moi si l'hier garde encore l'enfance
+
+Je chante avec les vieilles photos et je garde le temps
+Je ne veux que le village et les vieilles photos cette nuit
+Dis-moi si l'enfance garde encore le temps
+Dis-moi si l'enfance garde encore les vieilles photos

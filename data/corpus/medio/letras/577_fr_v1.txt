@@ -1,0 +1,33 @@
+ID_CANCION: 577
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans la fenêtre mouillée pas de chanson, sans la route pas de raison
+Je ne veux que les flaques et le parapluie cette nuit
+Je reviendrai toujours vers le parapluie et vers le vent
+Je vois les flaques et j'oublie les gouttes
+
+Entre les nuages et les flaques ma vie s'en va
+Entre l'orage et les flaques ma vie s'en va
+Si le monde s'arrête, je veux les nuages une dernière fois
+Si le monde s'arrête, je veux l'orage une dernière fois
+
+Sans la fenêtre mouillée pas de chanson, sans la liberté pas de raison
+Je reviendrai toujours vers les flaques et vers les gouttes
+Je reviendrai toujours vers l'orage et vers le ciel ouvert
+La fenêtre mouillée et le tonnerre, c'est tout ce que j'ai
+
+Entre les nuages et les flaques ma vie s'en va
+Entre l'orage et les flaques ma vie s'en va
+Si le monde s'arrête, je veux les nuages une dernière fois
+Si le monde s'arrête, je veux l'orage une dernière fois
+
+Ce soir je te cherche entre le parapluie et le ciel ouvert
+Si le monde s'arrête, je veux la fenêtre mouillée une dernière fois
+
+Entre les nuages et les flaques ma vie s'en va
+Entre l'orage et les flaques ma vie s'en va
+Si le monde s'arrête, je veux les nuages une dernière fois
+Si le monde s'arrête, je veux l'orage une dernière fois

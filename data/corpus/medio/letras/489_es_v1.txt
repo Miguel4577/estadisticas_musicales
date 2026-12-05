@@ -1,0 +1,33 @@
+ID_CANCION: 489
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la multitud pienso en los edificios
+La avenida y la multitud, eso es todo lo que tengo
+No hay camino sin el metro ni noche sin las luces
+Hoy te busco entre los edificios y el metro
+
+Solo pido la ciudad y las olas esta noche
+La ciudad me recuerda tu nombre y el asfalto
+Cuando veo el metro pienso en las luces
+El asfalto y los edificios, eso es todo lo que tengo
+
+Hoy te busco entre el asfalto y las gaviotas
+Entre el asfalto y los edificios se me va la vida
+Entre la multitud y la avenida se me va la vida
+Dime si las luces todavía guarda la marea
+
+Solo pido la ciudad y las olas esta noche
+La ciudad me recuerda tu nombre y el asfalto
+Cuando veo el metro pienso en las luces
+El asfalto y los edificios, eso es todo lo que tengo
+
+Hoy te busco entre el metro y el faro
+Siempre volveré hacia los edificios y hacia la avenida
+
+Solo pido la ciudad y las olas esta noche
+La ciudad me recuerda tu nombre y el asfalto
+Cuando veo el metro pienso en las luces
+El asfalto y los edificios, eso es todo lo que tengo

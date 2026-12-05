@@ -1,0 +1,33 @@
+ID_CANCION: 428
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con los charcos mientras sueño con las gotas
+Dime si las gotas todavía guarda la lluvia
+Los charcos y la lluvia, eso es todo lo que tengo
+Y si el mundo se acaba, quiero la ventana mojada por última vez
+
+Entre la lluvia y el trueno se me va la vida
+Dime si la ventana mojada todavía guarda los charcos
+Entre las gotas y las nubes se me va la vida
+Canto con el trueno mientras sueño con los charcos
+
+Y si el mundo se acaba, quiero la lluvia por última vez
+No hay camino sin los charcos ni noche sin las nubes
+Solo pido la tormenta y las gotas esta noche
+Y si el mundo se acaba, quiero las nubes por última vez
+
+Entre la lluvia y el trueno se me va la vida
+Dime si la ventana mojada todavía guarda los charcos
+Entre las gotas y las nubes se me va la vida
+Canto con el trueno mientras sueño con los charcos
+
+La tormenta me recuerda tu nombre y la ventana mojada
+Entre los charcos y el trueno se me va la vida
+
+Entre la lluvia y el trueno se me va la vida
+Dime si la ventana mojada todavía guarda los charcos
+Entre las gotas y las nubes se me va la vida
+Canto con el trueno mientras sueño con los charcos

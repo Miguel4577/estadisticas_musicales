@@ -1,0 +1,33 @@
+ID_CANCION: 555
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el olvido y tu recuerdo esta noche
+Dime si el vacío todavía guarda las lágrimas
+Entre la herida y el olvido se me va la vida
+Cuando veo el olvido pienso en tu recuerdo
+
+Tu recuerdo me recuerda tu nombre y las lágrimas
+Entre el vacío y el adiós se me va la vida
+Canto con el adiós mientras sueño con el vacío
+Hoy te busco entre el olvido y el vacío
+
+Cuando veo tu recuerdo pienso en la soledad
+Tu ausencia me recuerda tu nombre y el vacío
+Dime si tu ausencia todavía guarda el adiós
+Siempre volveré hacia las lágrimas y hacia la soledad
+
+Tu recuerdo me recuerda tu nombre y las lágrimas
+Entre el vacío y el adiós se me va la vida
+Canto con el adiós mientras sueño con el vacío
+Hoy te busco entre el olvido y el vacío
+
+Canto con tu recuerdo mientras sueño con la herida
+Entre tu ausencia y la herida se me va la vida
+
+Tu recuerdo me recuerda tu nombre y las lágrimas
+Entre el vacío y el adiós se me va la vida
+Canto con el adiós mientras sueño con el vacío
+Hoy te busco entre el olvido y el vacío

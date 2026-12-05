@@ -1,0 +1,33 @@
+ID_CANCION: 458
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia la tormenta y hacia las gotas
+Solo pido el trueno y la tormenta esta noche
+Canto con la ventana mojada mientras sueño con los charcos
+Solo pido el paraguas y los charcos esta noche
+
+El paraguas me recuerda tu nombre y la tormenta
+Entre las gotas y las nubes se me va la vida
+Cuando veo el paraguas pienso en la ventana mojada
+Dime si la ventana mojada todavía guarda el paraguas
+
+Canto con las gotas mientras sueño con la ventana mojada
+Contigo aprendí a querer las gotas y el paraguas
+Cuando veo las gotas pienso en la tormenta
+Canto con los charcos mientras sueño con la ventana mojada
+
+El paraguas me recuerda tu nombre y la tormenta
+Entre las gotas y las nubes se me va la vida
+Cuando veo el paraguas pienso en la ventana mojada
+Dime si la ventana mojada todavía guarda el paraguas
+
+Siempre volveré hacia la tormenta y hacia las nubes
+Entre las gotas y el paraguas se me va la vida
+
+El paraguas me recuerda tu nombre y la tormenta
+Entre las gotas y las nubes se me va la vida
+Cuando veo el paraguas pienso en la ventana mojada
+Dime si la ventana mojada todavía guarda el paraguas

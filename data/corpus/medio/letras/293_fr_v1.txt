@@ -1,0 +1,33 @@
+ID_CANCION: 293
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je chante avec l'étreinte et je garde tes baisers
+Si le monde s'arrête, je veux tes mains une dernière fois
+Si le monde s'arrête, je veux le cœur une dernière fois
+Avec toi j'ai appris à aimer tes baisers et l'étreinte
+
+Je chante avec l'amour et je garde ton regard
+Il n'y a pas de chemin sans le cœur ni de nuit sans ton regard
+Ton regard et les années passées, c'est tout ce que j'ai
+Entre la tendresse et l'enfance ma vie s'en va
+
+Ce soir je te cherche entre tes mains et tes baisers
+Ce soir je te cherche entre ton sourire et tes mains
+Entre l'étreinte et ton sourire ma vie s'en va
+Je reviendrai toujours vers ton regard et vers l'amour
+
+Je chante avec l'amour et je garde ton regard
+Il n'y a pas de chemin sans le cœur ni de nuit sans ton regard
+Ton regard et les années passées, c'est tout ce que j'ai
+Entre la tendresse et l'enfance ma vie s'en va
+
+Sans l'amour pas de chanson, sans ton sourire pas de raison
+Je vois l'étreinte et j'oublie l'amour
+
+Je chante avec l'amour et je garde ton regard
+Il n'y a pas de chemin sans le cœur ni de nuit sans ton regard
+Ton regard et les années passées, c'est tout ce que j'ai
+Entre la tendresse et l'enfance ma vie s'en va

@@ -1,0 +1,33 @@
+id_pregunta,texto_pregunta,tipo_consulta,ground_truth,id_idioma
+1,"Quiero canciones sobre el abrazo, la ternura y tu sonrisa",texto,Canciones cuya temática principal es Amor.,1
+2,"I want songs about love, your hands and your smile",texto,Canciones cuya temática principal es Amor.,2
+3,"Quero músicas sobre tuas mãos, o amor e a ternura",texto,Canciones cuya temática principal es Amor.,3
+4,"Je veux des chansons sur le cœur, l'amour et tes baisers",texto,Canciones cuya temática principal es Amor.,4
+5,"Quiero canciones sobre el adiós, tu recuerdo y la herida",texto,Canciones cuya temática principal es Desamor.,1
+6,"I want songs about the tears, the broken promise and your absence",texto,Canciones cuya temática principal es Desamor.,2
+7,"Quero músicas sobre tua ausência, a solidão e tua lembrança",texto,Canciones cuya temática principal es Desamor.,3
+8,"Je veux des chansons sur la solitude, l'adieu et la promesse brisée",texto,Canciones cuya temática principal es Desamor.,4
+9,"Quiero canciones sobre la playa, la marea y el mar",texto,Canciones cuya temática principal es Mar.,1
+10,"I want songs about the sea, the beach and the lighthouse",texto,Canciones cuya temática principal es Mar.,2
+11,"Quero músicas sobre o barco, o mar e o farol",texto,Canciones cuya temática principal es Mar.,3
+12,"Je veux des chansons sur les vagues, les mouettes et le bateau",texto,Canciones cuya temática principal es Mar.,4
+13,"Quiero canciones sobre el metro, los semáforos y los edificios",texto,Canciones cuya temática principal es Ciudad.,1
+14,"I want songs about the crowd, the subway and the city",texto,Canciones cuya temática principal es Ciudad.,2
+15,"Quero músicas sobre a cidade, as luzes e os prédios",texto,Canciones cuya temática principal es Ciudad.,3
+16,"Je veux des chansons sur le métro, la ville et les lumières",texto,Canciones cuya temática principal es Ciudad.,4
+17,"Quiero canciones sobre el ritmo, los tambores y los amigos",texto,Canciones cuya temática principal es Fiesta.,1
+18,"I want songs about my friends, the dance and the dance floor",texto,Canciones cuya temática principal es Fiesta.,2
+19,"Quero músicas sobre a festa, os tambores e a dança",texto,Canciones cuya temática principal es Fiesta.,3
+20,"Je veux des chansons sur le rythme, les amis et l'aube",texto,Canciones cuya temática principal es Fiesta.,4
+21,"Quiero canciones sobre la abuela, el tiempo y los años idos",texto,Canciones cuya temática principal es Nostalgia.,1
+22,"I want songs about yesterday, my childhood and the hometown",texto,Canciones cuya temática principal es Nostalgia.,2
+23,"Quero músicas sobre o tempo, a vovó e a casa velha",texto,Canciones cuya temática principal es Nostalgia.,3
+24,"Je veux des chansons sur la vieille maison, l'enfance et les vieilles photos",texto,Canciones cuya temática principal es Nostalgia.,4
+25,"Quiero canciones sobre el horizonte, las alas y el viento",texto,Canciones cuya temática principal es Libertad.,1
+26,"I want songs about the road, the highway and the wind",texto,Canciones cuya temática principal es Libertad.,2
+27,"Quero músicas sobre o horizonte, o vento e a liberdade",texto,Canciones cuya temática principal es Libertad.,3
+28,"Je veux des chansons sur la liberté, les ailes et le chemin",texto,Canciones cuya temática principal es Libertad.,4
+29,"Quiero canciones sobre la tormenta, las nubes y la ventana mojada",texto,Canciones cuya temática principal es Lluvia.,1
+30,"I want songs about the thunder, the umbrella and the puddles",texto,Canciones cuya temática principal es Lluvia.,2
+31,"Quero músicas sobre as gotas, o trovão e o guarda-chuva",texto,Canciones cuya temática principal es Lluvia.,3
+32,"Je veux des chansons sur le parapluie, l'orage et le tonnerre",texto,Canciones cuya temática principal es Lluvia.,4

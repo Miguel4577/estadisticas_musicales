@@ -1,0 +1,9 @@
+# Modelos reales (EMBEDDING_BACKEND=real) y agente con Gemini
+torch>=2.2
+transformers>=4.40
+sentence-transformers>=3.0     # MiniLM multilingüe (texto)
+librosa>=0.10                  # carga y remuestreo de audio para CLAP
+soundfile>=0.12
+langgraph>=0.2                 # agente ReAct (opcional)
+langchain-core>=0.3
+langchain-google-genai>=2.0    # Gemini (opcional)

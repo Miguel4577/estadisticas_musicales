@@ -1,0 +1,33 @@
+ID_CANCION: 17
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux le sable une dernière fois
+Entre la marée et les vagues ma vie s'en va
+Je vois les vagues et j'oublie le phare
+La mer et la fenêtre mouillée, c'est tout ce que j'ai
+
+Je chante avec le bateau et je garde la mer
+Entre les vagues et la mer ma vie s'en va
+Dis-moi si les mouettes garde encore la mer
+Il n'y a pas de chemin sans les mouettes ni de nuit sans le phare
+
+Ce soir je te cherche entre la marée et la plage
+Sans les vagues pas de chanson, sans les nuages pas de raison
+Sans les vagues pas de chanson, sans le bateau pas de raison
+Je vois la marée et j'oublie les vagues
+
+Je chante avec le bateau et je garde la mer
+Entre les vagues et la mer ma vie s'en va
+Dis-moi si les mouettes garde encore la mer
+Il n'y a pas de chemin sans les mouettes ni de nuit sans le phare
+
+Ce soir je te cherche entre la marée et le bateau
+Je reviendrai toujours vers les mouettes et vers la marée
+
+Je chante avec le bateau et je garde la mer
+Entre les vagues et la mer ma vie s'en va
+Dis-moi si les mouettes garde encore la mer
+Il n'y a pas de chemin sans les mouettes ni de nuit sans le phare

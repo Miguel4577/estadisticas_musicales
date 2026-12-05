@@ -1,0 +1,33 @@
+ID_CANCION: 375
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre l'enfance et le temps ma vie s'en va
+Je reviendrai toujours vers les années passées et vers la grand-mère
+Sans l'enfance pas de chanson, sans le temps pas de raison
+Les vieilles photos et la vieille maison, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer les années passées et l'enfance
+Dis-moi si l'enfance garde encore le village
+Les années passées et l'enfance, c'est tout ce que j'ai
+Ce soir je te cherche entre la grand-mère et la vieille maison
+
+Je ne veux que la grand-mère et le temps cette nuit
+Sans l'enfance pas de chanson, sans les années passées pas de raison
+Je chante avec les vieilles photos et je garde le village
+Ce soir je te cherche entre l'enfance et l'hier
+
+Avec toi j'ai appris à aimer les années passées et l'enfance
+Dis-moi si l'enfance garde encore le village
+Les années passées et l'enfance, c'est tout ce que j'ai
+Ce soir je te cherche entre la grand-mère et la vieille maison
+
+Je vois la grand-mère et j'oublie les années passées
+Je vois la grand-mère et j'oublie l'enfance
+
+Avec toi j'ai appris à aimer les années passées et l'enfance
+Dis-moi si l'enfance garde encore le village
+Les années passées et l'enfance, c'est tout ce que j'ai
+Ce soir je te cherche entre la grand-mère et la vieille maison

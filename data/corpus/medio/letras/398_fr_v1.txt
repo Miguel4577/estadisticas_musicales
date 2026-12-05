@@ -1,0 +1,33 @@
+ID_CANCION: 398
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Le ciel ouvert et l'horizon, c'est tout ce que j'ai
+Dis-moi si la liberté garde encore l'horizon
+Entre la liberté et le ciel ouvert ma vie s'en va
+Je ne veux que le vent et l'horizon cette nuit
+
+Les ailes et la liberté, c'est tout ce que j'ai
+Je chante avec les ailes et je garde l'horizon
+Je vois l'horizon et j'oublie la liberté
+Dis-moi si les montagnes garde encore le phare
+
+Si le monde s'arrête, je veux les ailes une dernière fois
+Avec toi j'ai appris à aimer la route et les ailes
+Il n'y a pas de chemin sans l'horizon ni de nuit sans la mer
+Ce soir je te cherche entre le ciel ouvert et les montagnes
+
+Les ailes et la liberté, c'est tout ce que j'ai
+Je chante avec les ailes et je garde l'horizon
+Je vois l'horizon et j'oublie la liberté
+Dis-moi si les montagnes garde encore le phare
+
+Dis-moi si les montagnes garde encore le chemin
+Dis-moi si la route garde encore l'horizon
+
+Les ailes et la liberté, c'est tout ce que j'ai
+Je chante avec les ailes et je garde l'horizon
+Je vois l'horizon et j'oublie la liberté
+Dis-moi si les montagnes garde encore le phare

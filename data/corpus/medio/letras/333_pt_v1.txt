@@ -1,0 +1,33 @@
+ID_CANCION: 333
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer o mar com o farol
+Sem a praia não há canção, sem a maré não há razão
+Não há caminho sem a areia nem noite sem a praia
+Sempre vou querer as ondas com a areia
+
+Eu vejo as gaivotas e esqueço o farol
+Só quero a maré e o barco esta noite
+Eu vejo o barco e esqueço o vazio
+As gaivotas e as ondas, é tudo o que eu tenho
+
+Só quero as ondas e as gaivotas esta noite
+Me diz se as gaivotas ainda guarda as ondas
+Só quero as gaivotas e a maré esta noite
+Canto com a areia enquanto sonho com o vazio
+
+Eu vejo as gaivotas e esqueço o farol
+Só quero a maré e o barco esta noite
+Eu vejo o barco e esqueço o vazio
+As gaivotas e as ondas, é tudo o que eu tenho
+
+Hoje procuro você entre a praia e as gaivotas
+Canto com a praia enquanto sonho com a maré
+
+Eu vejo as gaivotas e esqueço o farol
+Só quero a maré e o barco esta noite
+Eu vejo o barco e esqueço o vazio
+As gaivotas e as ondas, é tudo o que eu tenho

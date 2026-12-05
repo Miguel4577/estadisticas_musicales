@@ -1,0 +1,33 @@
+ID_CANCION: 290
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre l'asphalte et les immeubles ma vie s'en va
+Ce soir je te cherche entre la foule et l'asphalte
+Je ne veux que les lumières et la foule cette nuit
+Si le monde s'arrête, je veux les lumières une dernière fois
+
+Entre le métro et les gouttes ma vie s'en va
+Je vois l'asphalte et j'oublie le métro
+Ce soir je te cherche entre la foule et l'asphalte
+L'avenue et les feux rouges, c'est tout ce que j'ai
+
+Ce soir je te cherche entre les feux rouges et la foule
+Entre les immeubles et l'avenue ma vie s'en va
+Je chante avec les feux rouges et je garde l'avenue
+Sans l'asphalte pas de chanson, sans les immeubles pas de raison
+
+Entre le métro et les gouttes ma vie s'en va
+Je vois l'asphalte et j'oublie le métro
+Ce soir je te cherche entre la foule et l'asphalte
+L'avenue et les feux rouges, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer les immeubles et les lumières
+Il n'y a pas de chemin sans la ville ni de nuit sans les immeubles
+
+Entre le métro et les gouttes ma vie s'en va
+Je vois l'asphalte et j'oublie le métro
+Ce soir je te cherche entre la foule et l'asphalte
+L'avenue et les feux rouges, c'est tout ce que j'ai

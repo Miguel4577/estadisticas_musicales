@@ -1,0 +1,33 @@
+ID_CANCION: 512
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoje procuro você entre o tempo e o abraço
+A infância e as fotos antigas, é tudo o que eu tenho
+Entre os anos idos e o tempo a vida vai embora
+Entre as fotos antigas e o tempo a vida vai embora
+
+A casa velha e os anos idos, é tudo o que eu tenho
+Sem a vovó não há canção, sem o ontem não há razão
+Não há caminho sem a vila nem noite sem o abraço
+As fotos antigas e o abraço, é tudo o que eu tenho
+
+Me diz se a vila ainda guarda o abraço
+Canto com o tempo enquanto sonho com a vovó
+Me diz se o ontem ainda guarda o tempo
+Contigo aprendi a querer os anos idos e teus beijos
+
+A casa velha e os anos idos, é tudo o que eu tenho
+Sem a vovó não há canção, sem o ontem não há razão
+Não há caminho sem a vila nem noite sem o abraço
+As fotos antigas e o abraço, é tudo o que eu tenho
+
+Me diz se o ontem ainda guarda os anos idos
+Contigo aprendi a querer a casa velha e o tempo
+
+A casa velha e os anos idos, é tudo o que eu tenho
+Sem a vovó não há canção, sem o ontem não há razão
+Não há caminho sem a vila nem noite sem o abraço
+As fotos antigas e o abraço, é tudo o que eu tenho

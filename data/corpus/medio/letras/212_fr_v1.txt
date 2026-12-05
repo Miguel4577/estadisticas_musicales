@@ -1,0 +1,33 @@
+ID_CANCION: 212
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la plage et la marée ma vie s'en va
+Ce soir je te cherche entre la plage et le parapluie
+Dis-moi si les vagues garde encore le phare
+Dis-moi si la plage garde encore la marée
+
+Entre le bateau et le sable ma vie s'en va
+Je vois les mouettes et j'oublie les vagues
+Avec toi j'ai appris à aimer le sable et les mouettes
+Avec toi j'ai appris à aimer les mouettes et la marée
+
+Si le monde s'arrête, je veux les vagues une dernière fois
+Je chante avec les vagues et je garde les mouettes
+Dis-moi si la mer garde encore la marée
+Entre la mer et le sable ma vie s'en va
+
+Entre le bateau et le sable ma vie s'en va
+Je vois les mouettes et j'oublie les vagues
+Avec toi j'ai appris à aimer le sable et les mouettes
+Avec toi j'ai appris à aimer les mouettes et la marée
+
+Sans les vagues pas de chanson, sans les nuages pas de raison
+Je ne veux que la plage et les vagues cette nuit
+
+Entre le bateau et le sable ma vie s'en va
+Je vois les mouettes et j'oublie les vagues
+Avec toi j'ai appris à aimer le sable et les mouettes
+Avec toi j'ai appris à aimer les mouettes et la marée

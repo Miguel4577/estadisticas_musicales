@@ -1,0 +1,33 @@
+ID_CANCION: 392
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers le sable et vers le phare
+Ce soir je te cherche entre le sable et le vide
+Avec toi j'ai appris à aimer le phare et le sable
+Je ne veux que le phare et les mouettes cette nuit
+
+Je ne veux que le sable et la plage cette nuit
+Si le monde s'arrête, je veux le sable une dernière fois
+Avec toi j'ai appris à aimer le sable et le phare
+Sans le bateau pas de chanson, sans le phare pas de raison
+
+Je ne veux que le phare et la mer cette nuit
+Je ne veux que les vagues et les mouettes cette nuit
+Ce soir je te cherche entre les vagues et le sable
+La plage et le phare, c'est tout ce que j'ai
+
+Je ne veux que le sable et la plage cette nuit
+Si le monde s'arrête, je veux le sable une dernière fois
+Avec toi j'ai appris à aimer le sable et le phare
+Sans le bateau pas de chanson, sans le phare pas de raison
+
+Avec toi j'ai appris à aimer la mer et les mouettes
+Entre le phare et la mer ma vie s'en va
+
+Je ne veux que le sable et la plage cette nuit
+Si le monde s'arrête, je veux le sable une dernière fois
+Avec toi j'ai appris à aimer le sable et le phare
+Sans le bateau pas de chanson, sans le phare pas de raison

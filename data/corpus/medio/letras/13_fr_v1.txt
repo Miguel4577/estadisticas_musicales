@@ -1,0 +1,33 @@
+ID_CANCION: 13
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+L'horizon et l'aube, c'est tout ce que j'ai
+Dis-moi si le ciel ouvert garde encore les montagnes
+Si le monde s'arrête, je veux le chemin une dernière fois
+Dis-moi si la liberté garde encore le chemin
+
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans les montagnes
+Je chante avec le ciel ouvert et je garde la route
+Il n'y a pas de chemin sans les montagnes ni de nuit sans la route
+Sans le chemin pas de chanson, sans la piste pas de raison
+
+Je reviendrai toujours vers le chemin et vers la liberté
+Je chante avec le chemin et je garde les ailes
+Les ailes et les amis, c'est tout ce que j'ai
+Il n'y a pas de chemin sans la liberté ni de nuit sans les tambours
+
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans les montagnes
+Je chante avec le ciel ouvert et je garde la route
+Il n'y a pas de chemin sans les montagnes ni de nuit sans la route
+Sans le chemin pas de chanson, sans la piste pas de raison
+
+Je ne veux que le ciel ouvert et le vent cette nuit
+Le ciel ouvert et les montagnes, c'est tout ce que j'ai
+
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans les montagnes
+Je chante avec le ciel ouvert et je garde la route
+Il n'y a pas de chemin sans les montagnes ni de nuit sans la route
+Sans le chemin pas de chanson, sans la piste pas de raison

@@ -1,0 +1,33 @@
+ID_CANCION: 541
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois la tendresse et j'oublie l'amour
+Si le monde s'arrête, je veux le cœur une dernière fois
+Si le monde s'arrête, je veux tes baisers une dernière fois
+Je chante avec l'étreinte et je garde le cœur
+
+Il n'y a pas de chemin sans ton sourire ni de nuit sans l'étreinte
+Avec toi j'ai appris à aimer tes mains et la tendresse
+Sans tes mains pas de chanson, sans tes baisers pas de raison
+Sans l'étreinte pas de chanson, sans la tendresse pas de raison
+
+Je vois le cœur et j'oublie l'étreinte
+Sans l'étreinte pas de chanson, sans tes mains pas de raison
+Je reviendrai toujours vers tes mains et vers ton regard
+Entre ton regard et le cœur ma vie s'en va
+
+Il n'y a pas de chemin sans ton sourire ni de nuit sans l'étreinte
+Avec toi j'ai appris à aimer tes mains et la tendresse
+Sans tes mains pas de chanson, sans tes baisers pas de raison
+Sans l'étreinte pas de chanson, sans la tendresse pas de raison
+
+Ton regard et tes baisers, c'est tout ce que j'ai
+Je chante avec l'étreinte et je garde le métro
+
+Il n'y a pas de chemin sans ton sourire ni de nuit sans l'étreinte
+Avec toi j'ai appris à aimer tes mains et la tendresse
+Sans tes mains pas de chanson, sans tes baisers pas de raison
+Sans l'étreinte pas de chanson, sans la tendresse pas de raison

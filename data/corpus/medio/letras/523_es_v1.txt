@@ -1,0 +1,33 @@
+ID_CANCION: 523
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer la marea y la fiesta
+Las olas me recuerda tu nombre y las gaviotas
+Entre el barco y las gaviotas se me va la vida
+Hoy te busco entre el faro y las gaviotas
+
+Dime si el faro todavía guarda la playa
+El faro y la playa, eso es todo lo que tengo
+El faro y la música, eso es todo lo que tengo
+El mar y el faro, eso es todo lo que tengo
+
+Entre la playa y el baile se me va la vida
+Siempre volveré hacia las olas y hacia la playa
+Hoy te busco entre el mar y la arena
+Siempre volveré hacia las olas y hacia la arena
+
+Dime si el faro todavía guarda la playa
+El faro y la playa, eso es todo lo que tengo
+El faro y la música, eso es todo lo que tengo
+El mar y el faro, eso es todo lo que tengo
+
+Solo pido el barco y el baile esta noche
+Canto con la marea mientras sueño con el faro
+
+Dime si el faro todavía guarda la playa
+El faro y la playa, eso es todo lo que tengo
+El faro y la música, eso es todo lo que tengo
+El mar y el faro, eso es todo lo que tengo

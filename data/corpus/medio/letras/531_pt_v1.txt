@@ -1,0 +1,33 @@
+ID_CANCION: 531
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero o céu aberto e as montanhas esta noite
+Só quero o vento e a liberdade esta noite
+Sem as montanhas não há canção, sem a estrada não há razão
+Não há caminho sem a estrada nem noite sem a liberdade
+
+Sempre vou querer a liberdade com o céu aberto
+As asas e a estrada, é tudo o que eu tenho
+Sempre vou querer a estrada com o céu aberto
+Me diz se o horizonte ainda guarda as fotos antigas
+
+Me diz se o caminho ainda guarda a liberdade
+Sempre vou querer a liberdade com a vovó
+Entre a estrada e o horizonte a vida vai embora
+Entre o caminho e as montanhas a vida vai embora
+
+Sempre vou querer a liberdade com o céu aberto
+As asas e a estrada, é tudo o que eu tenho
+Sempre vou querer a estrada com o céu aberto
+Me diz se o horizonte ainda guarda as fotos antigas
+
+Sempre vou querer as asas com o horizonte
+Sempre vou querer o céu aberto com a liberdade
+
+Sempre vou querer a liberdade com o céu aberto
+As asas e a estrada, é tudo o que eu tenho
+Sempre vou querer a estrada com o céu aberto
+Me diz se o horizonte ainda guarda as fotos antigas

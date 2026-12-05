@@ -1,0 +1,33 @@
+ID_CANCION: 504
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si l'horizon garde encore le chemin
+Je reviendrai toujours vers l'horizon et vers le vent
+Il n'y a pas de chemin sans le vent ni de nuit sans le chemin
+Ce soir je te cherche entre les montagnes et la fête
+
+Avec toi j'ai appris à aimer l'horizon et les montagnes
+Je chante avec le vent et je garde la danse
+Sans l'horizon pas de chanson, sans les montagnes pas de raison
+Il n'y a pas de chemin sans la liberté ni de nuit sans les ailes
+
+Je chante avec les ailes et je garde le chemin
+Ce soir je te cherche entre l'horizon et le chemin
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Il n'y a pas de chemin sans le chemin ni de nuit sans les tambours
+
+Avec toi j'ai appris à aimer l'horizon et les montagnes
+Je chante avec le vent et je garde la danse
+Sans l'horizon pas de chanson, sans les montagnes pas de raison
+Il n'y a pas de chemin sans la liberté ni de nuit sans les ailes
+
+Je vois le vent et j'oublie les ailes
+Avec toi j'ai appris à aimer le vent et les montagnes
+
+Avec toi j'ai appris à aimer l'horizon et les montagnes
+Je chante avec le vent et je garde la danse
+Sans l'horizon pas de chanson, sans les montagnes pas de raison
+Il n'y a pas de chemin sans la liberté ni de nuit sans les ailes

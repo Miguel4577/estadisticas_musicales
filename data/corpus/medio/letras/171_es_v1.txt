@@ -1,0 +1,33 @@
+ID_CANCION: 171
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con la madrugada mientras sueño con las fotos viejas
+Solo pido el baile y la fiesta esta noche
+Hoy te busco entre el baile y la madrugada
+El baile me recuerda tu nombre y la madrugada
+
+Canto con el ritmo mientras sueño con la música
+Contigo aprendí a querer los amigos y los tambores
+El ritmo y la madrugada, eso es todo lo que tengo
+Canto con la madrugada mientras sueño con la música
+
+Y si el mundo se acaba, quiero el baile por última vez
+La fiesta me recuerda tu nombre y el ayer
+Y si el mundo se acaba, quiero la madrugada por última vez
+Solo pido el baile y el pueblo esta noche
+
+Canto con el ritmo mientras sueño con la música
+Contigo aprendí a querer los amigos y los tambores
+El ritmo y la madrugada, eso es todo lo que tengo
+Canto con la madrugada mientras sueño con la música
+
+No hay camino sin el baile ni noche sin la madrugada
+El baile me recuerda tu nombre y la fiesta
+
+Canto con el ritmo mientras sueño con la música
+Contigo aprendí a querer los amigos y los tambores
+El ritmo y la madrugada, eso es todo lo que tengo
+Canto con la madrugada mientras sueño con la música

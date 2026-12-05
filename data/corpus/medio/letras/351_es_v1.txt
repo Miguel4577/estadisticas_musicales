@@ -1,0 +1,33 @@
+ID_CANCION: 351
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el olvido y tu sonrisa esta noche
+Solo pido el adiós y tu ausencia esta noche
+Dime si el olvido todavía guarda la soledad
+Las lágrimas me recuerda tu nombre y la herida
+
+No hay camino sin tu ausencia ni noche sin el vacío
+Y si el mundo se acaba, quiero tu recuerdo por última vez
+Canto con la herida mientras sueño con tu recuerdo
+Entre la herida y el adiós se me va la vida
+
+No hay camino sin el olvido ni noche sin tu ausencia
+Cuando veo tu recuerdo pienso en las lágrimas
+Entre el olvido y el vacío se me va la vida
+Y si el mundo se acaba, quiero tu recuerdo por última vez
+
+No hay camino sin tu ausencia ni noche sin el vacío
+Y si el mundo se acaba, quiero tu recuerdo por última vez
+Canto con la herida mientras sueño con tu recuerdo
+Entre la herida y el adiós se me va la vida
+
+Siempre volveré hacia el adiós y hacia la ternura
+Siempre volveré hacia el vacío y hacia la ternura
+
+No hay camino sin tu ausencia ni noche sin el vacío
+Y si el mundo se acaba, quiero tu recuerdo por última vez
+Canto con la herida mientras sueño con tu recuerdo
+Entre la herida y el adiós se me va la vida

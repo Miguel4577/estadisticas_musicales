@@ -1,0 +1,33 @@
+ID_CANCION: 283
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con los edificios mientras sueño con los semáforos
+Cuando veo las luces pienso en la multitud
+Canto con los edificios mientras sueño con la soledad
+Dime si la multitud todavía guarda las luces
+
+Y si el mundo se acaba, quiero el asfalto por última vez
+Cuando veo las luces pienso en la herida
+Cuando veo la multitud pienso en los edificios
+Hoy te busco entre las luces y los semáforos
+
+Cuando veo los semáforos pienso en la avenida
+Dime si los semáforos todavía guarda el asfalto
+Hoy te busco entre el asfalto y la multitud
+Cuando veo el asfalto pienso en la ciudad
+
+Y si el mundo se acaba, quiero el asfalto por última vez
+Cuando veo las luces pienso en la herida
+Cuando veo la multitud pienso en los edificios
+Hoy te busco entre las luces y los semáforos
+
+Contigo aprendí a querer la avenida y los semáforos
+No hay camino sin la multitud ni noche sin tu recuerdo
+
+Y si el mundo se acaba, quiero el asfalto por última vez
+Cuando veo las luces pienso en la herida
+Cuando veo la multitud pienso en los edificios
+Hoy te busco entre las luces y los semáforos

@@ -1,0 +1,33 @@
+ID_CANCION: 252
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el corazón y la ternura esta noche
+No hay camino sin el corazón ni noche sin la herida
+El abrazo me recuerda tu nombre y tus manos
+Entre tu sonrisa y el abrazo se me va la vida
+
+Siempre volveré hacia el abrazo y hacia el amor
+Hoy te busco entre la ternura y tus manos
+Dime si el amor todavía guarda la ternura
+No hay camino sin el corazón ni noche sin tu recuerdo
+
+Entre la ternura y el corazón se me va la vida
+Cuando veo la ternura pienso en tus besos
+Siempre volveré hacia el amor y hacia la ternura
+El abrazo me recuerda tu nombre y la ternura
+
+Siempre volveré hacia el abrazo y hacia el amor
+Hoy te busco entre la ternura y tus manos
+Dime si el amor todavía guarda la ternura
+No hay camino sin el corazón ni noche sin tu recuerdo
+
+Dime si tus besos todavía guarda el amor
+No hay camino sin tu sonrisa ni noche sin tu mirada
+
+Siempre volveré hacia el abrazo y hacia el amor
+Hoy te busco entre la ternura y tus manos
+Dime si el amor todavía guarda la ternura
+No hay camino sin el corazón ni noche sin tu recuerdo

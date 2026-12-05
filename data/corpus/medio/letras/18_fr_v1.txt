@@ -1,0 +1,33 @@
+ID_CANCION: 18
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Il n'y a pas de chemin sans le parapluie ni de nuit sans les flaques
+Avec toi j'ai appris à aimer le parapluie et les flaques
+Avec toi j'ai appris à aimer le tonnerre et l'orage
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans la pluie
+
+Les gouttes et le parapluie, c'est tout ce que j'ai
+Je chante avec l'orage et je garde le tonnerre
+Je reviendrai toujours vers les gouttes et vers la pluie
+Sans l'orage pas de chanson, sans le parapluie pas de raison
+
+Je reviendrai toujours vers les flaques et vers la fenêtre mouillée
+Le parapluie et le tonnerre, c'est tout ce que j'ai
+Je chante avec le tonnerre et je garde l'orage
+Les gouttes et la fenêtre mouillée, c'est tout ce que j'ai
+
+Les gouttes et le parapluie, c'est tout ce que j'ai
+Je chante avec l'orage et je garde le tonnerre
+Je reviendrai toujours vers les gouttes et vers la pluie
+Sans l'orage pas de chanson, sans le parapluie pas de raison
+
+Je chante avec la fenêtre mouillée et je garde la pluie
+Les flaques et les nuages, c'est tout ce que j'ai
+
+Les gouttes et le parapluie, c'est tout ce que j'ai
+Je chante avec l'orage et je garde le tonnerre
+Je reviendrai toujours vers les gouttes et vers la pluie
+Sans l'orage pas de chanson, sans le parapluie pas de raison

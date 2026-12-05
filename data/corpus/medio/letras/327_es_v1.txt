@@ -1,0 +1,33 @@
+ID_CANCION: 327
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La música me recuerda tu nombre y el ritmo
+Y si el mundo se acaba, quiero el baile por última vez
+Solo pido la fiesta y las alas esta noche
+Solo pido la madrugada y la pista esta noche
+
+Dime si la fiesta todavía guarda el ritmo
+Canto con los tambores mientras sueño con la fiesta
+Contigo aprendí a querer los tambores y el ritmo
+Canto con el ritmo mientras sueño con el baile
+
+Hoy te busco entre el ritmo y los amigos
+Los tambores me recuerda tu nombre y los amigos
+Hoy te busco entre los amigos y el baile
+Solo pido la fiesta y el ritmo esta noche
+
+Dime si la fiesta todavía guarda el ritmo
+Canto con los tambores mientras sueño con la fiesta
+Contigo aprendí a querer los tambores y el ritmo
+Canto con el ritmo mientras sueño con el baile
+
+Contigo aprendí a querer la música y el baile
+Los tambores me recuerda tu nombre y la madrugada
+
+Dime si la fiesta todavía guarda el ritmo
+Canto con los tambores mientras sueño con la fiesta
+Contigo aprendí a querer los tambores y el ritmo
+Canto con el ritmo mientras sueño con el baile

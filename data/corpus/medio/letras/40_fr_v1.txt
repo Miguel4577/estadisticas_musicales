@@ -1,0 +1,33 @@
+ID_CANCION: 40
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Il n'y a pas de chemin sans le village ni de nuit sans la piste
+Il n'y a pas de chemin sans les vieilles photos ni de nuit sans le village
+Je ne veux que les années passées et l'enfance cette nuit
+Je reviendrai toujours vers le village et vers le temps
+
+Entre l'enfance et la vieille maison ma vie s'en va
+Je vois le temps et j'oublie les vieilles photos
+Ce soir je te cherche entre la grand-mère et l'enfance
+Entre le temps et les vieilles photos ma vie s'en va
+
+Je ne veux que le temps et l'enfance cette nuit
+Entre les années passées et les vieilles photos ma vie s'en va
+Entre le village et la grand-mère ma vie s'en va
+Sans les vieilles photos pas de chanson, sans l'hier pas de raison
+
+Entre l'enfance et la vieille maison ma vie s'en va
+Je vois le temps et j'oublie les vieilles photos
+Ce soir je te cherche entre la grand-mère et l'enfance
+Entre le temps et les vieilles photos ma vie s'en va
+
+La grand-mère et le temps, c'est tout ce que j'ai
+Je vois l'enfance et j'oublie la grand-mère
+
+Entre l'enfance et la vieille maison ma vie s'en va
+Je vois le temps et j'oublie les vieilles photos
+Ce soir je te cherche entre la grand-mère et l'enfance
+Entre le temps et les vieilles photos ma vie s'en va

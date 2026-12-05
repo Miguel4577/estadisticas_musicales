@@ -1,0 +1,33 @@
+ID_CANCION: 374
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans les flaques pas de chanson, sans l'orage pas de raison
+Entre le tonnerre et les gouttes ma vie s'en va
+Ce soir je te cherche entre la pluie et la fenêtre mouillée
+Je vois la pluie et j'oublie le parapluie
+
+Je chante avec le tonnerre et je garde le parapluie
+Avec toi j'ai appris à aimer le tonnerre et l'orage
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans la vieille maison
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans les gouttes
+
+Entre la fenêtre mouillée et les vieilles photos ma vie s'en va
+Je ne veux que le tonnerre et les nuages cette nuit
+Je vois les nuages et j'oublie les flaques
+Je ne veux que le tonnerre et le parapluie cette nuit
+
+Je chante avec le tonnerre et je garde le parapluie
+Avec toi j'ai appris à aimer le tonnerre et l'orage
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans la vieille maison
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans les gouttes
+
+Sans les flaques pas de chanson, sans le tonnerre pas de raison
+Il n'y a pas de chemin sans la pluie ni de nuit sans la fenêtre mouillée
+
+Je chante avec le tonnerre et je garde le parapluie
+Avec toi j'ai appris à aimer le tonnerre et l'orage
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans la vieille maison
+Il n'y a pas de chemin sans la fenêtre mouillée ni de nuit sans les gouttes

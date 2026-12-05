@@ -1,0 +1,33 @@
+ID_CANCION: 193
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las lágrimas me recuerda tu nombre y el vacío
+Y si el mundo se acaba, quiero tu ausencia por última vez
+Cuando veo las lágrimas pienso en tu ausencia
+El adiós y la soledad, eso es todo lo que tengo
+
+Dime si el olvido todavía guarda tu ausencia
+El olvido me recuerda tu nombre y la multitud
+Cuando veo el vacío pienso en el adiós
+Contigo aprendí a querer las lágrimas y los edificios
+
+Cuando veo la herida pienso en la soledad
+El adiós y la soledad, eso es todo lo que tengo
+Contigo aprendí a querer tu recuerdo y tu ausencia
+Y si el mundo se acaba, quiero el adiós por última vez
+
+Dime si el olvido todavía guarda tu ausencia
+El olvido me recuerda tu nombre y la multitud
+Cuando veo el vacío pienso en el adiós
+Contigo aprendí a querer las lágrimas y los edificios
+
+Contigo aprendí a querer las lágrimas y el adiós
+Y si el mundo se acaba, quiero la herida por última vez
+
+Dime si el olvido todavía guarda tu ausencia
+El olvido me recuerda tu nombre y la multitud
+Cuando veo el vacío pienso en el adiós
+Contigo aprendí a querer las lágrimas y los edificios

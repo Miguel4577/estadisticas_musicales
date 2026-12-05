@@ -1,0 +1,33 @@
+ID_CANCION: 159
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El barco y las olas, eso es todo lo que tengo
+No hay camino sin la marea ni noche sin la arena
+Canto con las gaviotas mientras sueño con el mar
+Cuando veo el barco pienso en la arena
+
+Entre la arena y las olas se me va la vida
+Siempre volveré hacia las olas y hacia el mar
+Hoy te busco entre las olas y las gaviotas
+No hay camino sin las gaviotas ni noche sin el vacío
+
+El faro me recuerda tu nombre y el barco
+El faro me recuerda tu nombre y las olas
+El barco y el olvido, eso es todo lo que tengo
+Canto con la marea mientras sueño con el mar
+
+Entre la arena y las olas se me va la vida
+Siempre volveré hacia las olas y hacia el mar
+Hoy te busco entre las olas y las gaviotas
+No hay camino sin las gaviotas ni noche sin el vacío
+
+Hoy te busco entre la playa y el faro
+Cuando veo la playa pienso en la soledad
+
+Entre la arena y las olas se me va la vida
+Siempre volveré hacia las olas y hacia el mar
+Hoy te busco entre las olas y las gaviotas
+No hay camino sin las gaviotas ni noche sin el vacío

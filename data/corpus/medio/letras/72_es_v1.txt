@@ -1,0 +1,33 @@
+ID_CANCION: 72
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la playa pienso en la marea
+Solo pido el mar y los amigos esta noche
+Canto con la marea mientras sueño con la arena
+Y si el mundo se acaba, quiero las gaviotas por última vez
+
+No hay camino sin la playa ni noche sin la marea
+Entre el barco y el baile se me va la vida
+Entre las olas y el mar se me va la vida
+El faro me recuerda tu nombre y la madrugada
+
+Siempre volveré hacia las olas y hacia el faro
+No hay camino sin las gaviotas ni noche sin el ritmo
+Dime si el barco todavía guarda el mar
+Solo pido las olas y la playa esta noche
+
+No hay camino sin la playa ni noche sin la marea
+Entre el barco y el baile se me va la vida
+Entre las olas y el mar se me va la vida
+El faro me recuerda tu nombre y la madrugada
+
+Contigo aprendí a querer la marea y el mar
+Entre el faro y la marea se me va la vida
+
+No hay camino sin la playa ni noche sin la marea
+Entre el barco y el baile se me va la vida
+Entre las olas y el mar se me va la vida
+El faro me recuerda tu nombre y la madrugada

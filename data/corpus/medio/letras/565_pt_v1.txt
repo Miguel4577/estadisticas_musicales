@@ -1,0 +1,33 @@
+ID_CANCION: 565
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+A pista e os tambores, é tudo o que eu tenho
+Sempre vou querer a festa com os amigos
+Contigo aprendi a querer o ritmo e os amigos
+Só quero o ritmo e a madrugada esta noite
+
+Canto com a festa enquanto sonho com o ritmo
+Eu vejo a música e esqueço o ritmo
+Se o mundo acabar, quero a madrugada uma última vez
+Me diz se a dança ainda guarda a vovó
+
+Sem a madrugada não há canção, sem a festa não há razão
+Me diz se a madrugada ainda guarda a festa
+Se o mundo acabar, quero a madrugada uma última vez
+Se o mundo acabar, quero o ritmo uma última vez
+
+Canto com a festa enquanto sonho com o ritmo
+Eu vejo a música e esqueço o ritmo
+Se o mundo acabar, quero a madrugada uma última vez
+Me diz se a dança ainda guarda a vovó
+
+Eu vejo a festa e esqueço o ritmo
+Canto com o ritmo enquanto sonho com a vila
+
+Canto com a festa enquanto sonho com o ritmo
+Eu vejo a música e esqueço o ritmo
+Se o mundo acabar, quero a madrugada uma última vez
+Me diz se a dança ainda guarda a vovó

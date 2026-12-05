@@ -1,0 +1,33 @@
+ID_CANCION: 583
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con la arena mientras sueño con las gaviotas
+El faro me recuerda tu nombre y las olas
+Las olas me recuerda tu nombre y las montañas
+Contigo aprendí a querer el mar y el faro
+
+Hoy te busco entre la marea y el barco
+No hay camino sin la playa ni noche sin el mar
+Siempre volveré hacia la arena y hacia las olas
+Siempre volveré hacia el faro y hacia las olas
+
+Las olas y la marea, eso es todo lo que tengo
+Hoy te busco entre la marea y las olas
+El barco y la playa, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las gaviotas por última vez
+
+Hoy te busco entre la marea y el barco
+No hay camino sin la playa ni noche sin el mar
+Siempre volveré hacia la arena y hacia las olas
+Siempre volveré hacia el faro y hacia las olas
+
+Entre las gaviotas y las montañas se me va la vida
+Canto con el barco mientras sueño con la marea
+
+Hoy te busco entre la marea y el barco
+No hay camino sin la playa ni noche sin el mar
+Siempre volveré hacia la arena y hacia las olas
+Siempre volveré hacia el faro y hacia las olas

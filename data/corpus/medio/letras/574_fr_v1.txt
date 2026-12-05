@@ -1,0 +1,33 @@
+ID_CANCION: 574
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Avec toi j'ai appris à aimer les lumières et l'asphalte
+Les lumières et les feux rouges, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les lumières ni de nuit sans les immeubles
+Je reviendrai toujours vers le métro et vers l'asphalte
+
+Sans la ville pas de chanson, sans les feux rouges pas de raison
+Je reviendrai toujours vers le métro et vers la ville
+Je ne veux que l'avenue et la foule cette nuit
+Je reviendrai toujours vers la ville et vers les lumières
+
+Si le monde s'arrête, je veux la foule une dernière fois
+Je vois la ville et j'oublie le métro
+Je chante avec les feux rouges et je garde l'asphalte
+Sans la ville pas de chanson, sans les immeubles pas de raison
+
+Sans la ville pas de chanson, sans les feux rouges pas de raison
+Je reviendrai toujours vers le métro et vers la ville
+Je ne veux que l'avenue et la foule cette nuit
+Je reviendrai toujours vers la ville et vers les lumières
+
+Je reviendrai toujours vers la ville et vers les feux rouges
+Ce soir je te cherche entre la ville et l'asphalte
+
+Sans la ville pas de chanson, sans les feux rouges pas de raison
+Je reviendrai toujours vers le métro et vers la ville
+Je ne veux que l'avenue et la foule cette nuit
+Je reviendrai toujours vers la ville et vers les lumières

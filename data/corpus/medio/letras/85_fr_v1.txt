@@ -1,0 +1,33 @@
+ID_CANCION: 85
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois la marée et j'oublie le sable
+Avec toi j'ai appris à aimer la plage et les mouettes
+Je chante avec la marée et je garde le bateau
+Entre le bateau et la plage ma vie s'en va
+
+Ce soir je te cherche entre la plage et la marée
+Avec toi j'ai appris à aimer la plage et la mer
+Je ne veux que le phare et la plage cette nuit
+Je vois la plage et j'oublie la musique
+
+Je chante avec le bateau et je garde les mouettes
+Je vois la mer et j'oublie le phare
+Je reviendrai toujours vers le sable et vers la mer
+Avec toi j'ai appris à aimer la plage et la mer
+
+Ce soir je te cherche entre la plage et la marée
+Avec toi j'ai appris à aimer la plage et la mer
+Je ne veux que le phare et la plage cette nuit
+Je vois la plage et j'oublie la musique
+
+Je ne veux que le phare et les vagues cette nuit
+Il n'y a pas de chemin sans la plage ni de nuit sans le phare
+
+Ce soir je te cherche entre la plage et la marée
+Avec toi j'ai appris à aimer la plage et la mer
+Je ne veux que le phare et la plage cette nuit
+Je vois la plage et j'oublie la musique

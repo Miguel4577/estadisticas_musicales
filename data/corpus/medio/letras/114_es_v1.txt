@@ -1,0 +1,33 @@
+ID_CANCION: 114
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo el vacío pienso en la soledad
+No hay camino sin tu recuerdo ni noche sin el vacío
+Entre el vacío y tu recuerdo se me va la vida
+Entre la herida y el adiós se me va la vida
+
+Y si el mundo se acaba, quiero el olvido por última vez
+Siempre volveré hacia tu recuerdo y hacia el adiós
+Y si el mundo se acaba, quiero el olvido por última vez
+Solo pido tu recuerdo y el metro esta noche
+
+Contigo aprendí a querer el adiós y las lágrimas
+Solo pido la herida y el adiós esta noche
+Dime si tu ausencia todavía guarda el olvido
+Tu ausencia y la soledad, eso es todo lo que tengo
+
+Y si el mundo se acaba, quiero el olvido por última vez
+Siempre volveré hacia tu recuerdo y hacia el adiós
+Y si el mundo se acaba, quiero el olvido por última vez
+Solo pido tu recuerdo y el metro esta noche
+
+Y si el mundo se acaba, quiero la herida por última vez
+Cuando veo tu recuerdo pienso en el vacío
+
+Y si el mundo se acaba, quiero el olvido por última vez
+Siempre volveré hacia tu recuerdo y hacia el adiós
+Y si el mundo se acaba, quiero el olvido por última vez
+Solo pido tu recuerdo y el metro esta noche

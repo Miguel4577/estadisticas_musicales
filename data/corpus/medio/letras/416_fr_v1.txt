@@ -1,0 +1,33 @@
+ID_CANCION: 416
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Avec toi j'ai appris à aimer la danse et les amis
+La fête et les amis, c'est tout ce que j'ai
+Je chante avec les tambours et je garde la danse
+Ce soir je te cherche entre le rythme et tes baisers
+
+Je vois les amis et j'oublie les tambours
+Dis-moi si la musique garde encore la danse
+Les amis et la musique, c'est tout ce que j'ai
+Entre les tambours et la fête ma vie s'en va
+
+Si le monde s'arrête, je veux le rythme une dernière fois
+Ce soir je te cherche entre les tambours et la fête
+Je reviendrai toujours vers la musique et vers le rythme
+Ce soir je te cherche entre les amis et la piste
+
+Je vois les amis et j'oublie les tambours
+Dis-moi si la musique garde encore la danse
+Les amis et la musique, c'est tout ce que j'ai
+Entre les tambours et la fête ma vie s'en va
+
+Je chante avec la fête et je garde la musique
+Si le monde s'arrête, je veux la fête une dernière fois
+
+Je vois les amis et j'oublie les tambours
+Dis-moi si la musique garde encore la danse
+Les amis et la musique, c'est tout ce que j'ai
+Entre les tambours et la fête ma vie s'en va

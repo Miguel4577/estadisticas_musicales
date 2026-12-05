@@ -1,0 +1,33 @@
+ID_CANCION: 277
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer a cidade com tua lembrança
+Me diz se a avenida ainda guarda a multidão
+O metrô e as luzes, é tudo o que eu tenho
+Não há caminho sem o metrô nem noite sem as luzes
+
+Se o mundo acabar, quero os prédios uma última vez
+Canto com a cidade enquanto sonho com o asfalto
+Sem os prédios não há canção, sem o metrô não há razão
+Só quero o metrô e a cidade esta noite
+
+A cidade e os semáforos, é tudo o que eu tenho
+Hoje procuro você entre os prédios e a multidão
+Se o mundo acabar, quero os semáforos uma última vez
+Contigo aprendi a querer os semáforos e a avenida
+
+Se o mundo acabar, quero os prédios uma última vez
+Canto com a cidade enquanto sonho com o asfalto
+Sem os prédios não há canção, sem o metrô não há razão
+Só quero o metrô e a cidade esta noite
+
+Não há caminho sem a multidão nem noite sem o metrô
+Se o mundo acabar, quero os prédios uma última vez
+
+Se o mundo acabar, quero os prédios uma última vez
+Canto com a cidade enquanto sonho com o asfalto
+Sem os prédios não há canção, sem o metrô não há razão
+Só quero o metrô e a cidade esta noite

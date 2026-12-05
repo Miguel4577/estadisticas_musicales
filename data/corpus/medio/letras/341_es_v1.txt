@@ -1,0 +1,33 @@
+ID_CANCION: 341
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero la lluvia por última vez
+Y si el mundo se acaba, quiero las gotas por última vez
+Contigo aprendí a querer los charcos y el trueno
+Contigo aprendí a querer las gotas y las nubes
+
+No hay camino sin la tormenta ni noche sin la ventana mojada
+Dime si las gotas todavía guarda el trueno
+No hay camino sin los charcos ni noche sin la ventana mojada
+Hoy te busco entre la ventana mojada y el paraguas
+
+Entre el trueno y las gotas se me va la vida
+Contigo aprendí a querer las gotas y el paraguas
+No hay camino sin las gotas ni noche sin el paraguas
+La lluvia y las gotas, eso es todo lo que tengo
+
+No hay camino sin la tormenta ni noche sin la ventana mojada
+Dime si las gotas todavía guarda el trueno
+No hay camino sin los charcos ni noche sin la ventana mojada
+Hoy te busco entre la ventana mojada y el paraguas
+
+Contigo aprendí a querer el paraguas y la abuela
+No hay camino sin el trueno ni noche sin la ventana mojada
+
+No hay camino sin la tormenta ni noche sin la ventana mojada
+Dime si las gotas todavía guarda el trueno
+No hay camino sin los charcos ni noche sin la ventana mojada
+Hoy te busco entre la ventana mojada y el paraguas

@@ -1,0 +1,33 @@
+ID_CANCION: 39
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je chante avec l'orage et je garde la fenêtre mouillée
+Je vois les flaques et j'oublie l'étreinte
+Je reviendrai toujours vers la fenêtre mouillée et vers les gouttes
+Les nuages et le tonnerre, c'est tout ce que j'ai
+
+Sans la fenêtre mouillée pas de chanson, sans les flaques pas de raison
+Les flaques et les gouttes, c'est tout ce que j'ai
+Je reviendrai toujours vers le tonnerre et vers les nuages
+Entre le parapluie et les gouttes ma vie s'en va
+
+Les gouttes et l'orage, c'est tout ce que j'ai
+Sans les flaques pas de chanson, sans les nuages pas de raison
+Ce soir je te cherche entre les nuages et les flaques
+Il n'y a pas de chemin sans les gouttes ni de nuit sans les flaques
+
+Sans la fenêtre mouillée pas de chanson, sans les flaques pas de raison
+Les flaques et les gouttes, c'est tout ce que j'ai
+Je reviendrai toujours vers le tonnerre et vers les nuages
+Entre le parapluie et les gouttes ma vie s'en va
+
+Ce soir je te cherche entre la fenêtre mouillée et tes mains
+Je chante avec la fenêtre mouillée et je garde les nuages
+
+Sans la fenêtre mouillée pas de chanson, sans les flaques pas de raison
+Les flaques et les gouttes, c'est tout ce que j'ai
+Je reviendrai toujours vers le tonnerre et vers les nuages
+Entre le parapluie et les gouttes ma vie s'en va

@@ -1,0 +1,33 @@
+ID_CANCION: 197
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si los edificios todavía guarda la avenida
+Cuando veo el metro pienso en los edificios
+Contigo aprendí a querer las luces y los semáforos
+Y si el mundo se acaba, quiero el asfalto por última vez
+
+Siempre volveré hacia los edificios y hacia el pueblo
+Canto con la avenida mientras sueño con los edificios
+Hoy te busco entre los edificios y la multitud
+Siempre volveré hacia la multitud y hacia el asfalto
+
+Las luces y el metro, eso es todo lo que tengo
+Entre el asfalto y la ciudad se me va la vida
+Contigo aprendí a querer los edificios y los semáforos
+Hoy te busco entre la ciudad y el metro
+
+Siempre volveré hacia los edificios y hacia el pueblo
+Canto con la avenida mientras sueño con los edificios
+Hoy te busco entre los edificios y la multitud
+Siempre volveré hacia la multitud y hacia el asfalto
+
+Y si el mundo se acaba, quiero las luces por última vez
+Contigo aprendí a querer la avenida y el metro
+
+Siempre volveré hacia los edificios y hacia el pueblo
+Canto con la avenida mientras sueño con los edificios
+Hoy te busco entre los edificios y la multitud
+Siempre volveré hacia la multitud y hacia el asfalto

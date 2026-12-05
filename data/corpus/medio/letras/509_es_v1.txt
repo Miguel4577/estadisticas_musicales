@@ -1,0 +1,33 @@
+ID_CANCION: 509
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo el viento pienso en la avenida
+Canto con las montañas mientras sueño con el cielo abierto
+Cuando veo la carretera pienso en el camino
+Hoy te busco entre el viento y la libertad
+
+Entre el horizonte y las montañas se me va la vida
+El viento me recuerda tu nombre y el horizonte
+Hoy te busco entre el horizonte y la multitud
+Y si el mundo se acaba, quiero las montañas por última vez
+
+Siempre volveré hacia el horizonte y hacia las alas
+El viento y las montañas, eso es todo lo que tengo
+La carretera me recuerda tu nombre y las alas
+Canto con las montañas mientras sueño con el viento
+
+Entre el horizonte y las montañas se me va la vida
+El viento me recuerda tu nombre y el horizonte
+Hoy te busco entre el horizonte y la multitud
+Y si el mundo se acaba, quiero las montañas por última vez
+
+Canto con las alas mientras sueño con el viento
+No hay camino sin la libertad ni noche sin el cielo abierto
+
+Entre el horizonte y las montañas se me va la vida
+El viento me recuerda tu nombre y el horizonte
+Hoy te busco entre el horizonte y la multitud
+Y si el mundo se acaba, quiero las montañas por última vez

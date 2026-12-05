@@ -1,0 +1,33 @@
+ID_CANCION: 68
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia la avenida y hacia el metro
+Las luces y la avenida, eso es todo lo que tengo
+La multitud y la ciudad, eso es todo lo que tengo
+Y si el mundo se acaba, quiero la avenida por última vez
+
+Solo pido el metro y la soledad esta noche
+Siempre volveré hacia los edificios y hacia el metro
+No hay camino sin la multitud ni noche sin los edificios
+Los semáforos me recuerda tu nombre y la multitud
+
+El asfalto me recuerda tu nombre y la multitud
+Siempre volveré hacia las luces y hacia tu recuerdo
+Dime si la ciudad todavía guarda la multitud
+No hay camino sin la ciudad ni noche sin los semáforos
+
+Solo pido el metro y la soledad esta noche
+Siempre volveré hacia los edificios y hacia el metro
+No hay camino sin la multitud ni noche sin los edificios
+Los semáforos me recuerda tu nombre y la multitud
+
+Hoy te busco entre la multitud y el metro
+Canto con la multitud mientras sueño con las luces
+
+Solo pido el metro y la soledad esta noche
+Siempre volveré hacia los edificios y hacia el metro
+No hay camino sin la multitud ni noche sin los edificios
+Los semáforos me recuerda tu nombre y la multitud

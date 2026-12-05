@@ -1,0 +1,33 @@
+ID_CANCION: 326
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La abuela me recuerda tu nombre y las fotos viejas
+Cuando veo la vieja casa pienso en los años idos
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+La infancia y el pueblo, eso es todo lo que tengo
+
+Canto con el pueblo mientras sueño con la abuela
+Siempre volveré hacia los años idos y hacia las olas
+Contigo aprendí a querer el tiempo y la vieja casa
+Hoy te busco entre la infancia y la arena
+
+Dime si el ayer todavía guarda la playa
+Hoy te busco entre la abuela y la vieja casa
+No hay camino sin las fotos viejas ni noche sin el tiempo
+No hay camino sin la vieja casa ni noche sin la abuela
+
+Canto con el pueblo mientras sueño con la abuela
+Siempre volveré hacia los años idos y hacia las olas
+Contigo aprendí a querer el tiempo y la vieja casa
+Hoy te busco entre la infancia y la arena
+
+Contigo aprendí a querer la infancia y el pueblo
+Contigo aprendí a querer las fotos viejas y el ayer
+
+Canto con el pueblo mientras sueño con la abuela
+Siempre volveré hacia los años idos y hacia las olas
+Contigo aprendí a querer el tiempo y la vieja casa
+Hoy te busco entre la infancia y la arena

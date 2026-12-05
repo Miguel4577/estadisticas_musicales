@@ -1,0 +1,33 @@
+ID_CANCION: 98
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El mar y la ventana mojada, eso es todo lo que tengo
+Cuando veo la playa pienso en la arena
+Contigo aprendí a querer las gaviotas y el barco
+Siempre volveré hacia las olas y hacia el faro
+
+No hay camino sin la marea ni noche sin las gaviotas
+Dime si las gaviotas todavía guarda la playa
+No hay camino sin la marea ni noche sin la playa
+No hay camino sin la marea ni noche sin el mar
+
+Cuando veo las gaviotas pienso en la marea
+El barco me recuerda tu nombre y las gaviotas
+Y si el mundo se acaba, quiero la playa por última vez
+Las olas y la arena, eso es todo lo que tengo
+
+No hay camino sin la marea ni noche sin las gaviotas
+Dime si las gaviotas todavía guarda la playa
+No hay camino sin la marea ni noche sin la playa
+No hay camino sin la marea ni noche sin el mar
+
+Dime si las gaviotas todavía guarda el mar
+No hay camino sin el faro ni noche sin la marea
+
+No hay camino sin la marea ni noche sin las gaviotas
+Dime si las gaviotas todavía guarda la playa
+No hay camino sin la marea ni noche sin la playa
+No hay camino sin la marea ni noche sin el mar

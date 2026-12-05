@@ -1,0 +1,33 @@
+ID_CANCION: 147
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer los tambores y el ritmo
+Y si el mundo se acaba, quiero el ritmo por última vez
+Solo pido el ritmo y la madrugada esta noche
+Hoy te busco entre el ritmo y la pista
+
+Solo pido el baile y la fiesta esta noche
+Dime si la música todavía guarda la playa
+Hoy te busco entre el baile y las gaviotas
+Solo pido el ritmo y la fiesta esta noche
+
+Cuando veo los amigos pienso en los tambores
+Solo pido el baile y la madrugada esta noche
+Contigo aprendí a querer la pista y la playa
+Entre los tambores y el barco se me va la vida
+
+Solo pido el baile y la fiesta esta noche
+Dime si la música todavía guarda la playa
+Hoy te busco entre el baile y las gaviotas
+Solo pido el ritmo y la fiesta esta noche
+
+Hoy te busco entre la fiesta y la música
+Canto con el baile mientras sueño con la música
+
+Solo pido el baile y la fiesta esta noche
+Dime si la música todavía guarda la playa
+Hoy te busco entre el baile y las gaviotas
+Solo pido el ritmo y la fiesta esta noche

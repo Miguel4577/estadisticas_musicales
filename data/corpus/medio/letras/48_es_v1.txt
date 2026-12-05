@@ -1,0 +1,33 @@
+ID_CANCION: 48
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido los años idos y la vieja casa esta noche
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+La vieja casa y las fotos viejas, eso es todo lo que tengo
+Contigo aprendí a querer el pueblo y los amigos
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+Hoy te busco entre los años idos y la infancia
+Dime si el pueblo todavía guarda la infancia
+Hoy te busco entre la infancia y la abuela
+
+La vieja casa me recuerda tu nombre y el ayer
+Dime si los años idos todavía guarda las fotos viejas
+Y si el mundo se acaba, quiero la infancia por última vez
+Solo pido la vieja casa y el ayer esta noche
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+Hoy te busco entre los años idos y la infancia
+Dime si el pueblo todavía guarda la infancia
+Hoy te busco entre la infancia y la abuela
+
+Y si el mundo se acaba, quiero la vieja casa por última vez
+Solo pido la abuela y el tiempo esta noche
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+Hoy te busco entre los años idos y la infancia
+Dime si el pueblo todavía guarda la infancia
+Hoy te busco entre la infancia y la abuela

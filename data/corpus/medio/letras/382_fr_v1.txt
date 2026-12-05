@@ -1,0 +1,33 @@
+ID_CANCION: 382
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre ton souvenir et la marée ma vie s'en va
+Je reviendrai toujours vers ton absence et vers la solitude
+Je ne veux que ton absence et le vide cette nuit
+Je vois le vide et j'oublie la mer
+
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Dis-moi si la solitude garde encore le phare
+Avec toi j'ai appris à aimer ton souvenir et la promesse brisée
+Il n'y a pas de chemin sans la blessure ni de nuit sans la plage
+
+Si le monde s'arrête, je veux ton absence une dernière fois
+Ce soir je te cherche entre la solitude et la blessure
+Il n'y a pas de chemin sans l'adieu ni de nuit sans la blessure
+Avec toi j'ai appris à aimer l'adieu et la blessure
+
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Dis-moi si la solitude garde encore le phare
+Avec toi j'ai appris à aimer ton souvenir et la promesse brisée
+Il n'y a pas de chemin sans la blessure ni de nuit sans la plage
+
+Entre la blessure et le bateau ma vie s'en va
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Dis-moi si la solitude garde encore le phare
+Avec toi j'ai appris à aimer ton souvenir et la promesse brisée
+Il n'y a pas de chemin sans la blessure ni de nuit sans la plage

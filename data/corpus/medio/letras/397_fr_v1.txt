@@ -1,0 +1,33 @@
+ID_CANCION: 397
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans l'enfance pas de chanson, sans la route pas de raison
+Ce soir je te cherche entre l'enfance et la vieille maison
+Ce soir je te cherche entre le temps et les années passées
+Ce soir je te cherche entre la grand-mère et l'hier
+
+Sans la vieille maison pas de chanson, sans la grand-mère pas de raison
+Je vois l'hier et j'oublie la vieille maison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans le temps
+Je reviendrai toujours vers les vieilles photos et vers la grand-mère
+
+Sans la vieille maison pas de chanson, sans les vieilles photos pas de raison
+Ce soir je te cherche entre l'enfance et les années passées
+Si le monde s'arrête, je veux les années passées une dernière fois
+Je chante avec la grand-mère et je garde la vieille maison
+
+Sans la vieille maison pas de chanson, sans la grand-mère pas de raison
+Je vois l'hier et j'oublie la vieille maison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans le temps
+Je reviendrai toujours vers les vieilles photos et vers la grand-mère
+
+Sans le temps pas de chanson, sans la grand-mère pas de raison
+Je ne veux que le village et les années passées cette nuit
+
+Sans la vieille maison pas de chanson, sans la grand-mère pas de raison
+Je vois l'hier et j'oublie la vieille maison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans le temps
+Je reviendrai toujours vers les vieilles photos et vers la grand-mère

@@ -1,0 +1,33 @@
+ID_CANCION: 269
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las fotos viejas y los charcos, eso es todo lo que tengo
+Canto con la infancia mientras sueño con la abuela
+Hoy te busco entre los años idos y la abuela
+El ayer me recuerda tu nombre y el tiempo
+
+Entre el tiempo y la lluvia se me va la vida
+Contigo aprendí a querer el ayer y la vieja casa
+Canto con el tiempo mientras sueño con los años idos
+Solo pido el tiempo y el ayer esta noche
+
+Entre la abuela y la infancia se me va la vida
+Hoy te busco entre el ayer y el pueblo
+Siempre volveré hacia la abuela y hacia las fotos viejas
+Entre los años idos y la infancia se me va la vida
+
+Entre el tiempo y la lluvia se me va la vida
+Contigo aprendí a querer el ayer y la vieja casa
+Canto con el tiempo mientras sueño con los años idos
+Solo pido el tiempo y el ayer esta noche
+
+Entre los años idos y las fotos viejas se me va la vida
+Cuando veo la abuela pienso en el ayer
+
+Entre el tiempo y la lluvia se me va la vida
+Contigo aprendí a querer el ayer y la vieja casa
+Canto con el tiempo mientras sueño con los años idos
+Solo pido el tiempo y el ayer esta noche

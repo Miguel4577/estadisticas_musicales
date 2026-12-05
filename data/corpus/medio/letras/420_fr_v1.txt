@@ -1,0 +1,33 @@
+ID_CANCION: 420
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Il n'y a pas de chemin sans la solitude ni de nuit sans la promesse brisée
+Avec toi j'ai appris à aimer la blessure et ton souvenir
+Entre les larmes et ton souvenir ma vie s'en va
+Ce soir je te cherche entre le vide et la promesse brisée
+
+Je chante avec la blessure et je garde le vide
+Si le monde s'arrête, je veux les larmes une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans le vide
+Entre la promesse brisée et le vide ma vie s'en va
+
+Sans le vide pas de chanson, sans les montagnes pas de raison
+Je ne veux que le vide et ton absence cette nuit
+Sans le vide pas de chanson, sans les larmes pas de raison
+Ce soir je te cherche entre la blessure et la solitude
+
+Je chante avec la blessure et je garde le vide
+Si le monde s'arrête, je veux les larmes une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans le vide
+Entre la promesse brisée et le vide ma vie s'en va
+
+Je reviendrai toujours vers la promesse brisée et vers le vide
+Je ne veux que la promesse brisée et le vide cette nuit
+
+Je chante avec la blessure et je garde le vide
+Si le monde s'arrête, je veux les larmes une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans le vide
+Entre la promesse brisée et le vide ma vie s'en va

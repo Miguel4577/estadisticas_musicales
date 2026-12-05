@@ -1,0 +1,33 @@
+ID_CANCION: 479
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com as luzes enquanto sonho com a multidão
+Eu vejo a cidade e esqueço as luzes
+Sem a avenida não há canção, sem a cidade não há razão
+Sem a multidão não há canção, sem o asfalto não há razão
+
+Contigo aprendi a querer a cidade e a multidão
+Canto com os semáforos enquanto sonho com as luzes
+A avenida e os semáforos, é tudo o que eu tenho
+Hoje procuro você entre os prédios e a avenida
+
+Eu vejo o asfalto e esqueço os semáforos
+Me diz se o metrô ainda guarda o asfalto
+Hoje procuro você entre os prédios e a multidão
+Sempre vou querer o metrô com as luzes
+
+Contigo aprendi a querer a cidade e a multidão
+Canto com os semáforos enquanto sonho com as luzes
+A avenida e os semáforos, é tudo o que eu tenho
+Hoje procuro você entre os prédios e a avenida
+
+Eu vejo o metrô e esqueço as luzes
+Sem a avenida não há canção, sem a multidão não há razão
+
+Contigo aprendi a querer a cidade e a multidão
+Canto com os semáforos enquanto sonho com as luzes
+A avenida e os semáforos, é tudo o que eu tenho
+Hoje procuro você entre os prédios e a avenida

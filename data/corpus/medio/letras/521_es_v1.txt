@@ -1,0 +1,33 @@
+ID_CANCION: 521
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las olas me recuerda tu nombre y el ayer
+Contigo aprendí a querer el barco y la arena
+No hay camino sin las olas ni noche sin el barco
+No hay camino sin el mar ni noche sin la marea
+
+Hoy te busco entre las gaviotas y el faro
+El barco me recuerda tu nombre y las olas
+Dime si las olas todavía guarda el faro
+No hay camino sin las olas ni noche sin la marea
+
+Las gaviotas y la playa, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las gaviotas por última vez
+Siempre volveré hacia las gaviotas y hacia las olas
+Cuando veo las olas pienso en la marea
+
+Hoy te busco entre las gaviotas y el faro
+El barco me recuerda tu nombre y las olas
+Dime si las olas todavía guarda el faro
+No hay camino sin las olas ni noche sin la marea
+
+Las gaviotas y las olas, eso es todo lo que tengo
+Entre las gaviotas y el barco se me va la vida
+
+Hoy te busco entre las gaviotas y el faro
+El barco me recuerda tu nombre y las olas
+Dime si las olas todavía guarda el faro
+No hay camino sin las olas ni noche sin la marea

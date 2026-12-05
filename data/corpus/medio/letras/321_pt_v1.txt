@@ -1,0 +1,33 @@
+ID_CANCION: 321
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoje procuro você entre a ferida e o adeus
+Não há caminho sem tua lembrança nem noite sem o horizonte
+Sempre vou querer a ferida com o adeus
+Eu vejo a ferida e esqueço o vazio
+
+Se o mundo acabar, quero o adeus uma última vez
+Não há caminho sem as lágrimas nem noite sem as montanhas
+Se o mundo acabar, quero o vazio uma última vez
+Sem a promessa quebrada não há canção, sem a solidão não há razão
+
+Contigo aprendi a querer o vazio e tua ausência
+Não há caminho sem tua ausência nem noite sem tua lembrança
+Entre a solidão e o horizonte a vida vai embora
+Contigo aprendi a querer tua lembrança e a promessa quebrada
+
+Se o mundo acabar, quero o adeus uma última vez
+Não há caminho sem as lágrimas nem noite sem as montanhas
+Se o mundo acabar, quero o vazio uma última vez
+Sem a promessa quebrada não há canção, sem a solidão não há razão
+
+Hoje procuro você entre tua ausência e a ferida
+Contigo aprendi a querer tua ausência e o vazio
+
+Se o mundo acabar, quero o adeus uma última vez
+Não há caminho sem as lágrimas nem noite sem as montanhas
+Se o mundo acabar, quero o vazio uma última vez
+Sem a promessa quebrada não há canção, sem a solidão não há razão

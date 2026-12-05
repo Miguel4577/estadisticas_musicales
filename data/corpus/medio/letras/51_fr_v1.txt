@@ -1,0 +1,33 @@
+ID_CANCION: 51
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers la piste et vers les amis
+Sans la musique pas de chanson, sans les tambours pas de raison
+Je reviendrai toujours vers la danse et vers la piste
+Entre les tambours et la piste ma vie s'en va
+
+Ce soir je te cherche entre l'aube et la danse
+Il n'y a pas de chemin sans les tambours ni de nuit sans la fête
+Je reviendrai toujours vers le rythme et vers les tambours
+Avec toi j'ai appris à aimer la fête et l'aube
+
+Je ne veux que le rythme et les tambours cette nuit
+Avec toi j'ai appris à aimer la fête et la piste
+Je chante avec les tambours et je garde la fête
+Si le monde s'arrête, je veux les tambours une dernière fois
+
+Ce soir je te cherche entre l'aube et la danse
+Il n'y a pas de chemin sans les tambours ni de nuit sans la fête
+Je reviendrai toujours vers le rythme et vers les tambours
+Avec toi j'ai appris à aimer la fête et l'aube
+
+Je chante avec la danse et je garde le rythme
+Dis-moi si le rythme garde encore l'aube
+
+Ce soir je te cherche entre l'aube et la danse
+Il n'y a pas de chemin sans les tambours ni de nuit sans la fête
+Je reviendrai toujours vers le rythme et vers les tambours
+Avec toi j'ai appris à aimer la fête et l'aube

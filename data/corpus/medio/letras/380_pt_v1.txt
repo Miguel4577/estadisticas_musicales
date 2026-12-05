@@ -1,0 +1,33 @@
+ID_CANCION: 380
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo a estrada e esqueço teus beijos
+As asas e a liberdade, é tudo o que eu tenho
+Hoje procuro você entre o horizonte e as asas
+Entre a estrada e o horizonte a vida vai embora
+
+Só quero as asas e o horizonte esta noite
+Eu vejo as asas e esqueço o amor
+Eu vejo o céu aberto e esqueço a estrada
+Hoje procuro você entre a estrada e as montanhas
+
+Eu vejo as asas e esqueço a liberdade
+Só quero o vento e o caminho esta noite
+Sempre vou querer o horizonte com as montanhas
+Sempre vou querer o vento com o céu aberto
+
+Só quero as asas e o horizonte esta noite
+Eu vejo as asas e esqueço o amor
+Eu vejo o céu aberto e esqueço a estrada
+Hoje procuro você entre a estrada e as montanhas
+
+Eu vejo as montanhas e esqueço a estrada
+Sempre vou querer o vento com a liberdade
+
+Só quero as asas e o horizonte esta noite
+Eu vejo as asas e esqueço o amor
+Eu vejo o céu aberto e esqueço a estrada
+Hoje procuro você entre a estrada e as montanhas

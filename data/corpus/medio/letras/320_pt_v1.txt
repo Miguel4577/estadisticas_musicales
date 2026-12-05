@@ -1,0 +1,33 @@
+ID_CANCION: 320
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero a infância uma última vez
+Entre a vovó e o tempo a vida vai embora
+Hoje procuro você entre a infância e os anos idos
+A vila e a casa velha, é tudo o que eu tenho
+
+Canto com o ontem enquanto sonho com a vila
+Eu vejo o tempo e esqueço o ontem
+Canto com a infância enquanto sonho com a vovó
+Hoje procuro você entre a vila e a infância
+
+Não há caminho sem a casa velha nem noite sem o ontem
+Hoje procuro você entre a casa velha e as fotos antigas
+A casa velha e o tempo, é tudo o que eu tenho
+Eu vejo a casa velha e esqueço a vovó
+
+Canto com o ontem enquanto sonho com a vila
+Eu vejo o tempo e esqueço o ontem
+Canto com a infância enquanto sonho com a vovó
+Hoje procuro você entre a vila e a infância
+
+Hoje procuro você entre a infância e o mar
+Eu vejo a casa velha e esqueço as gaivotas
+
+Canto com o ontem enquanto sonho com a vila
+Eu vejo o tempo e esqueço o ontem
+Canto com a infância enquanto sonho com a vovó
+Hoje procuro você entre a vila e a infância

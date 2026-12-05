@@ -1,0 +1,33 @@
+ID_CANCION: 564
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se o asfalto ainda guarda a multidão
+Me diz se os prédios ainda guarda a cidade
+Os semáforos e o asfalto, é tudo o que eu tenho
+Me diz se o metrô ainda guarda o asfalto
+
+A avenida e os semáforos, é tudo o que eu tenho
+Entre a avenida e a cidade a vida vai embora
+Canto com a cidade enquanto sonho com a tempestade
+Não há caminho sem a avenida nem noite sem a janela molhada
+
+Canto com a avenida enquanto sonho com o asfalto
+Sempre vou querer o asfalto com as nuvens
+Não há caminho sem a cidade nem noite sem os prédios
+Se o mundo acabar, quero a cidade uma última vez
+
+A avenida e os semáforos, é tudo o que eu tenho
+Entre a avenida e a cidade a vida vai embora
+Canto com a cidade enquanto sonho com a tempestade
+Não há caminho sem a avenida nem noite sem a janela molhada
+
+A cidade e os semáforos, é tudo o que eu tenho
+Hoje procuro você entre o metrô e a avenida
+
+A avenida e os semáforos, é tudo o que eu tenho
+Entre a avenida e a cidade a vida vai embora
+Canto com a cidade enquanto sonho com a tempestade
+Não há caminho sem a avenida nem noite sem a janela molhada

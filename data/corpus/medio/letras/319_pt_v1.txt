@@ -1,0 +1,33 @@
+ID_CANCION: 319
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo a janela molhada e esqueço a chuva
+A janela molhada e as poças, é tudo o que eu tenho
+Me diz se as gotas ainda guarda o trovão
+Contigo aprendi a querer as gotas e a chuva
+
+Entre a tempestade e as poças a vida vai embora
+Sem a janela molhada não há canção, sem o guarda-chuva não há razão
+Me diz se o trovão ainda guarda as gotas
+Não há caminho sem o guarda-chuva nem noite sem as gotas
+
+As gotas e as luzes, é tudo o que eu tenho
+Só quero o trovão e as nuvens esta noite
+Hoje procuro você entre a chuva e os semáforos
+As nuvens e as poças, é tudo o que eu tenho
+
+Entre a tempestade e as poças a vida vai embora
+Sem a janela molhada não há canção, sem o guarda-chuva não há razão
+Me diz se o trovão ainda guarda as gotas
+Não há caminho sem o guarda-chuva nem noite sem as gotas
+
+Entre as poças e o guarda-chuva a vida vai embora
+Contigo aprendi a querer as nuvens e as gotas
+
+Entre a tempestade e as poças a vida vai embora
+Sem a janela molhada não há canção, sem o guarda-chuva não há razão
+Me diz se o trovão ainda guarda as gotas
+Não há caminho sem o guarda-chuva nem noite sem as gotas

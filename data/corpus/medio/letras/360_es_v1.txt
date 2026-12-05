@@ -1,0 +1,33 @@
+ID_CANCION: 360
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si los edificios todavía guarda la ciudad
+Hoy te busco entre los semáforos y el asfalto
+El asfalto me recuerda tu nombre y la multitud
+Entre la ciudad y la avenida se me va la vida
+
+La multitud y el metro, eso es todo lo que tengo
+La multitud y las luces, eso es todo lo que tengo
+No hay camino sin las luces ni noche sin la multitud
+No hay camino sin la multitud ni noche sin tu sonrisa
+
+Y si el mundo se acaba, quiero los edificios por última vez
+Entre los edificios y las luces se me va la vida
+Dime si las luces todavía guarda el amor
+Hoy te busco entre el asfalto y la multitud
+
+La multitud y el metro, eso es todo lo que tengo
+La multitud y las luces, eso es todo lo que tengo
+No hay camino sin las luces ni noche sin la multitud
+No hay camino sin la multitud ni noche sin tu sonrisa
+
+La multitud me recuerda tu nombre y la avenida
+La avenida me recuerda tu nombre y el asfalto
+
+La multitud y el metro, eso es todo lo que tengo
+La multitud y las luces, eso es todo lo que tengo
+No hay camino sin las luces ni noche sin la multitud
+No hay camino sin la multitud ni noche sin tu sonrisa

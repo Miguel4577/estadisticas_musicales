@@ -1,0 +1,33 @@
+ID_CANCION: 207
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se os prédios ainda guarda a cidade
+Canto com a avenida enquanto sonho com o asfalto
+Sem os prédios não há canção, sem o asfalto não há razão
+Só quero as luzes e a chuva esta noite
+
+Se o mundo acabar, quero a multidão uma última vez
+Sempre vou querer os semáforos com a cidade
+Canto com as luzes enquanto sonho com os semáforos
+Entre o metrô e as nuvens a vida vai embora
+
+Me diz se o asfalto ainda guarda a avenida
+Não há caminho sem o asfalto nem noite sem a tempestade
+Não há caminho sem os semáforos nem noite sem as luzes
+Se o mundo acabar, quero a avenida uma última vez
+
+Se o mundo acabar, quero a multidão uma última vez
+Sempre vou querer os semáforos com a cidade
+Canto com as luzes enquanto sonho com os semáforos
+Entre o metrô e as nuvens a vida vai embora
+
+Contigo aprendi a querer a avenida e os prédios
+Não há caminho sem a multidão nem noite sem a cidade
+
+Se o mundo acabar, quero a multidão uma última vez
+Sempre vou querer os semáforos com a cidade
+Canto com as luzes enquanto sonho com os semáforos
+Entre o metrô e as nuvens a vida vai embora

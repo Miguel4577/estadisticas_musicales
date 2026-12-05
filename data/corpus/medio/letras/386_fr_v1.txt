@@ -1,0 +1,33 @@
+ID_CANCION: 386
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que la marée et la tendresse cette nuit
+Je chante avec le bateau et je garde la mer
+Sans la mer pas de chanson, sans le phare pas de raison
+Avec toi j'ai appris à aimer le sable et le bateau
+
+Sans la plage pas de chanson, sans les vagues pas de raison
+Sans la mer pas de chanson, sans les vagues pas de raison
+Je ne veux que le bateau et la plage cette nuit
+Je chante avec les mouettes et je garde le phare
+
+Entre les vagues et la marée ma vie s'en va
+Ce soir je te cherche entre le sable et le bateau
+Dis-moi si la marée garde encore le bateau
+Je reviendrai toujours vers les mouettes et vers les vagues
+
+Sans la plage pas de chanson, sans les vagues pas de raison
+Sans la mer pas de chanson, sans les vagues pas de raison
+Je ne veux que le bateau et la plage cette nuit
+Je chante avec les mouettes et je garde le phare
+
+La plage et les vagues, c'est tout ce que j'ai
+Je reviendrai toujours vers les mouettes et vers l'amour
+
+Sans la plage pas de chanson, sans les vagues pas de raison
+Sans la mer pas de chanson, sans les vagues pas de raison
+Je ne veux que le bateau et la plage cette nuit
+Je chante avec les mouettes et je garde le phare

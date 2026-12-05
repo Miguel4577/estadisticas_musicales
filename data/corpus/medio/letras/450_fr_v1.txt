@@ -1,0 +1,33 @@
+ID_CANCION: 450
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers les années passées et vers les vieilles photos
+Je ne veux que l'hier et la grand-mère cette nuit
+Il n'y a pas de chemin sans le temps ni de nuit sans les vieilles photos
+Je ne veux que l'enfance et le temps cette nuit
+
+Sans les vieilles photos pas de chanson, sans le bateau pas de raison
+Je chante avec la grand-mère et je garde les années passées
+Entre la grand-mère et l'hier ma vie s'en va
+Je chante avec la grand-mère et je garde le temps
+
+Ce soir je te cherche entre le temps et les vagues
+Je vois l'hier et j'oublie la grand-mère
+Sans le village pas de chanson, sans la grand-mère pas de raison
+Ce soir je te cherche entre le temps et les vieilles photos
+
+Sans les vieilles photos pas de chanson, sans le bateau pas de raison
+Je chante avec la grand-mère et je garde les années passées
+Entre la grand-mère et l'hier ma vie s'en va
+Je chante avec la grand-mère et je garde le temps
+
+Il n'y a pas de chemin sans les vieilles photos ni de nuit sans la grand-mère
+L'enfance et l'hier, c'est tout ce que j'ai
+
+Sans les vieilles photos pas de chanson, sans le bateau pas de raison
+Je chante avec la grand-mère et je garde les années passées
+Entre la grand-mère et l'hier ma vie s'en va
+Je chante avec la grand-mère et je garde le temps

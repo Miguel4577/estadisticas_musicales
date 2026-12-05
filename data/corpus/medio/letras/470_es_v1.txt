@@ -1,0 +1,33 @@
+ID_CANCION: 470
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero el faro por última vez
+Y si el mundo se acaba, quiero el mar por última vez
+Hoy te busco entre el faro y las gaviotas
+Canto con el faro mientras sueño con la marea
+
+Las olas me recuerda tu nombre y la arena
+Dime si la marea todavía guarda las olas
+Contigo aprendí a querer la playa y las olas
+El barco y el mar, eso es todo lo que tengo
+
+Dime si el barco todavía guarda las gaviotas
+Siempre volveré hacia la arena y hacia los semáforos
+Dime si el mar todavía guarda el barco
+El mar y la marea, eso es todo lo que tengo
+
+Las olas me recuerda tu nombre y la arena
+Dime si la marea todavía guarda las olas
+Contigo aprendí a querer la playa y las olas
+El barco y el mar, eso es todo lo que tengo
+
+Y si el mundo se acaba, quiero la marea por última vez
+Dime si las gaviotas todavía guarda el faro
+
+Las olas me recuerda tu nombre y la arena
+Dime si la marea todavía guarda las olas
+Contigo aprendí a querer la playa y las olas
+El barco y el mar, eso es todo lo que tengo

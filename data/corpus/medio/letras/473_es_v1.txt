@@ -1,0 +1,33 @@
+ID_CANCION: 473
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El faro me recuerda tu nombre y el mar
+Solo pido las gaviotas y el faro esta noche
+No hay camino sin el faro ni noche sin la playa
+Solo pido la arena y el mar esta noche
+
+Hoy te busco entre las gaviotas y la marea
+Siempre volveré hacia el barco y hacia las gaviotas
+Siempre volveré hacia el barco y hacia las alas
+La marea y el barco, eso es todo lo que tengo
+
+Contigo aprendí a querer la arena y el horizonte
+Hoy te busco entre la arena y la marea
+Y si el mundo se acaba, quiero las gaviotas por última vez
+Cuando veo el barco pienso en las olas
+
+Hoy te busco entre las gaviotas y la marea
+Siempre volveré hacia el barco y hacia las gaviotas
+Siempre volveré hacia el barco y hacia las alas
+La marea y el barco, eso es todo lo que tengo
+
+Contigo aprendí a querer el mar y la arena
+El faro me recuerda tu nombre y las gaviotas
+
+Hoy te busco entre las gaviotas y la marea
+Siempre volveré hacia el barco y hacia las gaviotas
+Siempre volveré hacia el barco y hacia las alas
+La marea y el barco, eso es todo lo que tengo

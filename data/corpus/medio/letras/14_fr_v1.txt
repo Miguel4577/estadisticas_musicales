@@ -1,0 +1,33 @@
+ID_CANCION: 14
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre ton absence et la solitude
+La solitude et ton souvenir, c'est tout ce que j'ai
+Je reviendrai toujours vers ton absence et vers la blessure
+Ce soir je te cherche entre les larmes et la solitude
+
+Entre l'adieu et la blessure ma vie s'en va
+Sans les larmes pas de chanson, sans la blessure pas de raison
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Je ne veux que l'adieu et la blessure cette nuit
+
+Je vois ton souvenir et j'oublie l'adieu
+Je ne veux que la blessure et la promesse brisée cette nuit
+Je vois ton absence et j'oublie la blessure
+Entre la blessure et les larmes ma vie s'en va
+
+Entre l'adieu et la blessure ma vie s'en va
+Sans les larmes pas de chanson, sans la blessure pas de raison
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Je ne veux que l'adieu et la blessure cette nuit
+
+Je chante avec ton absence et je garde l'étreinte
+Les larmes et ton absence, c'est tout ce que j'ai
+
+Entre l'adieu et la blessure ma vie s'en va
+Sans les larmes pas de chanson, sans la blessure pas de raison
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Je ne veux que l'adieu et la blessure cette nuit

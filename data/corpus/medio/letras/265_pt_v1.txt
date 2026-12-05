@@ -1,0 +1,33 @@
+ID_CANCION: 265
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre o céu aberto e o vento a vida vai embora
+As asas e a liberdade, é tudo o que eu tenho
+Só quero o caminho e as montanhas esta noite
+Entre o vento e as montanhas a vida vai embora
+
+Entre o caminho e a liberdade a vida vai embora
+Entre as montanhas e o caminho a vida vai embora
+Canto com as asas enquanto sonho com a liberdade
+As montanhas e a estrada, é tudo o que eu tenho
+
+Não há caminho sem a estrada nem noite sem a ferida
+Se o mundo acabar, quero as asas uma última vez
+Me diz se as montanhas ainda guarda o vazio
+Me diz se o caminho ainda guarda a estrada
+
+Entre o caminho e a liberdade a vida vai embora
+Entre as montanhas e o caminho a vida vai embora
+Canto com as asas enquanto sonho com a liberdade
+As montanhas e a estrada, é tudo o que eu tenho
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero as montanhas uma última vez
+
+Entre o caminho e a liberdade a vida vai embora
+Entre as montanhas e o caminho a vida vai embora
+Canto com as asas enquanto sonho com a liberdade
+As montanhas e a estrada, é tudo o que eu tenho

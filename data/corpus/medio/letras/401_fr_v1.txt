@@ -1,0 +1,33 @@
+ID_CANCION: 401
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux le chemin une dernière fois
+Dis-moi si les montagnes garde encore l'horizon
+Je vois le chemin et j'oublie l'horizon
+Dis-moi si l'horizon garde encore le chemin
+
+Je reviendrai toujours vers le vent et vers l'horizon
+Je ne veux que la liberté et le chemin cette nuit
+Dis-moi si les montagnes garde encore les ailes
+Sans le ciel ouvert pas de chanson, sans la route pas de raison
+
+Avec toi j'ai appris à aimer la liberté et le ciel ouvert
+Sans la liberté pas de chanson, sans le ciel ouvert pas de raison
+Le ciel ouvert et la liberté, c'est tout ce que j'ai
+Si le monde s'arrête, je veux le chemin une dernière fois
+
+Je reviendrai toujours vers le vent et vers l'horizon
+Je ne veux que la liberté et le chemin cette nuit
+Dis-moi si les montagnes garde encore les ailes
+Sans le ciel ouvert pas de chanson, sans la route pas de raison
+
+Avec toi j'ai appris à aimer l'horizon et la route
+Entre le chemin et les ailes ma vie s'en va
+
+Je reviendrai toujours vers le vent et vers l'horizon
+Je ne veux que la liberté et le chemin cette nuit
+Dis-moi si les montagnes garde encore les ailes
+Sans le ciel ouvert pas de chanson, sans la route pas de raison

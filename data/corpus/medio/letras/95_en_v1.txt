@@ -1,0 +1,33 @@
+ID_CANCION: 95
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+If the world ends, let it be with the wet window one last time
+There is no road without the clouds and no night without the thunder
+I sing with the thunder while I dream of the puddles
+I will always come back to the clouds and the rain
+
+I sing with the raindrops while I dream of the puddles
+When I see the umbrella I think of the puddles
+You taught me to love the rain and the storm
+I only ask for the wet window and the thunder tonight
+
+Tell me if the clouds still keeps the storm
+Tell me if the thunder still keeps the puddles
+I will always come back to the raindrops and the rain
+When I see the thunder I think of the clouds
+
+I sing with the raindrops while I dream of the puddles
+When I see the umbrella I think of the puddles
+You taught me to love the rain and the storm
+I only ask for the wet window and the thunder tonight
+
+There is no road without the puddles and no night without the wet window
+You taught me to love the storm and the wet window
+
+I sing with the raindrops while I dream of the puddles
+When I see the umbrella I think of the puddles
+You taught me to love the rain and the storm
+I only ask for the wet window and the thunder tonight

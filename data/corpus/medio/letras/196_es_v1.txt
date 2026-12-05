@@ -1,0 +1,33 @@
+ID_CANCION: 196
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre el olvido y tu recuerdo
+Entre el adiós y tu recuerdo se me va la vida
+Siempre volveré hacia tu ausencia y hacia el olvido
+Contigo aprendí a querer la herida y el olvido
+
+Solo pido la soledad y tu ausencia esta noche
+El adiós me recuerda tu nombre y la herida
+La herida me recuerda tu nombre y el abrazo
+Cuando veo la herida pienso en la soledad
+
+Siempre volveré hacia el vacío y hacia tu recuerdo
+Entre las lágrimas y el olvido se me va la vida
+El olvido y tu sonrisa, eso es todo lo que tengo
+No hay camino sin las lágrimas ni noche sin tu ausencia
+
+Solo pido la soledad y tu ausencia esta noche
+El adiós me recuerda tu nombre y la herida
+La herida me recuerda tu nombre y el abrazo
+Cuando veo la herida pienso en la soledad
+
+Las lágrimas y el abrazo, eso es todo lo que tengo
+No hay camino sin la soledad ni noche sin la ternura
+
+Solo pido la soledad y tu ausencia esta noche
+El adiós me recuerda tu nombre y la herida
+La herida me recuerda tu nombre y el abrazo
+Cuando veo la herida pienso en la soledad

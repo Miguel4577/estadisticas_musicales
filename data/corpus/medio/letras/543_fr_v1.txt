@@ -1,0 +1,33 @@
+ID_CANCION: 543
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux l'aube une dernière fois
+Avec toi j'ai appris à aimer la danse et le rythme
+Sans la danse pas de chanson, sans la fête pas de raison
+Je chante avec le rythme et je garde la piste
+
+Entre la fête et les amis ma vie s'en va
+Je vois l'aube et j'oublie la musique
+Je ne veux que la piste et la danse cette nuit
+Il n'y a pas de chemin sans la fête ni de nuit sans l'aube
+
+Sans les amis pas de chanson, sans la fête pas de raison
+Dis-moi si les tambours garde encore les larmes
+Il n'y a pas de chemin sans la danse ni de nuit sans les tambours
+Ce soir je te cherche entre les tambours et les amis
+
+Entre la fête et les amis ma vie s'en va
+Je vois l'aube et j'oublie la musique
+Je ne veux que la piste et la danse cette nuit
+Il n'y a pas de chemin sans la fête ni de nuit sans l'aube
+
+Je chante avec le rythme et je garde la piste
+Si le monde s'arrête, je veux la danse une dernière fois
+
+Entre la fête et les amis ma vie s'en va
+Je vois l'aube et j'oublie la musique
+Je ne veux que la piste et la danse cette nuit
+Il n'y a pas de chemin sans la fête ni de nuit sans l'aube

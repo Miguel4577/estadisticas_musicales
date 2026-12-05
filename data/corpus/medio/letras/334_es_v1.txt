@@ -1,0 +1,33 @@
+ID_CANCION: 334
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Los amigos me recuerda tu nombre y la música
+Cuando veo la pista pienso en la fiesta
+Canto con los tambores mientras sueño con la pista
+Contigo aprendí a querer el baile y la madrugada
+
+No hay camino sin el ritmo ni noche sin la fiesta
+La madrugada y los tambores, eso es todo lo que tengo
+Dime si el baile todavía guarda la fiesta
+Solo pido los amigos y el ritmo esta noche
+
+Entre la pista y tu mirada se me va la vida
+Canto con el baile mientras sueño con el ritmo
+Solo pido la música y los tambores esta noche
+El baile me recuerda tu nombre y la fiesta
+
+No hay camino sin el ritmo ni noche sin la fiesta
+La madrugada y los tambores, eso es todo lo que tengo
+Dime si el baile todavía guarda la fiesta
+Solo pido los amigos y el ritmo esta noche
+
+Solo pido los amigos y la música esta noche
+Y si el mundo se acaba, quiero la música por última vez
+
+No hay camino sin el ritmo ni noche sin la fiesta
+La madrugada y los tambores, eso es todo lo que tengo
+Dime si el baile todavía guarda la fiesta
+Solo pido los amigos y el ritmo esta noche

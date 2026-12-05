@@ -1,0 +1,33 @@
+ID_CANCION: 100
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero la vieja casa por última vez
+Hoy te busco entre los años idos y el pueblo
+Siempre volveré hacia el tiempo y hacia las fotos viejas
+No hay camino sin la infancia ni noche sin el trueno
+
+Y si el mundo se acaba, quiero la infancia por última vez
+Siempre volveré hacia la abuela y hacia los años idos
+Y si el mundo se acaba, quiero la infancia por última vez
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+
+Canto con el ayer mientras sueño con el pueblo
+Y si el mundo se acaba, quiero el pueblo por última vez
+Entre el ayer y el pueblo se me va la vida
+Dime si el pueblo todavía guarda la infancia
+
+Y si el mundo se acaba, quiero la infancia por última vez
+Siempre volveré hacia la abuela y hacia los años idos
+Y si el mundo se acaba, quiero la infancia por última vez
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+
+No hay camino sin la infancia ni noche sin la vieja casa
+Dime si la vieja casa todavía guarda el ayer
+
+Y si el mundo se acaba, quiero la infancia por última vez
+Siempre volveré hacia la abuela y hacia los años idos
+Y si el mundo se acaba, quiero la infancia por última vez
+Y si el mundo se acaba, quiero las fotos viejas por última vez

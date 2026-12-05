@@ -1,0 +1,33 @@
+ID_CANCION: 370
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans les vieilles photos pas de chanson, sans l'hier pas de raison
+Je vois le temps et j'oublie les vieilles photos
+Il n'y a pas de chemin sans la vieille maison ni de nuit sans les années passées
+Entre le village et le temps ma vie s'en va
+
+Je reviendrai toujours vers la vieille maison et vers la blessure
+L'enfance et la grand-mère, c'est tout ce que j'ai
+Ce soir je te cherche entre le village et la vieille maison
+Je reviendrai toujours vers l'hier et vers les vieilles photos
+
+Si le monde s'arrête, je veux le village une dernière fois
+Sans l'hier pas de chanson, sans la grand-mère pas de raison
+Si le monde s'arrête, je veux l'hier une dernière fois
+Dis-moi si le village garde encore la grand-mère
+
+Je reviendrai toujours vers la vieille maison et vers la blessure
+L'enfance et la grand-mère, c'est tout ce que j'ai
+Ce soir je te cherche entre le village et la vieille maison
+Je reviendrai toujours vers l'hier et vers les vieilles photos
+
+Avec toi j'ai appris à aimer la grand-mère et les années passées
+Avec toi j'ai appris à aimer les années passées et l'hier
+
+Je reviendrai toujours vers la vieille maison et vers la blessure
+L'enfance et la grand-mère, c'est tout ce que j'ai
+Ce soir je te cherche entre le village et la vieille maison
+Je reviendrai toujours vers l'hier et vers les vieilles photos

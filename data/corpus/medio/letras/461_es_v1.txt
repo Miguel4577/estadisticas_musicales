@@ -1,0 +1,33 @@
+ID_CANCION: 461
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Los semáforos y el asfalto, eso es todo lo que tengo
+Cuando veo el metro pienso en los edificios
+La ciudad me recuerda tu nombre y la multitud
+La avenida me recuerda tu nombre y la ciudad
+
+Cuando veo los semáforos pienso en las luces
+El metro y la multitud, eso es todo lo que tengo
+El asfalto me recuerda tu nombre y los semáforos
+La multitud me recuerda tu nombre y el metro
+
+Hoy te busco entre los edificios y la ciudad
+Siempre volveré hacia el metro y hacia el amor
+Hoy te busco entre la multitud y las luces
+Contigo aprendí a querer los semáforos y la multitud
+
+Cuando veo los semáforos pienso en las luces
+El metro y la multitud, eso es todo lo que tengo
+El asfalto me recuerda tu nombre y los semáforos
+La multitud me recuerda tu nombre y el metro
+
+Contigo aprendí a querer el asfalto y la ciudad
+Hoy te busco entre los semáforos y tu sonrisa
+
+Cuando veo los semáforos pienso en las luces
+El metro y la multitud, eso es todo lo que tengo
+El asfalto me recuerda tu nombre y los semáforos
+La multitud me recuerda tu nombre y el metro

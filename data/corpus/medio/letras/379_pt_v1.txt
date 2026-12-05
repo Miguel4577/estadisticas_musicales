@@ -1,0 +1,33 @@
+ID_CANCION: 379
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero a vila e a ferida esta noite
+Sempre vou querer a vila com a casa velha
+Sempre vou querer a infância com a vovó
+Só quero o tempo e o ontem esta noite
+
+O tempo e a infância, é tudo o que eu tenho
+Canto com a vovó enquanto sonho com a promessa quebrada
+Entre a vovó e o vazio a vida vai embora
+O tempo e a vovó, é tudo o que eu tenho
+
+Só quero a vila e as lágrimas esta noite
+Se o mundo acabar, quero a infância uma última vez
+Só quero a vovó e os anos idos esta noite
+Sem a infância não há canção, sem a vila não há razão
+
+O tempo e a infância, é tudo o que eu tenho
+Canto com a vovó enquanto sonho com a promessa quebrada
+Entre a vovó e o vazio a vida vai embora
+O tempo e a vovó, é tudo o que eu tenho
+
+O ontem e os anos idos, é tudo o que eu tenho
+A vovó e tua lembrança, é tudo o que eu tenho
+
+O tempo e a infância, é tudo o que eu tenho
+Canto com a vovó enquanto sonho com a promessa quebrada
+Entre a vovó e o vazio a vida vai embora
+O tempo e a vovó, é tudo o que eu tenho

@@ -1,0 +1,33 @@
+ID_CANCION: 266
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La ternura me recuerda tu nombre y el corazón
+La ternura me recuerda tu nombre y tus manos
+Solo pido el amor y tus manos esta noche
+Tus manos y el ritmo, eso es todo lo que tengo
+
+Cuando veo el amor pienso en el corazón
+No hay camino sin la ternura ni noche sin la fiesta
+Tu sonrisa me recuerda tu nombre y la fiesta
+No hay camino sin la ternura ni noche sin tus manos
+
+Solo pido el amor y el corazón esta noche
+Contigo aprendí a querer tu sonrisa y tus manos
+Solo pido el corazón y tus manos esta noche
+Dime si tus besos todavía guarda el amor
+
+Cuando veo el amor pienso en el corazón
+No hay camino sin la ternura ni noche sin la fiesta
+Tu sonrisa me recuerda tu nombre y la fiesta
+No hay camino sin la ternura ni noche sin tus manos
+
+No hay camino sin el corazón ni noche sin tus besos
+Dime si tus besos todavía guarda el amor
+
+Cuando veo el amor pienso en el corazón
+No hay camino sin la ternura ni noche sin la fiesta
+Tu sonrisa me recuerda tu nombre y la fiesta
+No hay camino sin la ternura ni noche sin tus manos

@@ -1,0 +1,33 @@
+ID_CANCION: 142
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre los edificios y la ciudad se me va la vida
+Canto con la multitud mientras sueño con el asfalto
+No hay camino sin las luces ni noche sin la multitud
+Entre las luces y el asfalto se me va la vida
+
+No hay camino sin la multitud ni noche sin el metro
+Solo pido el metro y los semáforos esta noche
+No hay camino sin la multitud ni noche sin los edificios
+Solo pido la avenida y el metro esta noche
+
+El asfalto y los semáforos, eso es todo lo que tengo
+Entre la multitud y el metro se me va la vida
+Siempre volveré hacia la ciudad y hacia el asfalto
+Canto con los semáforos mientras sueño con la ciudad
+
+No hay camino sin la multitud ni noche sin el metro
+Solo pido el metro y los semáforos esta noche
+No hay camino sin la multitud ni noche sin los edificios
+Solo pido la avenida y el metro esta noche
+
+Contigo aprendí a querer el metro y la avenida
+Dime si la multitud todavía guarda los edificios
+
+No hay camino sin la multitud ni noche sin el metro
+Solo pido el metro y los semáforos esta noche
+No hay camino sin la multitud ni noche sin los edificios
+Solo pido la avenida y el metro esta noche

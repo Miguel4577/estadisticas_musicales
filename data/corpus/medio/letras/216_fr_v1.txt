@@ -1,0 +1,33 @@
+ID_CANCION: 216
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je chante avec la solitude et je garde les larmes
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Entre les larmes et ton absence ma vie s'en va
+Ce soir je te cherche entre ton absence et ton souvenir
+
+Il n'y a pas de chemin sans l'adieu ni de nuit sans la solitude
+Dis-moi si ton souvenir garde encore ton absence
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans l'adieu
+
+Je chante avec la promesse brisée et je garde le bateau
+Il n'y a pas de chemin sans les larmes ni de nuit sans la blessure
+Dis-moi si le vide garde encore l'adieu
+Je chante avec l'adieu et je garde la blessure
+
+Il n'y a pas de chemin sans l'adieu ni de nuit sans la solitude
+Dis-moi si ton souvenir garde encore ton absence
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans l'adieu
+
+Sans ton absence pas de chanson, sans la blessure pas de raison
+Je ne veux que l'adieu et la blessure cette nuit
+
+Il n'y a pas de chemin sans l'adieu ni de nuit sans la solitude
+Dis-moi si ton souvenir garde encore ton absence
+Sans l'adieu pas de chanson, sans la solitude pas de raison
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans l'adieu

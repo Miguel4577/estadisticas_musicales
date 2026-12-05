@@ -1,0 +1,33 @@
+ID_CANCION: 160
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer el amor y tu mirada
+Entre tu sonrisa y tus besos se me va la vida
+Dime si el corazón todavía guarda tu sonrisa
+Solo pido la ternura y el abrazo esta noche
+
+Entre tu mirada y el olvido se me va la vida
+Contigo aprendí a querer tu mirada y tus besos
+El abrazo me recuerda tu nombre y tu recuerdo
+La ternura me recuerda tu nombre y tu recuerdo
+
+El abrazo y tus besos, eso es todo lo que tengo
+No hay camino sin tu mirada ni noche sin tus besos
+Solo pido tus besos y tu recuerdo esta noche
+Canto con tus besos mientras sueño con la ternura
+
+Entre tu mirada y el olvido se me va la vida
+Contigo aprendí a querer tu mirada y tus besos
+El abrazo me recuerda tu nombre y tu recuerdo
+La ternura me recuerda tu nombre y tu recuerdo
+
+No hay camino sin tu sonrisa ni noche sin tu mirada
+Tu sonrisa y tus manos, eso es todo lo que tengo
+
+Entre tu mirada y el olvido se me va la vida
+Contigo aprendí a querer tu mirada y tus besos
+El abrazo me recuerda tu nombre y tu recuerdo
+La ternura me recuerda tu nombre y tu recuerdo

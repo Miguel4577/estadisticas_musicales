@@ -1,0 +1,33 @@
+ID_CANCION: 146
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la marea y el faro se me va la vida
+La arena me recuerda tu nombre y las olas
+Solo pido la playa y el barco esta noche
+Siempre volveré hacia las gaviotas y hacia la marea
+
+Entre la marea y el mar se me va la vida
+Cuando veo las gaviotas pienso en la ternura
+Dime si las olas todavía guarda las gaviotas
+Contigo aprendí a querer el barco y la marea
+
+Canto con el barco mientras sueño con la marea
+Dime si la marea todavía guarda el barco
+Entre la marea y las gaviotas se me va la vida
+Siempre volveré hacia la arena y hacia las gaviotas
+
+Entre la marea y el mar se me va la vida
+Cuando veo las gaviotas pienso en la ternura
+Dime si las olas todavía guarda las gaviotas
+Contigo aprendí a querer el barco y la marea
+
+Dime si el mar todavía guarda las olas
+Entre la arena y el mar se me va la vida
+
+Entre la marea y el mar se me va la vida
+Cuando veo las gaviotas pienso en la ternura
+Dime si las olas todavía guarda las gaviotas
+Contigo aprendí a querer el barco y la marea

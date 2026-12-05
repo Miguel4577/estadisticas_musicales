@@ -1,0 +1,33 @@
+ID_CANCION: 165
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero la libertad por última vez
+La libertad me recuerda tu nombre y la carretera
+Dime si la libertad todavía guarda las montañas
+Y si el mundo se acaba, quiero el viento por última vez
+
+Hoy te busco entre el camino y el horizonte
+Las montañas me recuerda tu nombre y el viento
+No hay camino sin el viento ni noche sin las alas
+Entre el camino y la libertad se me va la vida
+
+No hay camino sin la carretera ni noche sin el viento
+Contigo aprendí a querer el cielo abierto y la libertad
+Solo pido el cielo abierto y el camino esta noche
+Hoy te busco entre las alas y el camino
+
+Hoy te busco entre el camino y el horizonte
+Las montañas me recuerda tu nombre y el viento
+No hay camino sin el viento ni noche sin las alas
+Entre el camino y la libertad se me va la vida
+
+Hoy te busco entre la carretera y la libertad
+Y si el mundo se acaba, quiero el viento por última vez
+
+Hoy te busco entre el camino y el horizonte
+Las montañas me recuerda tu nombre y el viento
+No hay camino sin el viento ni noche sin las alas
+Entre el camino y la libertad se me va la vida

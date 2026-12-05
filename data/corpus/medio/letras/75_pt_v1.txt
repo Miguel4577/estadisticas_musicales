@@ -1,0 +1,33 @@
+ID_CANCION: 75
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero a estrada e as montanhas esta noite
+Sem a estrada não há canção, sem o horizonte não há razão
+Me diz se a liberdade ainda guarda o barco
+Me diz se o caminho ainda guarda as ondas
+
+Entre as montanhas e a areia a vida vai embora
+Me diz se o horizonte ainda guarda o caminho
+Canto com a liberdade enquanto sonho com o horizonte
+Hoje procuro você entre a estrada e o mar
+
+Hoje procuro você entre o caminho e o vento
+Sem a liberdade não há canção, sem o horizonte não há razão
+Contigo aprendi a querer as montanhas e o vento
+A liberdade e as montanhas, é tudo o que eu tenho
+
+Entre as montanhas e a areia a vida vai embora
+Me diz se o horizonte ainda guarda o caminho
+Canto com a liberdade enquanto sonho com o horizonte
+Hoje procuro você entre a estrada e o mar
+
+Sempre vou querer o céu aberto com o mar
+Entre o caminho e o céu aberto a vida vai embora
+
+Entre as montanhas e a areia a vida vai embora
+Me diz se o horizonte ainda guarda o caminho
+Canto com a liberdade enquanto sonho com o horizonte
+Hoje procuro você entre a estrada e o mar

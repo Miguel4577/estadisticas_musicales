@@ -1,0 +1,33 @@
+ID_CANCION: 352
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo las alas pienso en la carretera
+Solo pido la carretera y el cielo abierto esta noche
+Cuando veo el viento pienso en el ayer
+Contigo aprendí a querer el horizonte y la carretera
+
+El cielo abierto me recuerda tu nombre y la carretera
+Solo pido la libertad y el horizonte esta noche
+Canto con la libertad mientras sueño con el camino
+La carretera y el cielo abierto, eso es todo lo que tengo
+
+Contigo aprendí a querer las montañas y la infancia
+Entre el viento y las alas se me va la vida
+No hay camino sin el horizonte ni noche sin la abuela
+El cielo abierto y la abuela, eso es todo lo que tengo
+
+El cielo abierto me recuerda tu nombre y la carretera
+Solo pido la libertad y el horizonte esta noche
+Canto con la libertad mientras sueño con el camino
+La carretera y el cielo abierto, eso es todo lo que tengo
+
+Cuando veo el viento pienso en la infancia
+Contigo aprendí a querer la carretera y las alas
+
+El cielo abierto me recuerda tu nombre y la carretera
+Solo pido la libertad y el horizonte esta noche
+Canto con la libertad mientras sueño con el camino
+La carretera y el cielo abierto, eso es todo lo que tengo

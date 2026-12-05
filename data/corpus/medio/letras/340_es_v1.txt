@@ -1,0 +1,33 @@
+ID_CANCION: 340
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la madrugada pienso en el ritmo
+No hay camino sin los amigos ni noche sin el baile
+Hoy te busco entre la fiesta y las luces
+No hay camino sin los amigos ni noche sin los tambores
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores y el ritmo, eso es todo lo que tengo
+No hay camino sin la música ni noche sin el asfalto
+Entre la pista y los amigos se me va la vida
+
+Cuando veo la pista pienso en los tambores
+No hay camino sin el baile ni noche sin la música
+Entre el ritmo y el baile se me va la vida
+Canto con la pista mientras sueño con los amigos
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores y el ritmo, eso es todo lo que tengo
+No hay camino sin la música ni noche sin el asfalto
+Entre la pista y los amigos se me va la vida
+
+Hoy te busco entre el ritmo y el metro
+Canto con la música mientras sueño con los edificios
+
+Y si el mundo se acaba, quiero el baile por última vez
+Los tambores y el ritmo, eso es todo lo que tengo
+No hay camino sin la música ni noche sin el asfalto
+Entre la pista y los amigos se me va la vida

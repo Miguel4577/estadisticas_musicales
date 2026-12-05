@@ -1,0 +1,33 @@
+ID_CANCION: 20
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero o mar uma última vez
+Hoje procuro você entre a maré e a janela molhada
+Se o mundo acabar, quero a praia uma última vez
+Eu vejo o barco e esqueço o farol
+
+Entre as gaivotas e o guarda-chuva a vida vai embora
+Eu vejo as ondas e esqueço as gaivotas
+Não há caminho sem a maré nem noite sem o farol
+A areia e o farol, é tudo o que eu tenho
+
+Sem a maré não há canção, sem o farol não há razão
+Se o mundo acabar, quero o farol uma última vez
+Hoje procuro você entre as ondas e a areia
+Eu vejo o mar e esqueço o farol
+
+Entre as gaivotas e o guarda-chuva a vida vai embora
+Eu vejo as ondas e esqueço as gaivotas
+Não há caminho sem a maré nem noite sem o farol
+A areia e o farol, é tudo o que eu tenho
+
+Contigo aprendi a querer a areia e a maré
+Hoje procuro você entre a praia e o farol
+
+Entre as gaivotas e o guarda-chuva a vida vai embora
+Eu vejo as ondas e esqueço as gaivotas
+Não há caminho sem a maré nem noite sem o farol
+A areia e o farol, é tudo o que eu tenho

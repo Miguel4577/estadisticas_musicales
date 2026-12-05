@@ -1,0 +1,33 @@
+ID_CANCION: 514
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois les nuages et j'oublie la pluie
+Je ne veux que le tonnerre et l'amour cette nuit
+Entre les flaques et le parapluie ma vie s'en va
+Je chante avec le tonnerre et je garde tes baisers
+
+Ce soir je te cherche entre la fenêtre mouillée et les gouttes
+Sans les nuages pas de chanson, sans l'amour pas de raison
+Dis-moi si les gouttes garde encore les nuages
+Ce soir je te cherche entre les nuages et la fenêtre mouillée
+
+Je ne veux que le parapluie et les nuages cette nuit
+Sans le parapluie pas de chanson, sans les nuages pas de raison
+Si le monde s'arrête, je veux la fenêtre mouillée une dernière fois
+Je chante avec les flaques et je garde la pluie
+
+Ce soir je te cherche entre la fenêtre mouillée et les gouttes
+Sans les nuages pas de chanson, sans l'amour pas de raison
+Dis-moi si les gouttes garde encore les nuages
+Ce soir je te cherche entre les nuages et la fenêtre mouillée
+
+Je ne veux que le tonnerre et le parapluie cette nuit
+Je reviendrai toujours vers les flaques et vers la fenêtre mouillée
+
+Ce soir je te cherche entre la fenêtre mouillée et les gouttes
+Sans les nuages pas de chanson, sans l'amour pas de raison
+Dis-moi si les gouttes garde encore les nuages
+Ce soir je te cherche entre les nuages et la fenêtre mouillée

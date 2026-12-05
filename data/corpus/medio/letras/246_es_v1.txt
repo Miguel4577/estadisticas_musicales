@@ -1,0 +1,33 @@
+ID_CANCION: 246
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La arena y el asfalto, eso es todo lo que tengo
+Dime si el faro todavía guarda la avenida
+Hoy te busco entre las olas y la arena
+La playa me recuerda tu nombre y la arena
+
+Entre el mar y las olas se me va la vida
+El barco y las gaviotas, eso es todo lo que tengo
+Las olas y la arena, eso es todo lo que tengo
+Cuando veo las gaviotas pienso en la playa
+
+Siempre volveré hacia la arena y hacia las olas
+Contigo aprendí a querer la playa y el mar
+Dime si la playa todavía guarda las olas
+El barco me recuerda tu nombre y la marea
+
+Entre el mar y las olas se me va la vida
+El barco y las gaviotas, eso es todo lo que tengo
+Las olas y la arena, eso es todo lo que tengo
+Cuando veo las gaviotas pienso en la playa
+
+Dime si el faro todavía guarda las gaviotas
+Solo pido la arena y las olas esta noche
+
+Entre el mar y las olas se me va la vida
+El barco y las gaviotas, eso es todo lo que tengo
+Las olas y la arena, eso es todo lo que tengo
+Cuando veo las gaviotas pienso en la playa

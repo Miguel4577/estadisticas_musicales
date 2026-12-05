@@ -1,0 +1,33 @@
+ID_CANCION: 342
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El mar y tus manos, eso es todo lo que tengo
+Dime si el faro todavía guarda la marea
+Dime si el barco todavía guarda la marea
+El faro y la playa, eso es todo lo que tengo
+
+Solo pido la arena y el barco esta noche
+Cuando veo la marea pienso en las olas
+Cuando veo el faro pienso en la playa
+Cuando veo las olas pienso en la marea
+
+Canto con la playa mientras sueño con tus besos
+Hoy te busco entre el faro y la playa
+Hoy te busco entre el faro y tus besos
+Y si el mundo se acaba, quiero las olas por última vez
+
+Solo pido la arena y el barco esta noche
+Cuando veo la marea pienso en las olas
+Cuando veo el faro pienso en la playa
+Cuando veo las olas pienso en la marea
+
+Siempre volveré hacia el barco y hacia la marea
+Siempre volveré hacia las olas y hacia el mar
+
+Solo pido la arena y el barco esta noche
+Cuando veo la marea pienso en las olas
+Cuando veo el faro pienso en la playa
+Cuando veo las olas pienso en la marea

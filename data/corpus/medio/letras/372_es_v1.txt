@@ -1,0 +1,33 @@
+ID_CANCION: 372
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre la arena y el viento
+Contigo aprendí a querer el barco y las gaviotas
+Canto con el barco mientras sueño con el horizonte
+Cuando veo el barco pienso en la playa
+
+Entre las gaviotas y la marea se me va la vida
+No hay camino sin el barco ni noche sin las gaviotas
+Dime si el barco todavía guarda el mar
+Y si el mundo se acaba, quiero las olas por última vez
+
+El barco me recuerda tu nombre y el faro
+No hay camino sin la arena ni noche sin la playa
+Solo pido las olas y la arena esta noche
+Entre el mar y el barco se me va la vida
+
+Entre las gaviotas y la marea se me va la vida
+No hay camino sin el barco ni noche sin las gaviotas
+Dime si el barco todavía guarda el mar
+Y si el mundo se acaba, quiero las olas por última vez
+
+No hay camino sin las olas ni noche sin el horizonte
+Solo pido la marea y las olas esta noche
+
+Entre las gaviotas y la marea se me va la vida
+No hay camino sin el barco ni noche sin las gaviotas
+Dime si el barco todavía guarda el mar
+Y si el mundo se acaba, quiero las olas por última vez

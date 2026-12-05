@@ -1,0 +1,33 @@
+ID_CANCION: 158
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la vieja casa y la abuela se me va la vida
+La abuela me recuerda tu nombre y el tiempo
+Canto con el pueblo mientras sueño con el ayer
+Dime si el ayer todavía guarda la tormenta
+
+Dime si el tiempo todavía guarda el pueblo
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+Las fotos viejas me recuerda tu nombre y los años idos
+Hoy te busco entre las fotos viejas y los años idos
+
+Cuando veo los años idos pienso en la infancia
+Y si el mundo se acaba, quiero la infancia por última vez
+No hay camino sin el pueblo ni noche sin el tiempo
+No hay camino sin el ayer ni noche sin los años idos
+
+Dime si el tiempo todavía guarda el pueblo
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+Las fotos viejas me recuerda tu nombre y los años idos
+Hoy te busco entre las fotos viejas y los años idos
+
+Entre la vieja casa y la abuela se me va la vida
+Y si el mundo se acaba, quiero el pueblo por última vez
+
+Dime si el tiempo todavía guarda el pueblo
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+Las fotos viejas me recuerda tu nombre y los años idos
+Hoy te busco entre las fotos viejas y los años idos

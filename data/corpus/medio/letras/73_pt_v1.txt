@@ -1,0 +1,33 @@
+ID_CANCION: 73
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo as ondas e esqueço a ternura
+Eu vejo a areia e esqueço o mar
+Me diz se o barco ainda guarda a praia
+Não há caminho sem a praia nem noite sem as gaivotas
+
+Contigo aprendi a querer as gaivotas e o farol
+Hoje procuro você entre a praia e o mar
+Canto com o farol enquanto sonho com o barco
+Não há caminho sem a praia nem noite sem o barco
+
+Me diz se a praia ainda guarda as gaivotas
+Não há caminho sem a praia nem noite sem tuas mãos
+Canto com a praia enquanto sonho com a areia
+Me diz se o mar ainda guarda as ondas
+
+Contigo aprendi a querer as gaivotas e o farol
+Hoje procuro você entre a praia e o mar
+Canto com o farol enquanto sonho com o barco
+Não há caminho sem a praia nem noite sem o barco
+
+Não há caminho sem o barco nem noite sem as gaivotas
+Canto com as gaivotas enquanto sonho com o amor
+
+Contigo aprendi a querer as gaivotas e o farol
+Hoje procuro você entre a praia e o mar
+Canto com o farol enquanto sonho com o barco
+Não há caminho sem a praia nem noite sem o barco

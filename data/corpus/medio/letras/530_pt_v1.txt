@@ -1,0 +1,33 @@
+ID_CANCION: 530
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com o vazio enquanto sonho com a ferida
+Sempre vou querer a solidão com tua ausência
+Eu vejo a solidão e esqueço o adeus
+Hoje procuro você entre a solidão e as lágrimas
+
+Não há caminho sem o vazio nem noite sem o adeus
+Me diz se a promessa quebrada ainda guarda tua lembrança
+Me diz se a ferida ainda guarda tua ausência
+Eu vejo a ferida e esqueço a vovó
+
+Contigo aprendi a querer o adeus e o vazio
+Entre tua ausência e tua lembrança a vida vai embora
+Entre as lágrimas e a ferida a vida vai embora
+Canto com tua lembrança enquanto sonho com o adeus
+
+Não há caminho sem o vazio nem noite sem o adeus
+Me diz se a promessa quebrada ainda guarda tua lembrança
+Me diz se a ferida ainda guarda tua ausência
+Eu vejo a ferida e esqueço a vovó
+
+Sempre vou querer o adeus com tua lembrança
+Não há caminho sem a solidão nem noite sem os anos idos
+
+Não há caminho sem o vazio nem noite sem o adeus
+Me diz se a promessa quebrada ainda guarda tua lembrança
+Me diz se a ferida ainda guarda tua ausência
+Eu vejo a ferida e esqueço a vovó

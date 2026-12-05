@@ -1,0 +1,33 @@
+ID_CANCION: 38
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Les nuages et les gouttes, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les nuages ni de nuit sans le tonnerre
+Si le monde s'arrête, je veux la pluie une dernière fois
+Dis-moi si l'orage garde encore le tonnerre
+
+Sans la fenêtre mouillée pas de chanson, sans le tonnerre pas de raison
+Je vois l'orage et j'oublie le tonnerre
+Je chante avec les nuages et je garde ton sourire
+Ce soir je te cherche entre la fenêtre mouillée et le parapluie
+
+Je chante avec les flaques et je garde l'orage
+Sans la pluie pas de chanson, sans les flaques pas de raison
+Sans le tonnerre pas de chanson, sans le parapluie pas de raison
+Dis-moi si la fenêtre mouillée garde encore le parapluie
+
+Sans la fenêtre mouillée pas de chanson, sans le tonnerre pas de raison
+Je vois l'orage et j'oublie le tonnerre
+Je chante avec les nuages et je garde ton sourire
+Ce soir je te cherche entre la fenêtre mouillée et le parapluie
+
+Entre la pluie et la fenêtre mouillée ma vie s'en va
+Ce soir je te cherche entre les nuages et la pluie
+
+Sans la fenêtre mouillée pas de chanson, sans le tonnerre pas de raison
+Je vois l'orage et j'oublie le tonnerre
+Je chante avec les nuages et je garde ton sourire
+Ce soir je te cherche entre la fenêtre mouillée et le parapluie

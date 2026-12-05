@@ -1,0 +1,33 @@
+ID_CANCION: 125
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre la tormenta y las gotas
+Contigo aprendí a querer las nubes y el paraguas
+Solo pido la lluvia y la tormenta esta noche
+Y si el mundo se acaba, quiero la tormenta por última vez
+
+Canto con la tormenta mientras sueño con los charcos
+No hay camino sin la tormenta ni noche sin la fiesta
+Cuando veo los charcos pienso en la tormenta
+Contigo aprendí a querer los charcos y el trueno
+
+Hoy te busco entre los charcos y el paraguas
+Hoy te busco entre las gotas y los charcos
+Hoy te busco entre la tormenta y la ventana mojada
+Solo pido el trueno y la ventana mojada esta noche
+
+Canto con la tormenta mientras sueño con los charcos
+No hay camino sin la tormenta ni noche sin la fiesta
+Cuando veo los charcos pienso en la tormenta
+Contigo aprendí a querer los charcos y el trueno
+
+No hay camino sin la lluvia ni noche sin la fiesta
+Solo pido el trueno y la lluvia esta noche
+
+Canto con la tormenta mientras sueño con los charcos
+No hay camino sin la tormenta ni noche sin la fiesta
+Cuando veo los charcos pienso en la tormenta
+Contigo aprendí a querer los charcos y el trueno

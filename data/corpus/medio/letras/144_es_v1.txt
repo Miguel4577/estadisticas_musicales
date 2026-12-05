@@ -1,0 +1,33 @@
+ID_CANCION: 144
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el baile y la pista esta noche
+Hoy te busco entre la madrugada y la pista
+No hay camino sin los amigos ni noche sin la ventana mojada
+Contigo aprendí a querer los tambores y la fiesta
+
+Contigo aprendí a querer la madrugada y el baile
+Y si el mundo se acaba, quiero los amigos por última vez
+No hay camino sin la madrugada ni noche sin la pista
+El ritmo me recuerda tu nombre y el baile
+
+Entre la pista y el ritmo se me va la vida
+Dime si la fiesta todavía guarda la música
+Los amigos y la madrugada, eso es todo lo que tengo
+Cuando veo los tambores pienso en los amigos
+
+Contigo aprendí a querer la madrugada y el baile
+Y si el mundo se acaba, quiero los amigos por última vez
+No hay camino sin la madrugada ni noche sin la pista
+El ritmo me recuerda tu nombre y el baile
+
+Contigo aprendí a querer la madrugada y la música
+Solo pido la madrugada y el ritmo esta noche
+
+Contigo aprendí a querer la madrugada y el baile
+Y si el mundo se acaba, quiero los amigos por última vez
+No hay camino sin la madrugada ni noche sin la pista
+El ritmo me recuerda tu nombre y el baile

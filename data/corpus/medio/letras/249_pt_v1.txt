@@ -1,0 +1,33 @@
+ID_CANCION: 249
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a cidade nem noite sem o trovão
+Entre os prédios e o metrô a vida vai embora
+Sem a avenida não há canção, sem o trovão não há razão
+Só quero o asfalto e a avenida esta noite
+
+Se o mundo acabar, quero os prédios uma última vez
+Só quero o asfalto e a chuva esta noite
+Hoje procuro você entre os prédios e o trovão
+Se o mundo acabar, quero os semáforos uma última vez
+
+Eu vejo a cidade e esqueço a multidão
+Contigo aprendi a querer os semáforos e as luzes
+Contigo aprendi a querer os prédios e os semáforos
+Me diz se os prédios ainda guarda os semáforos
+
+Se o mundo acabar, quero os prédios uma última vez
+Só quero o asfalto e a chuva esta noite
+Hoje procuro você entre os prédios e o trovão
+Se o mundo acabar, quero os semáforos uma última vez
+
+Se o mundo acabar, quero os semáforos uma última vez
+Me diz se a multidão ainda guarda os prédios
+
+Se o mundo acabar, quero os prédios uma última vez
+Só quero o asfalto e a chuva esta noite
+Hoje procuro você entre os prédios e o trovão
+Se o mundo acabar, quero os semáforos uma última vez

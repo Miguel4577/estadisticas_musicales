@@ -1,0 +1,33 @@
+ID_CANCION: 542
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre le ciel ouvert et la route
+Je reviendrai toujours vers les ailes et vers la route
+Je reviendrai toujours vers les montagnes et vers le parapluie
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans la pluie
+
+Je vois les montagnes et j'oublie la liberté
+Entre la route et le chemin ma vie s'en va
+Le vent et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre l'horizon et le ciel ouvert
+
+Je reviendrai toujours vers les montagnes et vers la route
+Ce soir je te cherche entre le vent et la liberté
+Avec toi j'ai appris à aimer les ailes et l'orage
+Ce soir je te cherche entre les montagnes et le chemin
+
+Je vois les montagnes et j'oublie la liberté
+Entre la route et le chemin ma vie s'en va
+Le vent et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre l'horizon et le ciel ouvert
+
+Ce soir je te cherche entre le ciel ouvert et le chemin
+Je reviendrai toujours vers le chemin et vers les montagnes
+
+Je vois les montagnes et j'oublie la liberté
+Entre la route et le chemin ma vie s'en va
+Le vent et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre l'horizon et le ciel ouvert

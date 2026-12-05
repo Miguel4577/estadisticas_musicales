@@ -1,0 +1,33 @@
+ID_CANCION: 481
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre el tiempo y las fotos viejas
+Canto con la infancia mientras sueño con el tiempo
+El tiempo me recuerda tu nombre y la abuela
+El ayer y el pueblo, eso es todo lo que tengo
+
+Contigo aprendí a querer la vieja casa y la infancia
+No hay camino sin el ayer ni noche sin las fotos viejas
+Y si el mundo se acaba, quiero la abuela por última vez
+Contigo aprendí a querer el ayer y las fotos viejas
+
+El tiempo y la abuela, eso es todo lo que tengo
+Entre la infancia y tu recuerdo se me va la vida
+Entre los años idos y el pueblo se me va la vida
+Siempre volveré hacia el ayer y hacia los años idos
+
+Contigo aprendí a querer la vieja casa y la infancia
+No hay camino sin el ayer ni noche sin las fotos viejas
+Y si el mundo se acaba, quiero la abuela por última vez
+Contigo aprendí a querer el ayer y las fotos viejas
+
+Entre la vieja casa y los años idos se me va la vida
+Siempre volveré hacia la infancia y hacia el adiós
+
+Contigo aprendí a querer la vieja casa y la infancia
+No hay camino sin el ayer ni noche sin las fotos viejas
+Y si el mundo se acaba, quiero la abuela por última vez
+Contigo aprendí a querer el ayer y las fotos viejas

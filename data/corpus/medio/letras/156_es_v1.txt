@@ -1,0 +1,33 @@
+ID_CANCION: 156
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer la ventana mojada y la lluvia
+Hoy te busco entre los charcos y el paraguas
+Entre el trueno y la lluvia se me va la vida
+Siempre volveré hacia las gotas y hacia la tormenta
+
+Canto con el paraguas mientras sueño con las nubes
+Solo pido la ventana mojada y el paraguas esta noche
+Canto con el paraguas mientras sueño con el trueno
+Contigo aprendí a querer el paraguas y los charcos
+
+Entre el trueno y las gotas se me va la vida
+Las nubes me recuerda tu nombre y el trueno
+Contigo aprendí a querer la ventana mojada y la lluvia
+Solo pido las nubes y el paraguas esta noche
+
+Canto con el paraguas mientras sueño con las nubes
+Solo pido la ventana mojada y el paraguas esta noche
+Canto con el paraguas mientras sueño con el trueno
+Contigo aprendí a querer el paraguas y los charcos
+
+Solo pido el trueno y las gotas esta noche
+Siempre volveré hacia el trueno y hacia el paraguas
+
+Canto con el paraguas mientras sueño con las nubes
+Solo pido la ventana mojada y el paraguas esta noche
+Canto con el paraguas mientras sueño con el trueno
+Contigo aprendí a querer el paraguas y los charcos

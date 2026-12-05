@@ -1,0 +1,33 @@
+ID_CANCION: 178
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sem o vento não há canção, sem o horizonte não há razão
+Só quero o horizonte e o caminho esta noite
+Contigo aprendi a querer o caminho e as gaivotas
+Me diz se o vento ainda guarda a liberdade
+
+Eu vejo o céu aberto e esqueço a estrada
+Contigo aprendi a querer as montanhas e a liberdade
+Contigo aprendi a querer o vento e o horizonte
+Entre o vento e a estrada a vida vai embora
+
+Sempre vou querer a liberdade com as gaivotas
+Não há caminho sem a estrada nem noite sem as asas
+Sem a liberdade não há canção, sem as asas não há razão
+Eu vejo a estrada e esqueço as gaivotas
+
+Eu vejo o céu aberto e esqueço a estrada
+Contigo aprendi a querer as montanhas e a liberdade
+Contigo aprendi a querer o vento e o horizonte
+Entre o vento e a estrada a vida vai embora
+
+Entre a liberdade e as asas a vida vai embora
+Eu vejo o vento e esqueço o céu aberto
+
+Eu vejo o céu aberto e esqueço a estrada
+Contigo aprendi a querer as montanhas e a liberdade
+Contigo aprendi a querer o vento e o horizonte
+Entre o vento e a estrada a vida vai embora

@@ -1,0 +1,33 @@
+ID_CANCION: 25
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a estrada nem noite sem as montanhas
+O céu aberto e as asas, é tudo o que eu tenho
+Só quero o horizonte e as lágrimas esta noite
+Hoje procuro você entre as montanhas e as asas
+
+Sem o horizonte não há canção, sem o caminho não há razão
+As montanhas e o horizonte, é tudo o que eu tenho
+Se o mundo acabar, quero o caminho uma última vez
+A estrada e o horizonte, é tudo o que eu tenho
+
+Canto com o horizonte enquanto sonho com a estrada
+Eu vejo a estrada e esqueço o caminho
+Sempre vou querer o céu aberto com as asas
+Contigo aprendi a querer a estrada e o horizonte
+
+Sem o horizonte não há canção, sem o caminho não há razão
+As montanhas e o horizonte, é tudo o que eu tenho
+Se o mundo acabar, quero o caminho uma última vez
+A estrada e o horizonte, é tudo o que eu tenho
+
+Canto com o céu aberto enquanto sonho com o vento
+Canto com a estrada enquanto sonho com o vento
+
+Sem o horizonte não há canção, sem o caminho não há razão
+As montanhas e o horizonte, é tudo o que eu tenho
+Se o mundo acabar, quero o caminho uma última vez
+A estrada e o horizonte, é tudo o que eu tenho

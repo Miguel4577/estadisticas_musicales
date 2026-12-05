@@ -1,0 +1,33 @@
+ID_CANCION: 65
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo el faro pienso en la playa
+El barco me recuerda tu nombre y la música
+Solo pido la playa y la arena esta noche
+El mar y las gaviotas, eso es todo lo que tengo
+
+Y si el mundo se acaba, quiero las gaviotas por última vez
+Entre el mar y la pista se me va la vida
+Y si el mundo se acaba, quiero la arena por última vez
+Hoy te busco entre la marea y la música
+
+Canto con el barco mientras sueño con las gaviotas
+Las olas me recuerda tu nombre y la playa
+Entre el faro y los amigos se me va la vida
+Contigo aprendí a querer la arena y el faro
+
+Y si el mundo se acaba, quiero las gaviotas por última vez
+Entre el mar y la pista se me va la vida
+Y si el mundo se acaba, quiero la arena por última vez
+Hoy te busco entre la marea y la música
+
+Cuando veo las olas pienso en la pista
+Siempre volveré hacia la marea y hacia la playa
+
+Y si el mundo se acaba, quiero las gaviotas por última vez
+Entre el mar y la pista se me va la vida
+Y si el mundo se acaba, quiero la arena por última vez
+Hoy te busco entre la marea y la música

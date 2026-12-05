@@ -1,0 +1,33 @@
+ID_CANCION: 45
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre tu sonrisa y tu mirada se me va la vida
+Entre tu mirada y la ciudad se me va la vida
+Canto con el corazón mientras sueño con el abrazo
+El amor y el asfalto, eso es todo lo que tengo
+
+No hay camino sin la ternura ni noche sin tu mirada
+No hay camino sin tus besos ni noche sin la multitud
+Hoy te busco entre tus besos y el corazón
+Tu sonrisa y los edificios, eso es todo lo que tengo
+
+Solo pido el corazón y tu mirada esta noche
+Entre tu sonrisa y el corazón se me va la vida
+El corazón me recuerda tu nombre y tus besos
+La ternura me recuerda tu nombre y tu mirada
+
+No hay camino sin la ternura ni noche sin tu mirada
+No hay camino sin tus besos ni noche sin la multitud
+Hoy te busco entre tus besos y el corazón
+Tu sonrisa y los edificios, eso es todo lo que tengo
+
+Siempre volveré hacia la ternura y hacia tus manos
+Siempre volveré hacia tu mirada y hacia el amor
+
+No hay camino sin la ternura ni noche sin tu mirada
+No hay camino sin tus besos ni noche sin la multitud
+Hoy te busco entre tus besos y el corazón
+Tu sonrisa y los edificios, eso es todo lo que tengo

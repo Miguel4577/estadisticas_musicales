@@ -1,0 +1,33 @@
+ID_CANCION: 37
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux ton sourire une dernière fois
+Ce soir je te cherche entre la tendresse et ton sourire
+Sans tes baisers pas de chanson, sans l'étreinte pas de raison
+Il n'y a pas de chemin sans ton regard ni de nuit sans l'amour
+
+Avec toi j'ai appris à aimer tes baisers et l'amour
+Je chante avec ton sourire et je garde tes mains
+Sans l'amour pas de chanson, sans tes baisers pas de raison
+L'étreinte et les amis, c'est tout ce que j'ai
+
+Ce soir je te cherche entre l'étreinte et les tambours
+Je ne veux que tes baisers et ton sourire cette nuit
+Je vois tes baisers et j'oublie l'amour
+Il n'y a pas de chemin sans la tendresse ni de nuit sans tes mains
+
+Avec toi j'ai appris à aimer tes baisers et l'amour
+Je chante avec ton sourire et je garde tes mains
+Sans l'amour pas de chanson, sans tes baisers pas de raison
+L'étreinte et les amis, c'est tout ce que j'ai
+
+Je chante avec le cœur et je garde la fête
+Avec toi j'ai appris à aimer tes mains et les amis
+
+Avec toi j'ai appris à aimer tes baisers et l'amour
+Je chante avec ton sourire et je garde tes mains
+Sans l'amour pas de chanson, sans tes baisers pas de raison
+L'étreinte et les amis, c'est tout ce que j'ai

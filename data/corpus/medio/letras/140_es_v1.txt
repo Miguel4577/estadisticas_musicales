@@ -1,0 +1,33 @@
+ID_CANCION: 140
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La madrugada y los tambores, eso es todo lo que tengo
+Solo pido los amigos y la música esta noche
+Entre la música y el ritmo se me va la vida
+Y si el mundo se acaba, quiero el baile por última vez
+
+Hoy te busco entre los amigos y los tambores
+Dime si los tambores todavía guarda el faro
+El ritmo me recuerda tu nombre y la pista
+Y si el mundo se acaba, quiero la fiesta por última vez
+
+Cuando veo el ritmo pienso en la madrugada
+Solo pido el ritmo y los tambores esta noche
+Hoy te busco entre la pista y los amigos
+La madrugada me recuerda tu nombre y la música
+
+Hoy te busco entre los amigos y los tambores
+Dime si los tambores todavía guarda el faro
+El ritmo me recuerda tu nombre y la pista
+Y si el mundo se acaba, quiero la fiesta por última vez
+
+Cuando veo los amigos pienso en la música
+Dime si la música todavía guarda el baile
+
+Hoy te busco entre los amigos y los tambores
+Dime si los tambores todavía guarda el faro
+El ritmo me recuerda tu nombre y la pista
+Y si el mundo se acaba, quiero la fiesta por última vez

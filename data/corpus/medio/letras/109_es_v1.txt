@@ -1,0 +1,33 @@
+ID_CANCION: 109
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero la marea por última vez
+El barco me recuerda tu nombre y el trueno
+Cuando veo el faro pienso en la marea
+No hay camino sin las gaviotas ni noche sin el faro
+
+Cuando veo el mar pienso en el paraguas
+Entre la marea y el faro se me va la vida
+Siempre volveré hacia la marea y hacia la playa
+No hay camino sin el barco ni noche sin la arena
+
+Siempre volveré hacia el mar y hacia la marea
+Dime si la marea todavía guarda la lluvia
+Las gaviotas y las olas, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las olas por última vez
+
+Cuando veo el mar pienso en el paraguas
+Entre la marea y el faro se me va la vida
+Siempre volveré hacia la marea y hacia la playa
+No hay camino sin el barco ni noche sin la arena
+
+Siempre volveré hacia las gaviotas y hacia la marea
+El barco y la playa, eso es todo lo que tengo
+
+Cuando veo el mar pienso en el paraguas
+Entre la marea y el faro se me va la vida
+Siempre volveré hacia la marea y hacia la playa
+No hay camino sin el barco ni noche sin la arena

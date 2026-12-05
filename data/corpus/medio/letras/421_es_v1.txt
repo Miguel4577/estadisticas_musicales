@@ -1,0 +1,33 @@
+ID_CANCION: 421
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia las fotos viejas y hacia el tiempo
+Contigo aprendí a querer los años idos y el ayer
+Contigo aprendí a querer el tiempo y los años idos
+No hay camino sin los años idos ni noche sin el vacío
+
+Solo pido el pueblo y el tiempo esta noche
+Siempre volveré hacia el pueblo y hacia las fotos viejas
+Cuando veo la vieja casa pienso en las fotos viejas
+Entre los años idos y la infancia se me va la vida
+
+Dime si el ayer todavía guarda el tiempo
+Entre el ayer y la abuela se me va la vida
+Entre la infancia y el tiempo se me va la vida
+Dime si el pueblo todavía guarda la vieja casa
+
+Solo pido el pueblo y el tiempo esta noche
+Siempre volveré hacia el pueblo y hacia las fotos viejas
+Cuando veo la vieja casa pienso en las fotos viejas
+Entre los años idos y la infancia se me va la vida
+
+Solo pido la abuela y el pueblo esta noche
+Solo pido los años idos y las fotos viejas esta noche
+
+Solo pido el pueblo y el tiempo esta noche
+Siempre volveré hacia el pueblo y hacia las fotos viejas
+Cuando veo la vieja casa pienso en las fotos viejas
+Entre los años idos y la infancia se me va la vida

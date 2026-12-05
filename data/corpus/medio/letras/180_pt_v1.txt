@@ -1,0 +1,33 @@
+ID_CANCION: 180
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a praia nem noite sem o barco
+Sempre vou querer o farol com o guarda-chuva
+Contigo aprendi a querer a maré e a praia
+Se o mundo acabar, quero o farol uma última vez
+
+Me diz se a praia ainda guarda a areia
+Eu vejo o barco e esqueço a maré
+Sempre vou querer o farol com a areia
+Não há caminho sem o mar nem noite sem a areia
+
+Contigo aprendi a querer o barco e as gaivotas
+Sem a praia não há canção, sem a areia não há razão
+As gaivotas e as gotas, é tudo o que eu tenho
+Entre o farol e o barco a vida vai embora
+
+Me diz se a praia ainda guarda a areia
+Eu vejo o barco e esqueço a maré
+Sempre vou querer o farol com a areia
+Não há caminho sem o mar nem noite sem a areia
+
+Entre a areia e a praia a vida vai embora
+A areia e a praia, é tudo o que eu tenho
+
+Me diz se a praia ainda guarda a areia
+Eu vejo o barco e esqueço a maré
+Sempre vou querer o farol com a areia
+Não há caminho sem o mar nem noite sem a areia

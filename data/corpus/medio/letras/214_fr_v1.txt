@@ -1,0 +1,33 @@
+ID_CANCION: 214
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je chante avec ton absence et je garde le rythme
+Je ne veux que l'adieu et le vide cette nuit
+Dis-moi si l'adieu garde encore les larmes
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+
+Ce soir je te cherche entre la promesse brisée et la solitude
+Si le monde s'arrête, je veux ton absence une dernière fois
+Avec toi j'ai appris à aimer ton souvenir et ton absence
+Je vois la blessure et j'oublie ton absence
+
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+Je reviendrai toujours vers ton souvenir et vers la promesse brisée
+Si le monde s'arrête, je veux la blessure une dernière fois
+Si le monde s'arrête, je veux l'adieu une dernière fois
+
+Ce soir je te cherche entre la promesse brisée et la solitude
+Si le monde s'arrête, je veux ton absence une dernière fois
+Avec toi j'ai appris à aimer ton souvenir et ton absence
+Je vois la blessure et j'oublie ton absence
+
+Ce soir je te cherche entre le vide et les larmes
+Dis-moi si ton absence garde encore la solitude
+
+Ce soir je te cherche entre la promesse brisée et la solitude
+Si le monde s'arrête, je veux ton absence une dernière fois
+Avec toi j'ai appris à aimer ton souvenir et ton absence
+Je vois la blessure et j'oublie ton absence

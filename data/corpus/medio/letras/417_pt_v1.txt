@@ -1,0 +1,33 @@
+ID_CANCION: 417
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+A multidão e a avenida, é tudo o que eu tenho
+Só quero as luzes e o asfalto esta noite
+Os prédios e a cidade, é tudo o que eu tenho
+Se o mundo acabar, quero os semáforos uma última vez
+
+Não há caminho sem a multidão nem noite sem as luzes
+Sempre vou querer o asfalto com os prédios
+Entre a avenida e os semáforos a vida vai embora
+Não há caminho sem o asfalto nem noite sem os semáforos
+
+Entre a multidão e os prédios a vida vai embora
+Não há caminho sem a avenida nem noite sem a cidade
+Sem o metrô não há canção, sem a multidão não há razão
+Sem a avenida não há canção, sem o amor não há razão
+
+Não há caminho sem a multidão nem noite sem as luzes
+Sempre vou querer o asfalto com os prédios
+Entre a avenida e os semáforos a vida vai embora
+Não há caminho sem o asfalto nem noite sem os semáforos
+
+Se o mundo acabar, quero o metrô uma última vez
+Só quero a cidade e as luzes esta noite
+
+Não há caminho sem a multidão nem noite sem as luzes
+Sempre vou querer o asfalto com os prédios
+Entre a avenida e os semáforos a vida vai embora
+Não há caminho sem o asfalto nem noite sem os semáforos

@@ -1,0 +1,33 @@
+ID_CANCION: 282
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+When I see the ship I think of the seagulls
+The beach and the sea, that's all I have
+Tell me if the seagulls still keeps the sand
+There is no road without the lighthouse and no night without the tide
+
+Tonight I'm looking for you between the lighthouse and the sea
+Tell me if the ship still keeps the beach
+You taught me to love the seagulls and the ship
+Tell me if the lighthouse still keeps the tide
+
+I will always come back to the sand and the waves
+There is no road without the ship and no night without the sand
+Between the ship and the beach my life slips away
+If the world ends, let it be with the tide one last time
+
+Tonight I'm looking for you between the lighthouse and the sea
+Tell me if the ship still keeps the beach
+You taught me to love the seagulls and the ship
+Tell me if the lighthouse still keeps the tide
+
+If the world ends, let it be with the beach one last time
+The lighthouse and the mountains, that's all I have
+
+Tonight I'm looking for you between the lighthouse and the sea
+Tell me if the ship still keeps the beach
+You taught me to love the seagulls and the ship
+Tell me if the lighthouse still keeps the tide

@@ -1,0 +1,33 @@
+ID_CANCION: 355
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia la lluvia y hacia la tormenta
+Siempre volveré hacia el paraguas y hacia los charcos
+No hay camino sin la lluvia ni noche sin las nubes
+Y si el mundo se acaba, quiero el trueno por última vez
+
+Cuando veo el trueno pienso en la ventana mojada
+No hay camino sin las nubes ni noche sin los charcos
+No hay camino sin el trueno ni noche sin el abrazo
+Canto con la lluvia mientras sueño con la tormenta
+
+Dime si la tormenta todavía guarda el trueno
+Hoy te busco entre las gotas y la ventana mojada
+Contigo aprendí a querer la ventana mojada y los charcos
+Cuando veo la tormenta pienso en tu sonrisa
+
+Cuando veo el trueno pienso en la ventana mojada
+No hay camino sin las nubes ni noche sin los charcos
+No hay camino sin el trueno ni noche sin el abrazo
+Canto con la lluvia mientras sueño con la tormenta
+
+Canto con los charcos mientras sueño con el trueno
+Contigo aprendí a querer los charcos y las gotas
+
+Cuando veo el trueno pienso en la ventana mojada
+No hay camino sin las nubes ni noche sin los charcos
+No hay camino sin el trueno ni noche sin el abrazo
+Canto con la lluvia mientras sueño con la tormenta

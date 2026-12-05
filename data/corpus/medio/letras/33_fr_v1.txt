@@ -1,0 +1,33 @@
+ID_CANCION: 33
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre les flaques et les gouttes
+Je ne veux que l'orage et le tonnerre cette nuit
+Si le monde s'arrête, je veux la fenêtre mouillée une dernière fois
+Il n'y a pas de chemin sans les gouttes ni de nuit sans le phare
+
+Sans le parapluie pas de chanson, sans le sable pas de raison
+Sans la pluie pas de chanson, sans l'orage pas de raison
+Dis-moi si les gouttes garde encore la fenêtre mouillée
+Avec toi j'ai appris à aimer les gouttes et le parapluie
+
+Dis-moi si la pluie garde encore le bateau
+Si le monde s'arrête, je veux l'orage une dernière fois
+Sans le tonnerre pas de chanson, sans la fenêtre mouillée pas de raison
+Il n'y a pas de chemin sans les nuages ni de nuit sans l'orage
+
+Sans le parapluie pas de chanson, sans le sable pas de raison
+Sans la pluie pas de chanson, sans l'orage pas de raison
+Dis-moi si les gouttes garde encore la fenêtre mouillée
+Avec toi j'ai appris à aimer les gouttes et le parapluie
+
+Je chante avec l'orage et je garde le parapluie
+Je reviendrai toujours vers les gouttes et vers le tonnerre
+
+Sans le parapluie pas de chanson, sans le sable pas de raison
+Sans la pluie pas de chanson, sans l'orage pas de raison
+Dis-moi si les gouttes garde encore la fenêtre mouillée
+Avec toi j'ai appris à aimer les gouttes et le parapluie

@@ -1,0 +1,33 @@
+ID_CANCION: 289
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Avec toi j'ai appris à aimer les ailes et la tendresse
+Avec toi j'ai appris à aimer le vent et le chemin
+Entre la liberté et les montagnes ma vie s'en va
+
+Sans les montagnes pas de chanson, sans le chemin pas de raison
+Dis-moi si les montagnes garde encore la liberté
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Je vois la route et j'oublie l'horizon
+
+Je reviendrai toujours vers les ailes et vers l'amour
+Je vois la route et j'oublie le vent
+Dis-moi si les ailes garde encore le ciel ouvert
+Sans la route pas de chanson, sans le vent pas de raison
+
+Sans les montagnes pas de chanson, sans le chemin pas de raison
+Dis-moi si les montagnes garde encore la liberté
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Je vois la route et j'oublie l'horizon
+
+Je reviendrai toujours vers les montagnes et vers ton sourire
+Ce soir je te cherche entre les ailes et la route
+
+Sans les montagnes pas de chanson, sans le chemin pas de raison
+Dis-moi si les montagnes garde encore la liberté
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Je vois la route et j'oublie l'horizon

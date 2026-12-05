@@ -1,0 +1,33 @@
+ID_CANCION: 306
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers les vieilles photos et vers l'hier
+Je ne veux que les années passées et les nuages cette nuit
+Je reviendrai toujours vers l'hier et vers le village
+Ce soir je te cherche entre la vieille maison et les flaques
+
+Sans la vieille maison pas de chanson, sans la fenêtre mouillée pas de raison
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je ne veux que les vieilles photos et le temps cette nuit
+Si le monde s'arrête, je veux les vieilles photos une dernière fois
+
+Dis-moi si la grand-mère garde encore les années passées
+Je reviendrai toujours vers le village et vers la vieille maison
+Il n'y a pas de chemin sans les années passées ni de nuit sans la grand-mère
+L'hier et les vieilles photos, c'est tout ce que j'ai
+
+Sans la vieille maison pas de chanson, sans la fenêtre mouillée pas de raison
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je ne veux que les vieilles photos et le temps cette nuit
+Si le monde s'arrête, je veux les vieilles photos une dernière fois
+
+Je reviendrai toujours vers les années passées et vers l'enfance
+Ce soir je te cherche entre l'hier et la fenêtre mouillée
+
+Sans la vieille maison pas de chanson, sans la fenêtre mouillée pas de raison
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je ne veux que les vieilles photos et le temps cette nuit
+Si le monde s'arrête, je veux les vieilles photos une dernière fois

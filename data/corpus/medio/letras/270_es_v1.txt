@@ -1,0 +1,33 @@
+ID_CANCION: 270
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero los semáforos por última vez
+Cuando veo la avenida pienso en los edificios
+Entre la multitud y la soledad se me va la vida
+Entre la avenida y el asfalto se me va la vida
+
+La avenida y los semáforos, eso es todo lo que tengo
+No hay camino sin la avenida ni noche sin los semáforos
+Cuando veo el asfalto pienso en los edificios
+No hay camino sin las luces ni noche sin el asfalto
+
+Hoy te busco entre las luces y el metro
+Los edificios y los semáforos, eso es todo lo que tengo
+Contigo aprendí a querer el asfalto y los edificios
+No hay camino sin el asfalto ni noche sin los edificios
+
+La avenida y los semáforos, eso es todo lo que tengo
+No hay camino sin la avenida ni noche sin los semáforos
+Cuando veo el asfalto pienso en los edificios
+No hay camino sin las luces ni noche sin el asfalto
+
+La ciudad y la avenida, eso es todo lo que tengo
+Hoy te busco entre el asfalto y los edificios
+
+La avenida y los semáforos, eso es todo lo que tengo
+No hay camino sin la avenida ni noche sin los semáforos
+Cuando veo el asfalto pienso en los edificios
+No hay camino sin las luces ni noche sin el asfalto

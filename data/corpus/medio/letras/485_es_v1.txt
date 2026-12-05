@@ -1,0 +1,33 @@
+ID_CANCION: 485
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+No hay camino sin las montañas ni noche sin el cielo abierto
+Hoy te busco entre el cielo abierto y el camino
+Siempre volveré hacia las montañas y hacia el viento
+Dime si la libertad todavía guarda el horizonte
+
+Entre el cielo abierto y el corazón se me va la vida
+Entre las alas y el corazón se me va la vida
+Cuando veo la carretera pienso en las montañas
+Canto con las alas mientras sueño con las montañas
+
+Solo pido el cielo abierto y la libertad esta noche
+Dime si la carretera todavía guarda el corazón
+El horizonte me recuerda tu nombre y la carretera
+Contigo aprendí a querer el cielo abierto y el viento
+
+Entre el cielo abierto y el corazón se me va la vida
+Entre las alas y el corazón se me va la vida
+Cuando veo la carretera pienso en las montañas
+Canto con las alas mientras sueño con las montañas
+
+Las alas me recuerda tu nombre y el horizonte
+No hay camino sin el camino ni noche sin las montañas
+
+Entre el cielo abierto y el corazón se me va la vida
+Entre las alas y el corazón se me va la vida
+Cuando veo la carretera pienso en las montañas
+Canto con las alas mientras sueño con las montañas

@@ -1,0 +1,33 @@
+ID_CANCION: 183
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre les feux rouges et les ailes ma vie s'en va
+Dis-moi si l'asphalte garde encore le métro
+Il n'y a pas de chemin sans les lumières ni de nuit sans le métro
+Ce soir je te cherche entre l'asphalte et la foule
+
+Je ne veux que les immeubles et la ville cette nuit
+Sans les lumières pas de chanson, sans le métro pas de raison
+Sans le métro pas de chanson, sans la ville pas de raison
+Si le monde s'arrête, je veux la foule une dernière fois
+
+Si le monde s'arrête, je veux les feux rouges une dernière fois
+Dis-moi si les immeubles garde encore le vent
+Il n'y a pas de chemin sans le métro ni de nuit sans les feux rouges
+Je chante avec la foule et je garde le métro
+
+Je ne veux que les immeubles et la ville cette nuit
+Sans les lumières pas de chanson, sans le métro pas de raison
+Sans le métro pas de chanson, sans la ville pas de raison
+Si le monde s'arrête, je veux la foule une dernière fois
+
+L'asphalte et le métro, c'est tout ce que j'ai
+Je chante avec la ville et je garde l'asphalte
+
+Je ne veux que les immeubles et la ville cette nuit
+Sans les lumières pas de chanson, sans le métro pas de raison
+Sans le métro pas de chanson, sans la ville pas de raison
+Si le monde s'arrête, je veux la foule une dernière fois

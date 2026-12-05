@@ -1,0 +1,33 @@
+ID_CANCION: 110
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero la avenida por última vez
+Solo pido los semáforos y la multitud esta noche
+No hay camino sin las luces ni noche sin el asfalto
+La avenida me recuerda tu nombre y el horizonte
+
+La avenida y el camino, eso es todo lo que tengo
+No hay camino sin la multitud ni noche sin la avenida
+La multitud me recuerda tu nombre y la ciudad
+Los edificios y el metro, eso es todo lo que tengo
+
+La avenida y las luces, eso es todo lo que tengo
+Dime si la ciudad todavía guarda el asfalto
+Cuando veo los edificios pienso en los semáforos
+Siempre volveré hacia la avenida y hacia los semáforos
+
+La avenida y el camino, eso es todo lo que tengo
+No hay camino sin la multitud ni noche sin la avenida
+La multitud me recuerda tu nombre y la ciudad
+Los edificios y el metro, eso es todo lo que tengo
+
+Dime si el asfalto todavía guarda el metro
+Solo pido los edificios y la ciudad esta noche
+
+La avenida y el camino, eso es todo lo que tengo
+No hay camino sin la multitud ni noche sin la avenida
+La multitud me recuerda tu nombre y la ciudad
+Los edificios y el metro, eso es todo lo que tengo

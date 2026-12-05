@@ -1,0 +1,33 @@
+ID_CANCION: 524
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero o trovão uma última vez
+Contigo aprendi a querer a chuva e a tempestade
+Não há caminho sem o trovão nem noite sem as poças
+Hoje procuro você entre a tempestade e as poças
+
+Sem a chuva não há canção, sem a janela molhada não há razão
+Canto com o trovão enquanto sonho com a janela molhada
+Só quero a chuva e o guarda-chuva esta noite
+Me diz se a chuva ainda guarda a tempestade
+
+Me diz se as nuvens ainda guarda o trovão
+As gotas e o trovão, é tudo o que eu tenho
+Não há caminho sem a tempestade nem noite sem a janela molhada
+Não há caminho sem a tempestade nem noite sem as gotas
+
+Sem a chuva não há canção, sem a janela molhada não há razão
+Canto com o trovão enquanto sonho com a janela molhada
+Só quero a chuva e o guarda-chuva esta noite
+Me diz se a chuva ainda guarda a tempestade
+
+Eu vejo as poças e esqueço o guarda-chuva
+Só quero as nuvens e a janela molhada esta noite
+
+Sem a chuva não há canção, sem a janela molhada não há razão
+Canto com o trovão enquanto sonho com a janela molhada
+Só quero a chuva e o guarda-chuva esta noite
+Me diz se a chuva ainda guarda a tempestade

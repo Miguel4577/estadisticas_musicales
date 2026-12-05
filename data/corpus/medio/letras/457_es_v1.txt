@@ -1,0 +1,33 @@
+ID_CANCION: 457
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero las gotas por última vez
+Solo pido la ventana mojada y el trueno esta noche
+Dime si el paraguas todavía guarda el ritmo
+Hoy te busco entre la tormenta y las nubes
+
+Cuando veo el paraguas pienso en la lluvia
+Entre los charcos y las gotas se me va la vida
+Solo pido el paraguas y los charcos esta noche
+Cuando veo las nubes pienso en la lluvia
+
+Entre la ventana mojada y la pista se me va la vida
+Siempre volveré hacia la ventana mojada y hacia la lluvia
+Las nubes y la madrugada, eso es todo lo que tengo
+Siempre volveré hacia el paraguas y hacia la tormenta
+
+Cuando veo el paraguas pienso en la lluvia
+Entre los charcos y las gotas se me va la vida
+Solo pido el paraguas y los charcos esta noche
+Cuando veo las nubes pienso en la lluvia
+
+Cuando veo las nubes pienso en el trueno
+Dime si la lluvia todavía guarda la ventana mojada
+
+Cuando veo el paraguas pienso en la lluvia
+Entre los charcos y las gotas se me va la vida
+Solo pido el paraguas y los charcos esta noche
+Cuando veo las nubes pienso en la lluvia

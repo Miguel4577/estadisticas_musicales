@@ -1,0 +1,33 @@
+ID_CANCION: 200
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+I only ask for the road and the clouds tonight
+There is no road without the open sky and no night without the wind
+You taught me to love the open sky and the highway
+The horizon reminds me of your name and the mountains
+
+You taught me to love the wings and the mountains
+I sing with the wings while I dream of the horizon
+If the world ends, let it be with freedom one last time
+The road and the open sky, that's all I have
+
+Tonight I'm looking for you between the wind and freedom
+The highway and the open sky, that's all I have
+The horizon reminds me of your name and the wind
+If the world ends, let it be with the horizon one last time
+
+You taught me to love the wings and the mountains
+I sing with the wings while I dream of the horizon
+If the world ends, let it be with freedom one last time
+The road and the open sky, that's all I have
+
+Tonight I'm looking for you between the open sky and the wind
+When I see freedom I think of the open sky
+
+You taught me to love the wings and the mountains
+I sing with the wings while I dream of the horizon
+If the world ends, let it be with freedom one last time
+The road and the open sky, that's all I have

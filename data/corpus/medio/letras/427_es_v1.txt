@@ -1,0 +1,33 @@
+ID_CANCION: 427
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido las alas y el horizonte esta noche
+Entre el viento y la abuela se me va la vida
+Y si el mundo se acaba, quiero el horizonte por última vez
+No hay camino sin el horizonte ni noche sin el cielo abierto
+
+Y si el mundo se acaba, quiero la carretera por última vez
+Las alas me recuerda tu nombre y las montañas
+Cuando veo el horizonte pienso en la libertad
+El camino y el horizonte, eso es todo lo que tengo
+
+La carretera me recuerda tu nombre y el camino
+No hay camino sin las montañas ni noche sin el pueblo
+Contigo aprendí a querer la carretera y las alas
+No hay camino sin el cielo abierto ni noche sin el viento
+
+Y si el mundo se acaba, quiero la carretera por última vez
+Las alas me recuerda tu nombre y las montañas
+Cuando veo el horizonte pienso en la libertad
+El camino y el horizonte, eso es todo lo que tengo
+
+Siempre volveré hacia la libertad y hacia el viento
+Y si el mundo se acaba, quiero la carretera por última vez
+
+Y si el mundo se acaba, quiero la carretera por última vez
+Las alas me recuerda tu nombre y las montañas
+Cuando veo el horizonte pienso en la libertad
+El camino y el horizonte, eso es todo lo que tengo

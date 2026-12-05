@@ -1,0 +1,33 @@
+ID_CANCION: 280
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se a música ainda guarda os amigos
+Sem a dança não há canção, sem os tambores não há razão
+Sem os amigos não há canção, sem os tambores não há razão
+Se o mundo acabar, quero a festa uma última vez
+
+Só quero a dança e a pista esta noite
+A madrugada e a dança, é tudo o que eu tenho
+Hoje procuro você entre a música e a madrugada
+Me diz se a pista ainda guarda o ritmo
+
+Sempre vou querer a pista com o ritmo
+Me diz se o ritmo ainda guarda a madrugada
+Se o mundo acabar, quero a festa uma última vez
+Só quero a pista e os amigos esta noite
+
+Só quero a dança e a pista esta noite
+A madrugada e a dança, é tudo o que eu tenho
+Hoje procuro você entre a música e a madrugada
+Me diz se a pista ainda guarda o ritmo
+
+Eu vejo a música e esqueço os amigos
+Sempre vou querer o ritmo com a festa
+
+Só quero a dança e a pista esta noite
+A madrugada e a dança, é tudo o que eu tenho
+Hoje procuro você entre a música e a madrugada
+Me diz se a pista ainda guarda o ritmo

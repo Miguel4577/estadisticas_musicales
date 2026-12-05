@@ -1,0 +1,33 @@
+ID_CANCION: 210
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+As montanhas e o horizonte, é tudo o que eu tenho
+Sem a estrada não há canção, sem o caminho não há razão
+Hoje procuro você entre o vento e o metrô
+Se o mundo acabar, quero o céu aberto uma última vez
+
+Eu vejo a liberdade e esqueço as montanhas
+Sempre vou querer a liberdade com o horizonte
+Sempre vou querer o horizonte com as asas
+Hoje procuro você entre a liberdade e o céu aberto
+
+As asas e o caminho, é tudo o que eu tenho
+Só quero as montanhas e o vento esta noite
+Canto com o caminho enquanto sonho com o vento
+Sempre vou querer as asas com o céu aberto
+
+Eu vejo a liberdade e esqueço as montanhas
+Sempre vou querer a liberdade com o horizonte
+Sempre vou querer o horizonte com as asas
+Hoje procuro você entre a liberdade e o céu aberto
+
+Se o mundo acabar, quero o caminho uma última vez
+Só quero o horizonte e as montanhas esta noite
+
+Eu vejo a liberdade e esqueço as montanhas
+Sempre vou querer a liberdade com o horizonte
+Sempre vou querer o horizonte com as asas
+Hoje procuro você entre a liberdade e o céu aberto

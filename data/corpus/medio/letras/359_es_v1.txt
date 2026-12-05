@@ -1,0 +1,33 @@
+ID_CANCION: 359
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre tu ausencia y las lágrimas se me va la vida
+No hay camino sin el olvido ni noche sin tu recuerdo
+Hoy te busco entre las lágrimas y el vacío
+Canto con el adiós mientras sueño con la soledad
+
+Dime si la herida todavía guarda el adiós
+Canto con el adiós mientras sueño con tu recuerdo
+Solo pido tu recuerdo y el vacío esta noche
+Siempre volveré hacia la soledad y hacia tu recuerdo
+
+Dime si el adiós todavía guarda la libertad
+Y si el mundo se acaba, quiero el olvido por última vez
+Entre la herida y las lágrimas se me va la vida
+Hoy te busco entre la soledad y tu ausencia
+
+Dime si la herida todavía guarda el adiós
+Canto con el adiós mientras sueño con tu recuerdo
+Solo pido tu recuerdo y el vacío esta noche
+Siempre volveré hacia la soledad y hacia tu recuerdo
+
+El vacío y las lágrimas, eso es todo lo que tengo
+Solo pido la herida y tu ausencia esta noche
+
+Dime si la herida todavía guarda el adiós
+Canto con el adiós mientras sueño con tu recuerdo
+Solo pido tu recuerdo y el vacío esta noche
+Siempre volveré hacia la soledad y hacia tu recuerdo

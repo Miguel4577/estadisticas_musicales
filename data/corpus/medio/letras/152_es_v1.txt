@@ -1,0 +1,33 @@
+ID_CANCION: 152
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la carretera y el viento se me va la vida
+Contigo aprendí a querer las montañas y las alas
+Siempre volveré hacia el viento y hacia las gaviotas
+Contigo aprendí a querer el viento y la carretera
+
+La carretera y el camino, eso es todo lo que tengo
+Siempre volveré hacia el cielo abierto y hacia el camino
+Siempre volveré hacia la libertad y hacia las alas
+Dime si la carretera todavía guarda el viento
+
+El cielo abierto y las alas, eso es todo lo que tengo
+Canto con la carretera mientras sueño con el cielo abierto
+Entre las alas y la marea se me va la vida
+Y si el mundo se acaba, quiero la libertad por última vez
+
+La carretera y el camino, eso es todo lo que tengo
+Siempre volveré hacia el cielo abierto y hacia el camino
+Siempre volveré hacia la libertad y hacia las alas
+Dime si la carretera todavía guarda el viento
+
+Canto con la carretera mientras sueño con el viento
+Siempre volveré hacia las alas y hacia el horizonte
+
+La carretera y el camino, eso es todo lo que tengo
+Siempre volveré hacia el cielo abierto y hacia el camino
+Siempre volveré hacia la libertad y hacia las alas
+Dime si la carretera todavía guarda el viento

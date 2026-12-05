@@ -1,0 +1,33 @@
+ID_CANCION: 107
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre el ayer y el barco se me va la vida
+Hoy te busco entre la abuela y los años idos
+Y si el mundo se acaba, quiero el pueblo por última vez
+Entre la abuela y las olas se me va la vida
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+La abuela y las fotos viejas, eso es todo lo que tengo
+Y si el mundo se acaba, quiero los años idos por última vez
+Entre la vieja casa y el pueblo se me va la vida
+
+Canto con el pueblo mientras sueño con los años idos
+La abuela y la vieja casa, eso es todo lo que tengo
+Canto con la abuela mientras sueño con los años idos
+Y si el mundo se acaba, quiero el ayer por última vez
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+La abuela y las fotos viejas, eso es todo lo que tengo
+Y si el mundo se acaba, quiero los años idos por última vez
+Entre la vieja casa y el pueblo se me va la vida
+
+El pueblo y las fotos viejas, eso es todo lo que tengo
+Cuando veo el ayer pienso en el barco
+
+Siempre volveré hacia los años idos y hacia las fotos viejas
+La abuela y las fotos viejas, eso es todo lo que tengo
+Y si el mundo se acaba, quiero los años idos por última vez
+Entre la vieja casa y el pueblo se me va la vida

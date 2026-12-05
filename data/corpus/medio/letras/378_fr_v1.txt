@@ -1,0 +1,33 @@
+ID_CANCION: 378
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si la promesse brisée garde encore les larmes
+Je ne veux que ton absence et la blessure cette nuit
+Avec toi j'ai appris à aimer la blessure et les larmes
+Je reviendrai toujours vers la blessure et vers le temps
+
+Je vois la blessure et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois
+Je vois la solitude et j'oublie les larmes
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+
+Je reviendrai toujours vers la promesse brisée et vers la blessure
+Je ne veux que la blessure et l'enfance cette nuit
+Je reviendrai toujours vers la promesse brisée et vers le vide
+Si le monde s'arrête, je veux les larmes une dernière fois
+
+Je vois la blessure et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois
+Je vois la solitude et j'oublie les larmes
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+
+Dis-moi si ton souvenir garde encore les larmes
+Ce soir je te cherche entre la blessure et la promesse brisée
+
+Je vois la blessure et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois
+Je vois la solitude et j'oublie les larmes
+Si le monde s'arrête, je veux la promesse brisée une dernière fois

@@ -1,0 +1,33 @@
+ID_CANCION: 89
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Avec toi j'ai appris à aimer l'aube et les tambours
+Avec toi j'ai appris à aimer la musique et le cœur
+Il n'y a pas de chemin sans la piste ni de nuit sans la danse
+Je chante avec la piste et je garde l'aube
+
+Je reviendrai toujours vers l'aube et vers la fête
+Dis-moi si les tambours garde encore l'amour
+Avec toi j'ai appris à aimer l'aube et les tambours
+Il n'y a pas de chemin sans l'aube ni de nuit sans la fête
+
+Je reviendrai toujours vers la fête et vers la piste
+Je vois la danse et j'oublie l'aube
+Avec toi j'ai appris à aimer le rythme et la fête
+Entre la danse et les tambours ma vie s'en va
+
+Je reviendrai toujours vers l'aube et vers la fête
+Dis-moi si les tambours garde encore l'amour
+Avec toi j'ai appris à aimer l'aube et les tambours
+Il n'y a pas de chemin sans l'aube ni de nuit sans la fête
+
+La danse et les amis, c'est tout ce que j'ai
+La danse et les tambours, c'est tout ce que j'ai
+
+Je reviendrai toujours vers l'aube et vers la fête
+Dis-moi si les tambours garde encore l'amour
+Avec toi j'ai appris à aimer l'aube et les tambours
+Il n'y a pas de chemin sans l'aube ni de nuit sans la fête

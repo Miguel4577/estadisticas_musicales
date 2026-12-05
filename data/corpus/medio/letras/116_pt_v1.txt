@@ -1,0 +1,33 @@
+ID_CANCION: 116
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem o abraço nem noite sem o coração
+Só quero teus beijos e o coração esta noite
+Sem teu olhar não há canção, sem teus beijos não há razão
+Eu vejo teu olhar e esqueço teus beijos
+
+Eu vejo tuas mãos e esqueço o abraço
+Entre teus beijos e tuas mãos a vida vai embora
+Só quero teu olhar e o coração esta noite
+Se o mundo acabar, quero teu sorriso uma última vez
+
+Não há caminho sem o amor nem noite sem a areia
+Canto com o abraço enquanto sonho com o amor
+Hoje procuro você entre teu sorriso e o coração
+Sempre vou querer o abraço com teu olhar
+
+Eu vejo tuas mãos e esqueço o abraço
+Entre teus beijos e tuas mãos a vida vai embora
+Só quero teu olhar e o coração esta noite
+Se o mundo acabar, quero teu sorriso uma última vez
+
+Só quero tuas mãos e o coração esta noite
+Hoje procuro você entre teu sorriso e teu olhar
+
+Eu vejo tuas mãos e esqueço o abraço
+Entre teus beijos e tuas mãos a vida vai embora
+Só quero teu olhar e o coração esta noite
+Se o mundo acabar, quero teu sorriso uma última vez

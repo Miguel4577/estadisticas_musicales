@@ -1,0 +1,33 @@
+ID_CANCION: 41
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que le vent et les gouttes cette nuit
+Entre le ciel ouvert et l'horizon ma vie s'en va
+Entre la route et le chemin ma vie s'en va
+Je vois les ailes et j'oublie la route
+
+Je reviendrai toujours vers le chemin et vers les gouttes
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le chemin
+La route et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre les montagnes et la liberté
+
+Je ne veux que les montagnes et l'orage cette nuit
+La liberté et le ciel ouvert, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer le ciel ouvert et la liberté
+Le chemin et les ailes, c'est tout ce que j'ai
+
+Je reviendrai toujours vers le chemin et vers les gouttes
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le chemin
+La route et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre les montagnes et la liberté
+
+Entre le vent et les montagnes ma vie s'en va
+Dis-moi si la route garde encore les flaques
+
+Je reviendrai toujours vers le chemin et vers les gouttes
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le chemin
+La route et les montagnes, c'est tout ce que j'ai
+Ce soir je te cherche entre les montagnes et la liberté

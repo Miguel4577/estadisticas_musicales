@@ -1,0 +1,33 @@
+ID_CANCION: 171
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans la piste pas de chanson, sans le rythme pas de raison
+Je reviendrai toujours vers la fête et vers les tambours
+Je chante avec la danse et je garde l'aube
+Dis-moi si les tambours garde encore le rythme
+
+Je ne veux que les tambours et la danse cette nuit
+Ce soir je te cherche entre les amis et la musique
+Je reviendrai toujours vers l'aube et vers les amis
+Dis-moi si l'aube garde encore la piste
+
+Il n'y a pas de chemin sans la danse ni de nuit sans l'aube
+Je chante avec les tambours et je garde la danse
+Je ne veux que la piste et l'aube cette nuit
+Je ne veux que la piste et la danse cette nuit
+
+Je ne veux que les tambours et la danse cette nuit
+Ce soir je te cherche entre les amis et la musique
+Je reviendrai toujours vers l'aube et vers les amis
+Dis-moi si l'aube garde encore la piste
+
+Je ne veux que le rythme et l'aube cette nuit
+Dis-moi si la piste garde encore la musique
+
+Je ne veux que les tambours et la danse cette nuit
+Ce soir je te cherche entre les amis et la musique
+Je reviendrai toujours vers l'aube et vers les amis
+Dis-moi si l'aube garde encore la piste

@@ -1,0 +1,33 @@
+ID_CANCION: 488
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com os semáforos enquanto sonho com o horizonte
+Não há caminho sem a multidão nem noite sem o asfalto
+Me diz se as luzes ainda guarda o metrô
+Me diz se a avenida ainda guarda o asfalto
+
+Se o mundo acabar, quero o asfalto uma última vez
+Eu vejo os semáforos e esqueço o metrô
+Me diz se os semáforos ainda guarda a multidão
+Canto com os semáforos enquanto sonho com a avenida
+
+Sempre vou querer a cidade com as luzes
+Canto com a cidade enquanto sonho com a multidão
+Contigo aprendi a querer a cidade e os prédios
+Canto com a avenida enquanto sonho com os semáforos
+
+Se o mundo acabar, quero o asfalto uma última vez
+Eu vejo os semáforos e esqueço o metrô
+Me diz se os semáforos ainda guarda a multidão
+Canto com os semáforos enquanto sonho com a avenida
+
+Hoje procuro você entre os semáforos e o caminho
+Entre a avenida e a multidão a vida vai embora
+
+Se o mundo acabar, quero o asfalto uma última vez
+Eu vejo os semáforos e esqueço o metrô
+Me diz se os semáforos ainda guarda a multidão
+Canto com os semáforos enquanto sonho com a avenida

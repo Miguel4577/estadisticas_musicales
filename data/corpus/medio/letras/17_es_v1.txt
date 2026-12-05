@@ -1,0 +1,33 @@
+ID_CANCION: 17
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer el mar y el barco
+Solo pido la marea y el barco esta noche
+Cuando veo la marea pienso en la playa
+El barco me recuerda tu nombre y la arena
+
+Entre la playa y el mar se me va la vida
+Las gaviotas y el mar, eso es todo lo que tengo
+Canto con la arena mientras sueño con el mar
+Dime si el barco todavía guarda las gaviotas
+
+El barco y la playa, eso es todo lo que tengo
+Hoy te busco entre las gaviotas y la playa
+Contigo aprendí a querer las olas y la marea
+Siempre volveré hacia la playa y hacia el paraguas
+
+Entre la playa y el mar se me va la vida
+Las gaviotas y el mar, eso es todo lo que tengo
+Canto con la arena mientras sueño con el mar
+Dime si el barco todavía guarda las gaviotas
+
+Dime si la marea todavía guarda el paraguas
+Canto con el barco mientras sueño con las olas
+
+Entre la playa y el mar se me va la vida
+Las gaviotas y el mar, eso es todo lo que tengo
+Canto con la arena mientras sueño con el mar
+Dime si el barco todavía guarda las gaviotas

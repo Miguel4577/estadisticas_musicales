@@ -1,0 +1,33 @@
+ID_CANCION: 76
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero o metrô uma última vez
+Eu vejo as luzes e esqueço a multidão
+Contigo aprendi a querer os semáforos e o guarda-chuva
+Não há caminho sem o metrô nem noite sem o trovão
+
+Me diz se o metrô ainda guarda a multidão
+Sempre vou querer a cidade com a multidão
+A multidão e o metrô, é tudo o que eu tenho
+Se o mundo acabar, quero a multidão uma última vez
+
+Contigo aprendi a querer os prédios e o metrô
+Sempre vou querer os semáforos com o trovão
+Contigo aprendi a querer a multidão e a avenida
+Sempre vou querer os prédios com a chuva
+
+Me diz se o metrô ainda guarda a multidão
+Sempre vou querer a cidade com a multidão
+A multidão e o metrô, é tudo o que eu tenho
+Se o mundo acabar, quero a multidão uma última vez
+
+Me diz se a avenida ainda guarda os prédios
+Eu vejo a avenida e esqueço os prédios
+
+Me diz se o metrô ainda guarda a multidão
+Sempre vou querer a cidade com a multidão
+A multidão e o metrô, é tudo o que eu tenho
+Se o mundo acabar, quero a multidão uma última vez

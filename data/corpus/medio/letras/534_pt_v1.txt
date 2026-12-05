@@ -1,0 +1,33 @@
+ID_CANCION: 534
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se a dança ainda guarda os amigos
+Se o mundo acabar, quero a pista uma última vez
+Não há caminho sem os tambores nem noite sem a pista
+A música e a pista, é tudo o que eu tenho
+
+Eu vejo a pista e esqueço o ritmo
+Contigo aprendi a querer os tambores e a janela molhada
+Contigo aprendi a querer a música e o ritmo
+Sempre vou querer os amigos com a madrugada
+
+Canto com a música enquanto sonho com o ritmo
+Eu vejo os amigos e esqueço as poças
+Não há caminho sem o ritmo nem noite sem a dança
+Contigo aprendi a querer a madrugada e os amigos
+
+Eu vejo a pista e esqueço o ritmo
+Contigo aprendi a querer os tambores e a janela molhada
+Contigo aprendi a querer a música e o ritmo
+Sempre vou querer os amigos com a madrugada
+
+Se o mundo acabar, quero a madrugada uma última vez
+Os tambores e a dança, é tudo o que eu tenho
+
+Eu vejo a pista e esqueço o ritmo
+Contigo aprendi a querer os tambores e a janela molhada
+Contigo aprendi a querer a música e o ritmo
+Sempre vou querer os amigos com a madrugada

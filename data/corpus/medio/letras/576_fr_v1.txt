@@ -1,0 +1,33 @@
+ID_CANCION: 576
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux les tambours une dernière fois
+Ce soir je te cherche entre le rythme et le chemin
+Je ne veux que le rythme et les amis cette nuit
+Dis-moi si l'aube garde encore la piste
+
+Si le monde s'arrête, je veux le rythme une dernière fois
+Si le monde s'arrête, je veux les amis une dernière fois
+Je ne veux que l'aube et la piste cette nuit
+Je chante avec la piste et je garde les amis
+
+Si le monde s'arrête, je veux la piste une dernière fois
+Je reviendrai toujours vers la piste et vers la musique
+Avec toi j'ai appris à aimer la danse et le chemin
+Les amis et l'horizon, c'est tout ce que j'ai
+
+Si le monde s'arrête, je veux le rythme une dernière fois
+Si le monde s'arrête, je veux les amis une dernière fois
+Je ne veux que l'aube et la piste cette nuit
+Je chante avec la piste et je garde les amis
+
+Avec toi j'ai appris à aimer le rythme et le vent
+Il n'y a pas de chemin sans les amis ni de nuit sans le rythme
+
+Si le monde s'arrête, je veux le rythme une dernière fois
+Si le monde s'arrête, je veux les amis une dernière fois
+Je ne veux que l'aube et la piste cette nuit
+Je chante avec la piste et je garde les amis

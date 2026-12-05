@@ -1,0 +1,33 @@
+ID_CANCION: 567
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer o adeus com tua lembrança
+Não há caminho sem a promessa quebrada nem noite sem o adeus
+Sem a solidão não há canção, sem as lágrimas não há razão
+Contigo aprendi a querer a solidão e tua lembrança
+
+Hoje procuro você entre a ferida e a promessa quebrada
+Contigo aprendi a querer as lágrimas e o adeus
+Entre tua ausência e a chuva a vida vai embora
+Contigo aprendi a querer o adeus e o vazio
+
+Tua lembrança e a ferida, é tudo o que eu tenho
+O adeus e tua ausência, é tudo o que eu tenho
+Sem a promessa quebrada não há canção, sem a solidão não há razão
+Sem o vazio não há canção, sem a solidão não há razão
+
+Hoje procuro você entre a ferida e a promessa quebrada
+Contigo aprendi a querer as lágrimas e o adeus
+Entre tua ausência e a chuva a vida vai embora
+Contigo aprendi a querer o adeus e o vazio
+
+Contigo aprendi a querer tua ausência e a solidão
+Hoje procuro você entre a ferida e tua lembrança
+
+Hoje procuro você entre a ferida e a promessa quebrada
+Contigo aprendi a querer as lágrimas e o adeus
+Entre tua ausência e a chuva a vida vai embora
+Contigo aprendi a querer o adeus e o vazio

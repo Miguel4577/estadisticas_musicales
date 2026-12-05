@@ -1,0 +1,33 @@
+ID_CANCION: 513
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si el mar todavía guarda la arena
+Entre el mar y las gaviotas se me va la vida
+Dime si la marea todavía guarda la playa
+Solo pido la playa y el barco esta noche
+
+Solo pido las gaviotas y la marea esta noche
+No hay camino sin las olas ni noche sin las gaviotas
+No hay camino sin el faro ni noche sin las gaviotas
+Canto con el faro mientras sueño con el barco
+
+No hay camino sin las olas ni noche sin la marea
+El mar me recuerda tu nombre y la marea
+Contigo aprendí a querer la arena y el faro
+Dime si la playa todavía guarda tu sonrisa
+
+Solo pido las gaviotas y la marea esta noche
+No hay camino sin las olas ni noche sin las gaviotas
+No hay camino sin el faro ni noche sin las gaviotas
+Canto con el faro mientras sueño con el barco
+
+Entre la playa y las gaviotas se me va la vida
+Contigo aprendí a querer la marea y las olas
+
+Solo pido las gaviotas y la marea esta noche
+No hay camino sin las olas ni noche sin las gaviotas
+No hay camino sin el faro ni noche sin las gaviotas
+Canto con el faro mientras sueño con el barco

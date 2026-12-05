@@ -1,0 +1,33 @@
+ID_CANCION: 58
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que la danse et les amis cette nuit
+Sans l'aube pas de chanson, sans la danse pas de raison
+Sans les tambours pas de chanson, sans l'aube pas de raison
+Sans les tambours pas de chanson, sans l'aube pas de raison
+
+Avec toi j'ai appris à aimer l'aube et le rythme
+Ce soir je te cherche entre la musique et la fête
+Entre la danse et la piste ma vie s'en va
+Avec toi j'ai appris à aimer la piste et les amis
+
+Je ne veux que la piste et la musique cette nuit
+Je chante avec la fête et je garde le rythme
+Si le monde s'arrête, je veux la piste une dernière fois
+Je reviendrai toujours vers le rythme et vers la fête
+
+Avec toi j'ai appris à aimer l'aube et le rythme
+Ce soir je te cherche entre la musique et la fête
+Entre la danse et la piste ma vie s'en va
+Avec toi j'ai appris à aimer la piste et les amis
+
+Je reviendrai toujours vers la danse et vers l'aube
+Je reviendrai toujours vers la fête et vers la danse
+
+Avec toi j'ai appris à aimer l'aube et le rythme
+Ce soir je te cherche entre la musique et la fête
+Entre la danse et la piste ma vie s'en va
+Avec toi j'ai appris à aimer la piste et les amis

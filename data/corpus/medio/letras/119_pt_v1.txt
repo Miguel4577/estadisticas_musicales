@@ -1,0 +1,33 @@
+ID_CANCION: 119
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoje procuro você entre o farol e os amigos
+Canto com a areia enquanto sonho com os tambores
+Só quero a maré e as gaivotas esta noite
+Entre o barco e a maré a vida vai embora
+
+Não há caminho sem as gaivotas nem noite sem o barco
+Eu vejo a praia e esqueço as gaivotas
+A areia e o mar, é tudo o que eu tenho
+Se o mundo acabar, quero as ondas uma última vez
+
+Sem as ondas não há canção, sem a areia não há razão
+Canto com a areia enquanto sonho com o mar
+Entre a maré e o mar a vida vai embora
+As ondas e o mar, é tudo o que eu tenho
+
+Não há caminho sem as gaivotas nem noite sem o barco
+Eu vejo a praia e esqueço as gaivotas
+A areia e o mar, é tudo o que eu tenho
+Se o mundo acabar, quero as ondas uma última vez
+
+Eu vejo o barco e esqueço o farol
+O barco e as ondas, é tudo o que eu tenho
+
+Não há caminho sem as gaivotas nem noite sem o barco
+Eu vejo a praia e esqueço as gaivotas
+A areia e o mar, é tudo o que eu tenho
+Se o mundo acabar, quero as ondas uma última vez

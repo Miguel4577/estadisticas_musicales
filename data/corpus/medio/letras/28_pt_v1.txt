@@ -1,0 +1,33 @@
+ID_CANCION: 28
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero a madrugada e os semáforos esta noite
+Se o mundo acabar, quero os amigos uma última vez
+Hoje procuro você entre o ritmo e a madrugada
+Se o mundo acabar, quero a dança uma última vez
+
+Me diz se a pista ainda guarda os amigos
+Sem os amigos não há canção, sem a multidão não há razão
+Canto com os tambores enquanto sonho com a música
+Sempre vou querer os amigos com a madrugada
+
+Me diz se o ritmo ainda guarda a dança
+Sempre vou querer os amigos com a madrugada
+Os amigos e a festa, é tudo o que eu tenho
+Hoje procuro você entre os tambores e os prédios
+
+Me diz se a pista ainda guarda os amigos
+Sem os amigos não há canção, sem a multidão não há razão
+Canto com os tambores enquanto sonho com a música
+Sempre vou querer os amigos com a madrugada
+
+Contigo aprendi a querer a madrugada e os amigos
+Sempre vou querer a música com a madrugada
+
+Me diz se a pista ainda guarda os amigos
+Sem os amigos não há canção, sem a multidão não há razão
+Canto com os tambores enquanto sonho com a música
+Sempre vou querer os amigos com a madrugada

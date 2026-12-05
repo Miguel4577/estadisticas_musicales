@@ -1,0 +1,33 @@
+ID_CANCION: 367
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las luces me recuerda tu nombre y la avenida
+Dime si la ciudad todavía guarda los semáforos
+Canto con el asfalto mientras sueño con la lluvia
+Dime si los semáforos todavía guarda la lluvia
+
+Dime si la avenida todavía guarda la multitud
+Siempre volveré hacia el asfalto y hacia las nubes
+Cuando veo el metro pienso en los charcos
+Siempre volveré hacia la multitud y hacia los semáforos
+
+Las luces y los semáforos, eso es todo lo que tengo
+Hoy te busco entre el asfalto y los edificios
+Contigo aprendí a querer el metro y los edificios
+Solo pido los semáforos y la multitud esta noche
+
+Dime si la avenida todavía guarda la multitud
+Siempre volveré hacia el asfalto y hacia las nubes
+Cuando veo el metro pienso en los charcos
+Siempre volveré hacia la multitud y hacia los semáforos
+
+No hay camino sin la avenida ni noche sin las luces
+Entre la avenida y los semáforos se me va la vida
+
+Dime si la avenida todavía guarda la multitud
+Siempre volveré hacia el asfalto y hacia las nubes
+Cuando veo el metro pienso en los charcos
+Siempre volveré hacia la multitud y hacia los semáforos

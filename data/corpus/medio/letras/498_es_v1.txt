@@ -1,0 +1,33 @@
+ID_CANCION: 498
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si las alas todavía guarda la herida
+Siempre volveré hacia el cielo abierto y hacia el camino
+Canto con el cielo abierto mientras sueño con el horizonte
+Entre la carretera y el vacío se me va la vida
+
+Entre las montañas y el viento se me va la vida
+Y si el mundo se acaba, quiero la libertad por última vez
+La carretera me recuerda tu nombre y el adiós
+Las alas y el horizonte, eso es todo lo que tengo
+
+No hay camino sin la carretera ni noche sin el viento
+Canto con el cielo abierto mientras sueño con el camino
+La carretera me recuerda tu nombre y el cielo abierto
+Cuando veo el camino pienso en la libertad
+
+Entre las montañas y el viento se me va la vida
+Y si el mundo se acaba, quiero la libertad por última vez
+La carretera me recuerda tu nombre y el adiós
+Las alas y el horizonte, eso es todo lo que tengo
+
+Entre el cielo abierto y las montañas se me va la vida
+No hay camino sin la libertad ni noche sin las alas
+
+Entre las montañas y el viento se me va la vida
+Y si el mundo se acaba, quiero la libertad por última vez
+La carretera me recuerda tu nombre y el adiós
+Las alas y el horizonte, eso es todo lo que tengo

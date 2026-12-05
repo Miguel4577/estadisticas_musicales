@@ -1,0 +1,33 @@
+ID_CANCION: 402
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre ton sourire et l'étreinte ma vie s'en va
+Je ne veux que ton sourire et l'enfance cette nuit
+Dis-moi si ton sourire garde encore l'étreinte
+Entre tes baisers et le cœur ma vie s'en va
+
+Je chante avec ton regard et je garde tes mains
+Il n'y a pas de chemin sans tes mains ni de nuit sans l'amour
+Dis-moi si tes baisers garde encore l'amour
+Si le monde s'arrête, je veux l'étreinte une dernière fois
+
+Sans tes mains pas de chanson, sans l'amour pas de raison
+Je chante avec le cœur et je garde l'amour
+Dis-moi si tes mains garde encore le cœur
+Tes mains et le cœur, c'est tout ce que j'ai
+
+Je chante avec ton regard et je garde tes mains
+Il n'y a pas de chemin sans tes mains ni de nuit sans l'amour
+Dis-moi si tes baisers garde encore l'amour
+Si le monde s'arrête, je veux l'étreinte une dernière fois
+
+Si le monde s'arrête, je veux tes baisers une dernière fois
+Je vois l'amour et j'oublie la tendresse
+
+Je chante avec ton regard et je garde tes mains
+Il n'y a pas de chemin sans tes mains ni de nuit sans l'amour
+Dis-moi si tes baisers garde encore l'amour
+Si le monde s'arrête, je veux l'étreinte une dernière fois

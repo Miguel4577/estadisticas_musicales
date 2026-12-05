@@ -1,0 +1,33 @@
+ID_CANCION: 69
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer a cidade com a liberdade
+Canto com a multidão enquanto sonho com a avenida
+Só quero o asfalto e a cidade esta noite
+Canto com os semáforos enquanto sonho com a multidão
+
+Sem os semáforos não há canção, sem os prédios não há razão
+Se o mundo acabar, quero o asfalto uma última vez
+Canto com os semáforos enquanto sonho com a multidão
+O asfalto e a multidão, é tudo o que eu tenho
+
+Contigo aprendi a querer os semáforos e o metrô
+Canto com os semáforos enquanto sonho com o metrô
+Contigo aprendi a querer os prédios e as luzes
+Só quero a multidão e os semáforos esta noite
+
+Sem os semáforos não há canção, sem os prédios não há razão
+Se o mundo acabar, quero o asfalto uma última vez
+Canto com os semáforos enquanto sonho com a multidão
+O asfalto e a multidão, é tudo o que eu tenho
+
+Sem o metrô não há canção, sem os prédios não há razão
+Se o mundo acabar, quero a cidade uma última vez
+
+Sem os semáforos não há canção, sem os prédios não há razão
+Se o mundo acabar, quero o asfalto uma última vez
+Canto com os semáforos enquanto sonho com a multidão
+O asfalto e a multidão, é tudo o que eu tenho

@@ -1,0 +1,33 @@
+ID_CANCION: 337
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia el ritmo y hacia el baile
+Cuando veo el baile pienso en la fiesta
+La música me recuerda tu nombre y los tambores
+Contigo aprendí a querer el ritmo y la fiesta
+
+Canto con el baile mientras sueño con el ritmo
+Siempre volveré hacia los tambores y hacia la pista
+Solo pido los tambores y los amigos esta noche
+La fiesta y el ritmo, eso es todo lo que tengo
+
+Y si el mundo se acaba, quiero la fiesta por última vez
+Canto con el ritmo mientras sueño con el baile
+El ritmo y la pista, eso es todo lo que tengo
+Siempre volveré hacia la fiesta y hacia el baile
+
+Canto con el baile mientras sueño con el ritmo
+Siempre volveré hacia los tambores y hacia la pista
+Solo pido los tambores y los amigos esta noche
+La fiesta y el ritmo, eso es todo lo que tengo
+
+Siempre volveré hacia la música y hacia la fiesta
+No hay camino sin los tambores ni noche sin la música
+
+Canto con el baile mientras sueño con el ritmo
+Siempre volveré hacia los tambores y hacia la pista
+Solo pido los tambores y los amigos esta noche
+La fiesta y el ritmo, eso es todo lo que tengo

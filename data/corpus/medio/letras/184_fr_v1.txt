@@ -1,0 +1,33 @@
+ID_CANCION: 184
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre le bateau et les vagues ma vie s'en va
+Si le monde s'arrête, je veux la plage une dernière fois
+Ce soir je te cherche entre la marée et le bateau
+Entre le bateau et l'orage ma vie s'en va
+
+Je ne veux que le phare et la fenêtre mouillée cette nuit
+Je reviendrai toujours vers le bateau et vers le phare
+Avec toi j'ai appris à aimer la marée et le bateau
+Je vois le bateau et j'oublie les mouettes
+
+Entre la marée et le sable ma vie s'en va
+Dis-moi si le sable garde encore les mouettes
+Je reviendrai toujours vers les mouettes et vers le bateau
+Je vois la plage et j'oublie la marée
+
+Je ne veux que le phare et la fenêtre mouillée cette nuit
+Je reviendrai toujours vers le bateau et vers le phare
+Avec toi j'ai appris à aimer la marée et le bateau
+Je vois le bateau et j'oublie les mouettes
+
+Entre la plage et la mer ma vie s'en va
+Dis-moi si le phare garde encore le sable
+
+Je ne veux que le phare et la fenêtre mouillée cette nuit
+Je reviendrai toujours vers le bateau et vers le phare
+Avec toi j'ai appris à aimer la marée et le bateau
+Je vois le bateau et j'oublie les mouettes

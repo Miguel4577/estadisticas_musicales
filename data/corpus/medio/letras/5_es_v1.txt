@@ -1,0 +1,33 @@
+ID_CANCION: 5
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+No hay camino sin el viento ni noche sin las alas
+Entre la carretera y el camino se me va la vida
+Y si el mundo se acaba, quiero el cielo abierto por última vez
+Entre las alas y el horizonte se me va la vida
+
+Dime si la carretera todavía guarda el cielo abierto
+Hoy te busco entre el camino y la carretera
+Contigo aprendí a querer la carretera y el horizonte
+El cielo abierto y las montañas, eso es todo lo que tengo
+
+No hay camino sin el camino ni noche sin las alas
+Canto con el camino mientras sueño con la carretera
+Cuando veo el horizonte pienso en la libertad
+No hay camino sin la carretera ni noche sin el camino
+
+Dime si la carretera todavía guarda el cielo abierto
+Hoy te busco entre el camino y la carretera
+Contigo aprendí a querer la carretera y el horizonte
+El cielo abierto y las montañas, eso es todo lo que tengo
+
+No hay camino sin la carretera ni noche sin el horizonte
+Cuando veo el horizonte pienso en la vieja casa
+
+Dime si la carretera todavía guarda el cielo abierto
+Hoy te busco entre el camino y la carretera
+Contigo aprendí a querer la carretera y el horizonte
+El cielo abierto y las montañas, eso es todo lo que tengo

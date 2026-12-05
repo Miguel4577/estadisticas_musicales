@@ -1,0 +1,33 @@
+ID_CANCION: 253
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La blessure et l'adieu, c'est tout ce que j'ai
+Je chante avec l'adieu et je garde la promesse brisée
+Sans les larmes pas de chanson, sans ton souvenir pas de raison
+Je chante avec ton absence et je garde ton souvenir
+
+La blessure et le vide, c'est tout ce que j'ai
+Je ne veux que ton absence et la solitude cette nuit
+Dis-moi si ton souvenir garde encore l'adieu
+Avec toi j'ai appris à aimer les larmes et la promesse brisée
+
+Avec toi j'ai appris à aimer les larmes et ton souvenir
+Avec toi j'ai appris à aimer la solitude et la promesse brisée
+Entre la blessure et le vide ma vie s'en va
+Ton souvenir et le vide, c'est tout ce que j'ai
+
+La blessure et le vide, c'est tout ce que j'ai
+Je ne veux que ton absence et la solitude cette nuit
+Dis-moi si ton souvenir garde encore l'adieu
+Avec toi j'ai appris à aimer les larmes et la promesse brisée
+
+Le vide et ton absence, c'est tout ce que j'ai
+Je reviendrai toujours vers les larmes et vers ton souvenir
+
+La blessure et le vide, c'est tout ce que j'ai
+Je ne veux que ton absence et la solitude cette nuit
+Dis-moi si ton souvenir garde encore l'adieu
+Avec toi j'ai appris à aimer les larmes et la promesse brisée

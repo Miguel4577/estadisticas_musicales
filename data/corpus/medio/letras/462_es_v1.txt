@@ -1,0 +1,33 @@
+ID_CANCION: 462
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero los tambores por última vez
+Entre la madrugada y la música se me va la vida
+La fiesta y la música, eso es todo lo que tengo
+Y si el mundo se acaba, quiero la pista por última vez
+
+Dime si la pista todavía guarda los tambores
+Dime si los amigos todavía guarda el baile
+Entre la música y la pista se me va la vida
+No hay camino sin el ritmo ni noche sin la soledad
+
+Solo pido el ritmo y la fiesta esta noche
+Canto con los tambores mientras sueño con la pista
+Cuando veo el ritmo pienso en los amigos
+Siempre volveré hacia la música y hacia la pista
+
+Dime si la pista todavía guarda los tambores
+Dime si los amigos todavía guarda el baile
+Entre la música y la pista se me va la vida
+No hay camino sin el ritmo ni noche sin la soledad
+
+Dime si los amigos todavía guarda la pista
+Solo pido los amigos y el ritmo esta noche
+
+Dime si la pista todavía guarda los tambores
+Dime si los amigos todavía guarda el baile
+Entre la música y la pista se me va la vida
+No hay camino sin el ritmo ni noche sin la soledad

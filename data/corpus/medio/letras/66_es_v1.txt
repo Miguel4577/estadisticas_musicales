@@ -1,0 +1,33 @@
+ID_CANCION: 66
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer el ayer y los años idos
+Contigo aprendí a querer el ayer y el vacío
+Los años idos me recuerda tu nombre y la abuela
+Cuando veo la abuela pienso en el ayer
+
+Entre la infancia y el ayer se me va la vida
+Hoy te busco entre el tiempo y la abuela
+Contigo aprendí a querer el tiempo y la abuela
+Siempre volveré hacia la infancia y hacia la abuela
+
+Contigo aprendí a querer la abuela y las fotos viejas
+Y si el mundo se acaba, quiero los años idos por última vez
+La abuela y la soledad, eso es todo lo que tengo
+No hay camino sin los años idos ni noche sin las fotos viejas
+
+Entre la infancia y el ayer se me va la vida
+Hoy te busco entre el tiempo y la abuela
+Contigo aprendí a querer el tiempo y la abuela
+Siempre volveré hacia la infancia y hacia la abuela
+
+Contigo aprendí a querer las fotos viejas y el pueblo
+Cuando veo las fotos viejas pienso en la vieja casa
+
+Entre la infancia y el ayer se me va la vida
+Hoy te busco entre el tiempo y la abuela
+Contigo aprendí a querer el tiempo y la abuela
+Siempre volveré hacia la infancia y hacia la abuela

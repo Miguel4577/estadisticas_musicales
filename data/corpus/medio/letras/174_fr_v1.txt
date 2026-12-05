@@ -1,0 +1,33 @@
+ID_CANCION: 174
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la mer et la marée ma vie s'en va
+Je reviendrai toujours vers la mer et vers la marée
+Sans la mer pas de chanson, sans les mouettes pas de raison
+Dis-moi si la plage garde encore le bateau
+
+Je ne veux que les vagues et le sable cette nuit
+Je ne veux que le bateau et la marée cette nuit
+Je ne veux que les vagues et le bateau cette nuit
+Dis-moi si les vagues garde encore le bateau
+
+Je chante avec la marée et je garde le sable
+Je reviendrai toujours vers la mer et vers le phare
+Entre le bateau et le phare ma vie s'en va
+Il n'y a pas de chemin sans la mer ni de nuit sans les nuages
+
+Je ne veux que les vagues et le sable cette nuit
+Je ne veux que le bateau et la marée cette nuit
+Je ne veux que les vagues et le bateau cette nuit
+Dis-moi si les vagues garde encore le bateau
+
+Je vois la marée et j'oublie les mouettes
+Il n'y a pas de chemin sans la marée ni de nuit sans le phare
+
+Je ne veux que les vagues et le sable cette nuit
+Je ne veux que le bateau et la marée cette nuit
+Je ne veux que les vagues et le bateau cette nuit
+Dis-moi si les vagues garde encore le bateau

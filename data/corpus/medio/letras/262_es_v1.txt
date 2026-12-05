@@ -1,0 +1,33 @@
+ID_CANCION: 262
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo los amigos pienso en el faro
+Los amigos y los tambores, eso es todo lo que tengo
+No hay camino sin la fiesta ni noche sin la madrugada
+Contigo aprendí a querer el baile y la fiesta
+
+La música y la fiesta, eso es todo lo que tengo
+Hoy te busco entre la madrugada y el ritmo
+La fiesta y la marea, eso es todo lo que tengo
+Cuando veo los tambores pienso en la fiesta
+
+Canto con la fiesta mientras sueño con las olas
+Siempre volveré hacia la música y hacia los amigos
+No hay camino sin la madrugada ni noche sin las gaviotas
+La madrugada y el ritmo, eso es todo lo que tengo
+
+La música y la fiesta, eso es todo lo que tengo
+Hoy te busco entre la madrugada y el ritmo
+La fiesta y la marea, eso es todo lo que tengo
+Cuando veo los tambores pienso en la fiesta
+
+Los amigos y la fiesta, eso es todo lo que tengo
+Contigo aprendí a querer el ritmo y la música
+
+La música y la fiesta, eso es todo lo que tengo
+Hoy te busco entre la madrugada y el ritmo
+La fiesta y la marea, eso es todo lo que tengo
+Cuando veo los tambores pienso en la fiesta

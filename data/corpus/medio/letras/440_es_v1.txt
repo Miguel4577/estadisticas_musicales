@@ -1,0 +1,33 @@
+ID_CANCION: 440
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido la ternura y el amor esta noche
+Entre tus manos y tus besos se me va la vida
+Dime si tus besos todavía guarda el corazón
+Entre tus besos y el corazón se me va la vida
+
+Cuando veo el corazón pienso en tu mirada
+Dime si tus manos todavía guarda el amor
+El amor me recuerda tu nombre y tu sonrisa
+Y si el mundo se acaba, quiero el abrazo por última vez
+
+Siempre volveré hacia el abrazo y hacia tus besos
+Dime si el abrazo todavía guarda la pista
+No hay camino sin tu sonrisa ni noche sin tu mirada
+Hoy te busco entre el corazón y tus besos
+
+Cuando veo el corazón pienso en tu mirada
+Dime si tus manos todavía guarda el amor
+El amor me recuerda tu nombre y tu sonrisa
+Y si el mundo se acaba, quiero el abrazo por última vez
+
+Solo pido tus manos y el amor esta noche
+Entre tu sonrisa y la ternura se me va la vida
+
+Cuando veo el corazón pienso en tu mirada
+Dime si tus manos todavía guarda el amor
+El amor me recuerda tu nombre y tu sonrisa
+Y si el mundo se acaba, quiero el abrazo por última vez

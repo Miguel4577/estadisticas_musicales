@@ -1,0 +1,33 @@
+ID_CANCION: 46
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer el mar y las gaviotas
+Solo pido las gaviotas y el barco esta noche
+Entre las olas y el barco se me va la vida
+Entre la marea y la playa se me va la vida
+
+Solo pido la arena y la marea esta noche
+Dime si las olas todavía guarda la arena
+Solo pido las gaviotas y la playa esta noche
+Solo pido el barco y las olas esta noche
+
+Cuando veo el barco pienso en la arena
+No hay camino sin las gaviotas ni noche sin la carretera
+Las gaviotas me recuerda tu nombre y la playa
+El mar me recuerda tu nombre y las gaviotas
+
+Solo pido la arena y la marea esta noche
+Dime si las olas todavía guarda la arena
+Solo pido las gaviotas y la playa esta noche
+Solo pido el barco y las olas esta noche
+
+Siempre volveré hacia el mar y hacia el barco
+El faro me recuerda tu nombre y las gaviotas
+
+Solo pido la arena y la marea esta noche
+Dime si las olas todavía guarda la arena
+Solo pido las gaviotas y la playa esta noche
+Solo pido el barco y las olas esta noche

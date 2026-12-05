@@ -1,0 +1,33 @@
+ID_CANCION: 15
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois ton souvenir et j'oublie le vide
+Avec toi j'ai appris à aimer l'adieu et la blessure
+Il n'y a pas de chemin sans ton souvenir ni de nuit sans la promesse brisée
+Il n'y a pas de chemin sans les larmes ni de nuit sans l'adieu
+
+Avec toi j'ai appris à aimer ton souvenir et le phare
+Il n'y a pas de chemin sans ton absence ni de nuit sans le vide
+Je vois la promesse brisée et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois
+
+Dis-moi si la promesse brisée garde encore le vide
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Entre ton souvenir et la promesse brisée ma vie s'en va
+Je vois ton souvenir et j'oublie la marée
+
+Avec toi j'ai appris à aimer ton souvenir et le phare
+Il n'y a pas de chemin sans ton absence ni de nuit sans le vide
+Je vois la promesse brisée et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois
+
+Il n'y a pas de chemin sans la solitude ni de nuit sans les larmes
+Entre les larmes et la promesse brisée ma vie s'en va
+
+Avec toi j'ai appris à aimer ton souvenir et le phare
+Il n'y a pas de chemin sans ton absence ni de nuit sans le vide
+Je vois la promesse brisée et j'oublie le vide
+Si le monde s'arrête, je veux l'adieu une dernière fois

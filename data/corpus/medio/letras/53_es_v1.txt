@@ -1,0 +1,33 @@
+ID_CANCION: 53
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre las olas y la marea
+No hay camino sin la playa ni noche sin el mar
+No hay camino sin la marea ni noche sin el barco
+Contigo aprendí a querer el mar y las olas
+
+Y si el mundo se acaba, quiero el barco por última vez
+No hay camino sin las gaviotas ni noche sin las olas
+Dime si las gaviotas todavía guarda la playa
+Canto con el barco mientras sueño con la marea
+
+Siempre volveré hacia el mar y hacia el barco
+Las gaviotas me recuerda tu nombre y el faro
+Siempre volveré hacia el faro y hacia la avenida
+El barco me recuerda tu nombre y la arena
+
+Y si el mundo se acaba, quiero el barco por última vez
+No hay camino sin las gaviotas ni noche sin las olas
+Dime si las gaviotas todavía guarda la playa
+Canto con el barco mientras sueño con la marea
+
+Y si el mundo se acaba, quiero el faro por última vez
+Y si el mundo se acaba, quiero la playa por última vez
+
+Y si el mundo se acaba, quiero el barco por última vez
+No hay camino sin las gaviotas ni noche sin las olas
+Dime si las gaviotas todavía guarda la playa
+Canto con el barco mientras sueño con la marea

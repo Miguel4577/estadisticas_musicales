@@ -1,0 +1,33 @@
+ID_CANCION: 23
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo os tambores e esqueço a praia
+Canto com a madrugada enquanto sonho com a festa
+Sempre vou querer a madrugada com a festa
+Se o mundo acabar, quero a festa uma última vez
+
+Eu vejo a madrugada e esqueço os amigos
+Se o mundo acabar, quero os tambores uma última vez
+Me diz se a dança ainda guarda a pista
+Contigo aprendi a querer o ritmo e a festa
+
+Canto com a madrugada enquanto sonho com a pista
+Hoje procuro você entre a pista e o ritmo
+Hoje procuro você entre a festa e o ritmo
+Me diz se a festa ainda guarda os tambores
+
+Eu vejo a madrugada e esqueço os amigos
+Se o mundo acabar, quero os tambores uma última vez
+Me diz se a dança ainda guarda a pista
+Contigo aprendi a querer o ritmo e a festa
+
+A festa e a madrugada, é tudo o que eu tenho
+Contigo aprendi a querer os amigos e a praia
+
+Eu vejo a madrugada e esqueço os amigos
+Se o mundo acabar, quero os tambores uma última vez
+Me diz se a dança ainda guarda a pista
+Contigo aprendi a querer o ritmo e a festa

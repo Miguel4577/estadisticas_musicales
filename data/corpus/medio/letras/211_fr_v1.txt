@@ -1,0 +1,33 @@
+ID_CANCION: 211
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Le chemin et la liberté, c'est tout ce que j'ai
+Le vent et les ailes, c'est tout ce que j'ai
+L'horizon et le ciel ouvert, c'est tout ce que j'ai
+Je chante avec l'horizon et je garde les montagnes
+
+Je reviendrai toujours vers le vent et vers les montagnes
+Il n'y a pas de chemin sans la route ni de nuit sans le vent
+Ce soir je te cherche entre le ciel ouvert et le chemin
+Dis-moi si la liberté garde encore la route
+
+Je ne veux que le vent et la route cette nuit
+Je ne veux que le ciel ouvert et la liberté cette nuit
+Ce soir je te cherche entre le chemin et les montagnes
+Je chante avec le vent et je garde les ailes
+
+Je reviendrai toujours vers le vent et vers les montagnes
+Il n'y a pas de chemin sans la route ni de nuit sans le vent
+Ce soir je te cherche entre le ciel ouvert et le chemin
+Dis-moi si la liberté garde encore la route
+
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans l'aube
+Je ne veux que le vent et le ciel ouvert cette nuit
+
+Je reviendrai toujours vers le vent et vers les montagnes
+Il n'y a pas de chemin sans la route ni de nuit sans le vent
+Ce soir je te cherche entre le ciel ouvert et le chemin
+Dis-moi si la liberté garde encore la route

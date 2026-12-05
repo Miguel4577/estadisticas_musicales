@@ -1,0 +1,33 @@
+ID_CANCION: 102
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer los amigos y los tambores
+Entre el ritmo y los amigos se me va la vida
+Entre los amigos y la fiesta se me va la vida
+Hoy te busco entre la pista y el ritmo
+
+Canto con los amigos mientras sueño con la pista
+Hoy te busco entre el ritmo y la música
+Contigo aprendí a querer el baile y la ventana mojada
+Contigo aprendí a querer la fiesta y los tambores
+
+El baile me recuerda tu nombre y la música
+Contigo aprendí a querer el baile y los amigos
+Canto con el baile mientras sueño con la fiesta
+Los tambores me recuerda tu nombre y la música
+
+Canto con los amigos mientras sueño con la pista
+Hoy te busco entre el ritmo y la música
+Contigo aprendí a querer el baile y la ventana mojada
+Contigo aprendí a querer la fiesta y los tambores
+
+No hay camino sin la pista ni noche sin la música
+La pista y el baile, eso es todo lo que tengo
+
+Canto con los amigos mientras sueño con la pista
+Hoy te busco entre el ritmo y la música
+Contigo aprendí a querer el baile y la ventana mojada
+Contigo aprendí a querer la fiesta y los tambores

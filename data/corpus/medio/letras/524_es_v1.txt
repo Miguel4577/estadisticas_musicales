@@ -1,0 +1,33 @@
+ID_CANCION: 524
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El trueno y las lágrimas, eso es todo lo que tengo
+Contigo aprendí a querer el paraguas y la ventana mojada
+La lluvia me recuerda tu nombre y los charcos
+Y si el mundo se acaba, quiero las gotas por última vez
+
+Entre el trueno y el paraguas se me va la vida
+Canto con los charcos mientras sueño con las nubes
+Siempre volveré hacia la tormenta y hacia la soledad
+Cuando veo la ventana mojada pienso en las gotas
+
+Hoy te busco entre el trueno y los charcos
+Dime si las nubes todavía guarda las gotas
+Siempre volveré hacia la ventana mojada y hacia el trueno
+Las gotas y el olvido, eso es todo lo que tengo
+
+Entre el trueno y el paraguas se me va la vida
+Canto con los charcos mientras sueño con las nubes
+Siempre volveré hacia la tormenta y hacia la soledad
+Cuando veo la ventana mojada pienso en las gotas
+
+Dime si el paraguas todavía guarda la tormenta
+Canto con la tormenta mientras sueño con el paraguas
+
+Entre el trueno y el paraguas se me va la vida
+Canto con los charcos mientras sueño con las nubes
+Siempre volveré hacia la tormenta y hacia la soledad
+Cuando veo la ventana mojada pienso en las gotas

@@ -1,0 +1,33 @@
+ID_CANCION: 174
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com a maré enquanto sonho com o mar
+Não há caminho sem a maré nem noite sem a janela molhada
+O barco e a chuva, é tudo o que eu tenho
+Sempre vou querer a maré com a areia
+
+Só quero as gaivotas e o trovão esta noite
+Contigo aprendi a querer a praia e o farol
+Contigo aprendi a querer as ondas e a praia
+Contigo aprendi a querer as gaivotas e a praia
+
+Canto com o mar enquanto sonho com a maré
+Entre o mar e o farol a vida vai embora
+Hoje procuro você entre a praia e a areia
+Não há caminho sem a praia nem noite sem as ondas
+
+Só quero as gaivotas e o trovão esta noite
+Contigo aprendi a querer a praia e o farol
+Contigo aprendi a querer as ondas e a praia
+Contigo aprendi a querer as gaivotas e a praia
+
+Não há caminho sem a areia nem noite sem o mar
+A maré e o mar, é tudo o que eu tenho
+
+Só quero as gaivotas e o trovão esta noite
+Contigo aprendi a querer a praia e o farol
+Contigo aprendi a querer as ondas e a praia
+Contigo aprendi a querer as gaivotas e a praia

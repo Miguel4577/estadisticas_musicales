@@ -1,0 +1,33 @@
+ID_CANCION: 31
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois le temps et j'oublie les flaques
+Je reviendrai toujours vers l'enfance et vers le temps
+Je reviendrai toujours vers le temps et vers l'enfance
+Il n'y a pas de chemin sans le village ni de nuit sans la vieille maison
+
+Sans le temps pas de chanson, sans les flaques pas de raison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans les vieilles photos
+Je ne veux que le temps et le village cette nuit
+L'hier et les années passées, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer la grand-mère et le tonnerre
+Je reviendrai toujours vers les années passées et vers l'enfance
+Je reviendrai toujours vers les vieilles photos et vers le village
+Je reviendrai toujours vers le village et vers l'enfance
+
+Sans le temps pas de chanson, sans les flaques pas de raison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans les vieilles photos
+Je ne veux que le temps et le village cette nuit
+L'hier et les années passées, c'est tout ce que j'ai
+
+Je ne veux que la vieille maison et le temps cette nuit
+Je reviendrai toujours vers les vieilles photos et vers les nuages
+
+Sans le temps pas de chanson, sans les flaques pas de raison
+Il n'y a pas de chemin sans la grand-mère ni de nuit sans les vieilles photos
+Je ne veux que le temps et le village cette nuit
+L'hier et les années passées, c'est tout ce que j'ai

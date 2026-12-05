@@ -1,0 +1,33 @@
+ID_CANCION: 260
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la arena pienso en el vacío
+Y si el mundo se acaba, quiero el mar por última vez
+Entre las gaviotas y el mar se me va la vida
+No hay camino sin el mar ni noche sin la marea
+
+No hay camino sin el barco ni noche sin la marea
+Hoy te busco entre la marea y tu recuerdo
+Contigo aprendí a querer el mar y la playa
+Entre la marea y el mar se me va la vida
+
+Entre las olas y el mar se me va la vida
+No hay camino sin el barco ni noche sin el faro
+Cuando veo las gaviotas pienso en el mar
+Solo pido la playa y las olas esta noche
+
+No hay camino sin el barco ni noche sin la marea
+Hoy te busco entre la marea y tu recuerdo
+Contigo aprendí a querer el mar y la playa
+Entre la marea y el mar se me va la vida
+
+El faro me recuerda tu nombre y la herida
+Las olas y la arena, eso es todo lo que tengo
+
+No hay camino sin el barco ni noche sin la marea
+Hoy te busco entre la marea y tu recuerdo
+Contigo aprendí a querer el mar y la playa
+Entre la marea y el mar se me va la vida

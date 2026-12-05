@@ -1,0 +1,33 @@
+ID_CANCION: 296
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Y si el mundo se acaba, quiero las fotos viejas por última vez
+La infancia me recuerda tu nombre y el ayer
+Dime si las fotos viejas todavía guarda el tiempo
+Y si el mundo se acaba, quiero la abuela por última vez
+
+Contigo aprendí a querer los años idos y el tiempo
+Contigo aprendí a querer la vieja casa y los años idos
+Cuando veo la infancia pienso en el ayer
+Entre el pueblo y las fotos viejas se me va la vida
+
+Solo pido las fotos viejas y los años idos esta noche
+Hoy te busco entre la infancia y el ayer
+Entre la abuela y el mar se me va la vida
+El pueblo me recuerda tu nombre y las gaviotas
+
+Contigo aprendí a querer los años idos y el tiempo
+Contigo aprendí a querer la vieja casa y los años idos
+Cuando veo la infancia pienso en el ayer
+Entre el pueblo y las fotos viejas se me va la vida
+
+Hoy te busco entre el pueblo y la vieja casa
+Contigo aprendí a querer la vieja casa y las fotos viejas
+
+Contigo aprendí a querer los años idos y el tiempo
+Contigo aprendí a querer la vieja casa y los años idos
+Cuando veo la infancia pienso en el ayer
+Entre el pueblo y las fotos viejas se me va la vida

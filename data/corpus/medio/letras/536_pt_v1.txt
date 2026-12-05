@@ -1,0 +1,33 @@
+ID_CANCION: 536
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Me diz se o caminho ainda guarda a tempestade
+Sem o caminho não há canção, sem o céu aberto não há razão
+Contigo aprendi a querer as montanhas e a estrada
+Não há caminho sem o céu aberto nem noite sem o vento
+
+Contigo aprendi a querer as asas e o caminho
+Sempre vou querer o caminho com a liberdade
+Hoje procuro você entre as montanhas e o caminho
+As asas e o vento, é tudo o que eu tenho
+
+Contigo aprendi a querer a liberdade e as asas
+Me diz se o caminho ainda guarda o vento
+Se o mundo acabar, quero a estrada uma última vez
+Se o mundo acabar, quero as montanhas uma última vez
+
+Contigo aprendi a querer as asas e o caminho
+Sempre vou querer o caminho com a liberdade
+Hoje procuro você entre as montanhas e o caminho
+As asas e o vento, é tudo o que eu tenho
+
+Hoje procuro você entre as montanhas e a liberdade
+A estrada e a liberdade, é tudo o que eu tenho
+
+Contigo aprendi a querer as asas e o caminho
+Sempre vou querer o caminho com a liberdade
+Hoje procuro você entre as montanhas e o caminho
+As asas e o vento, é tudo o que eu tenho

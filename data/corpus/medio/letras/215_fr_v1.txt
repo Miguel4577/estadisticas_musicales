@@ -1,0 +1,33 @@
+ID_CANCION: 215
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si le temps garde encore la vieille maison
+Avec toi j'ai appris à aimer le village et l'enfance
+Il n'y a pas de chemin sans les vieilles photos ni de nuit sans l'enfance
+Il n'y a pas de chemin sans les vieilles photos ni de nuit sans le temps
+
+Dis-moi si la grand-mère garde encore la vieille maison
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je vois le village et j'oublie la vieille maison
+Ce soir je te cherche entre le village et l'enfance
+
+Je chante avec l'enfance et je garde ton regard
+Sans le temps pas de chanson, sans les vieilles photos pas de raison
+Dis-moi si la vieille maison garde encore l'enfance
+Entre la grand-mère et la vieille maison ma vie s'en va
+
+Dis-moi si la grand-mère garde encore la vieille maison
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je vois le village et j'oublie la vieille maison
+Ce soir je te cherche entre le village et l'enfance
+
+L'enfance et l'hier, c'est tout ce que j'ai
+Je chante avec les années passées et je garde la grand-mère
+
+Dis-moi si la grand-mère garde encore la vieille maison
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je vois le village et j'oublie la vieille maison
+Ce soir je te cherche entre le village et l'enfance

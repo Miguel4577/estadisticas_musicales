@@ -1,0 +1,33 @@
+ID_CANCION: 103
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre el cielo abierto y el camino
+Solo pido las montañas y el horizonte esta noche
+No hay camino sin el viento ni noche sin el camino
+Siempre volveré hacia el viento y hacia las alas
+
+Solo pido el cielo abierto y el viento esta noche
+Siempre volveré hacia las montañas y hacia la carretera
+El cielo abierto y el camino, eso es todo lo que tengo
+Cuando veo la libertad pienso en el viento
+
+Y si el mundo se acaba, quiero el camino por última vez
+Hoy te busco entre las alas y la soledad
+Cuando veo el viento pienso en el horizonte
+Canto con el camino mientras sueño con el cielo abierto
+
+Solo pido el cielo abierto y el viento esta noche
+Siempre volveré hacia las montañas y hacia la carretera
+El cielo abierto y el camino, eso es todo lo que tengo
+Cuando veo la libertad pienso en el viento
+
+Contigo aprendí a querer la libertad y el olvido
+Hoy te busco entre las montañas y el horizonte
+
+Solo pido el cielo abierto y el viento esta noche
+Siempre volveré hacia las montañas y hacia la carretera
+El cielo abierto y el camino, eso es todo lo que tengo
+Cuando veo la libertad pienso en el viento

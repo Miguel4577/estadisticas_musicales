@@ -1,0 +1,33 @@
+ID_CANCION: 356
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre les larmes et ton souvenir ma vie s'en va
+Sans le vide pas de chanson, sans tes mains pas de raison
+Je chante avec ton souvenir et je garde la promesse brisée
+Sans ton absence pas de chanson, sans ton regard pas de raison
+
+Je reviendrai toujours vers l'adieu et vers ton regard
+Sans l'adieu pas de chanson, sans la promesse brisée pas de raison
+Sans ton souvenir pas de chanson, sans les larmes pas de raison
+Ton absence et la blessure, c'est tout ce que j'ai
+
+Je ne veux que la promesse brisée et les larmes cette nuit
+Entre l'adieu et ton absence ma vie s'en va
+Sans la promesse brisée pas de chanson, sans le vide pas de raison
+La blessure et ton absence, c'est tout ce que j'ai
+
+Je reviendrai toujours vers l'adieu et vers ton regard
+Sans l'adieu pas de chanson, sans la promesse brisée pas de raison
+Sans ton souvenir pas de chanson, sans les larmes pas de raison
+Ton absence et la blessure, c'est tout ce que j'ai
+
+Ce soir je te cherche entre ton souvenir et le vide
+Avec toi j'ai appris à aimer la blessure et l'étreinte
+
+Je reviendrai toujours vers l'adieu et vers ton regard
+Sans l'adieu pas de chanson, sans la promesse brisée pas de raison
+Sans ton souvenir pas de chanson, sans les larmes pas de raison
+Ton absence et la blessure, c'est tout ce que j'ai

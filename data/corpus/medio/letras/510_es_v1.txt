@@ -1,0 +1,33 @@
+ID_CANCION: 510
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La carretera y el cielo abierto, eso es todo lo que tengo
+El camino me recuerda tu nombre y el cielo abierto
+Siempre volveré hacia el horizonte y hacia el cielo abierto
+La libertad me recuerda tu nombre y el horizonte
+
+Canto con el horizonte mientras sueño con la libertad
+Siempre volveré hacia el camino y hacia la carretera
+Dime si la libertad todavía guarda la marea
+Solo pido el viento y la libertad esta noche
+
+Contigo aprendí a querer la libertad y el cielo abierto
+Entre el cielo abierto y el horizonte se me va la vida
+El viento y el camino, eso es todo lo que tengo
+Contigo aprendí a querer la libertad y las alas
+
+Canto con el horizonte mientras sueño con la libertad
+Siempre volveré hacia el camino y hacia la carretera
+Dime si la libertad todavía guarda la marea
+Solo pido el viento y la libertad esta noche
+
+El cielo abierto me recuerda tu nombre y la carretera
+Canto con la carretera mientras sueño con las alas
+
+Canto con el horizonte mientras sueño con la libertad
+Siempre volveré hacia el camino y hacia la carretera
+Dime si la libertad todavía guarda la marea
+Solo pido el viento y la libertad esta noche

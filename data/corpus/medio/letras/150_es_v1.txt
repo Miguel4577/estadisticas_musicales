@@ -1,0 +1,33 @@
+ID_CANCION: 150
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con el cielo abierto mientras sueño con el horizonte
+Solo pido las alas y la carretera esta noche
+Canto con la carretera mientras sueño con la libertad
+Canto con las montañas mientras sueño con el viento
+
+Y si el mundo se acaba, quiero el horizonte por última vez
+Dime si la libertad todavía guarda el camino
+Y si el mundo se acaba, quiero el viento por última vez
+No hay camino sin el horizonte ni noche sin la vieja casa
+
+Hoy te busco entre el viento y el horizonte
+El viento me recuerda tu nombre y el cielo abierto
+Siempre volveré hacia la libertad y hacia el viento
+Dime si las montañas todavía guarda el tiempo
+
+Y si el mundo se acaba, quiero el horizonte por última vez
+Dime si la libertad todavía guarda el camino
+Y si el mundo se acaba, quiero el viento por última vez
+No hay camino sin el horizonte ni noche sin la vieja casa
+
+Cuando veo las montañas pienso en el horizonte
+Cuando veo el camino pienso en el cielo abierto
+
+Y si el mundo se acaba, quiero el horizonte por última vez
+Dime si la libertad todavía guarda el camino
+Y si el mundo se acaba, quiero el viento por última vez
+No hay camino sin el horizonte ni noche sin la vieja casa

@@ -1,0 +1,33 @@
+ID_CANCION: 121
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La lluvia me recuerda tu nombre y la pista
+No hay camino sin la lluvia ni noche sin las gotas
+Canto con la lluvia mientras sueño con la madrugada
+Cuando veo las gotas pienso en la fiesta
+
+Solo pido la tormenta y las gotas esta noche
+Cuando veo la tormenta pienso en las gotas
+Canto con las gotas mientras sueño con el ritmo
+Cuando veo el trueno pienso en el paraguas
+
+Dime si la tormenta todavía guarda el paraguas
+No hay camino sin la tormenta ni noche sin los charcos
+Dime si las gotas todavía guarda el trueno
+Siempre volveré hacia las gotas y hacia el paraguas
+
+Solo pido la tormenta y las gotas esta noche
+Cuando veo la tormenta pienso en las gotas
+Canto con las gotas mientras sueño con el ritmo
+Cuando veo el trueno pienso en el paraguas
+
+Hoy te busco entre la tormenta y la fiesta
+Canto con la ventana mojada mientras sueño con la lluvia
+
+Solo pido la tormenta y las gotas esta noche
+Cuando veo la tormenta pienso en las gotas
+Canto con las gotas mientras sueño con el ritmo
+Cuando veo el trueno pienso en el paraguas

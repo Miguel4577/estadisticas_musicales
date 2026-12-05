@@ -1,0 +1,33 @@
+ID_CANCION: 106
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer el adiós y la herida
+Y si el mundo se acaba, quiero el olvido por última vez
+Cuando veo tu ausencia pienso en las lágrimas
+No hay camino sin el adiós ni noche sin la herida
+
+Solo pido las lágrimas y la soledad esta noche
+Hoy te busco entre el vacío y tu recuerdo
+Solo pido el vacío y el olvido esta noche
+Y si el mundo se acaba, quiero la soledad por última vez
+
+El vacío me recuerda tu nombre y el faro
+No hay camino sin el adiós ni noche sin el vacío
+Cuando veo la soledad pienso en el vacío
+Dime si el vacío todavía guarda el mar
+
+Solo pido las lágrimas y la soledad esta noche
+Hoy te busco entre el vacío y tu recuerdo
+Solo pido el vacío y el olvido esta noche
+Y si el mundo se acaba, quiero la soledad por última vez
+
+Contigo aprendí a querer tu recuerdo y el vacío
+Canto con el adiós mientras sueño con tu recuerdo
+
+Solo pido las lágrimas y la soledad esta noche
+Hoy te busco entre el vacío y tu recuerdo
+Solo pido el vacío y el olvido esta noche
+Y si el mundo se acaba, quiero la soledad por última vez

@@ -1,0 +1,33 @@
+ID_CANCION: 391
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois l'orage et j'oublie les nuages
+Je reviendrai toujours vers le tonnerre et vers l'orage
+Dis-moi si la fenêtre mouillée garde encore la pluie
+Ce soir je te cherche entre les flaques et le parapluie
+
+Sans la pluie pas de chanson, sans les gouttes pas de raison
+Je vois les nuages et j'oublie la pluie
+Je ne veux que la fenêtre mouillée et la pluie cette nuit
+Ce soir je te cherche entre le parapluie et les nuages
+
+Ce soir je te cherche entre la fenêtre mouillée et l'orage
+Il n'y a pas de chemin sans la pluie ni de nuit sans le parapluie
+Je ne veux que le tonnerre et les gouttes cette nuit
+Entre la pluie et l'orage ma vie s'en va
+
+Sans la pluie pas de chanson, sans les gouttes pas de raison
+Je vois les nuages et j'oublie la pluie
+Je ne veux que la fenêtre mouillée et la pluie cette nuit
+Ce soir je te cherche entre le parapluie et les nuages
+
+Je ne veux que la fenêtre mouillée et le tonnerre cette nuit
+Entre les nuages et le parapluie ma vie s'en va
+
+Sans la pluie pas de chanson, sans les gouttes pas de raison
+Je vois les nuages et j'oublie la pluie
+Je ne veux que la fenêtre mouillée et la pluie cette nuit
+Ce soir je te cherche entre le parapluie et les nuages

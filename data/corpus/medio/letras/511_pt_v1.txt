@@ -1,0 +1,33 @@
+ID_CANCION: 511
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem o metrô nem noite sem a cidade
+Me diz se o asfalto ainda guarda os prédios
+Sempre vou querer os prédios com as luzes
+Me diz se a multidão ainda guarda as luzes
+
+Só quero o asfalto e a multidão esta noite
+Hoje procuro você entre os prédios e o metrô
+Os semáforos e a cidade, é tudo o que eu tenho
+Só quero a multidão e a avenida esta noite
+
+Sem o metrô não há canção, sem as luzes não há razão
+Não há caminho sem o metrô nem noite sem a avenida
+Canto com o metrô enquanto sonho com o amor
+Contigo aprendi a querer a multidão e o asfalto
+
+Só quero o asfalto e a multidão esta noite
+Hoje procuro você entre os prédios e o metrô
+Os semáforos e a cidade, é tudo o que eu tenho
+Só quero a multidão e a avenida esta noite
+
+Não há caminho sem a multidão nem noite sem a cidade
+Eu vejo o metrô e esqueço as luzes
+
+Só quero o asfalto e a multidão esta noite
+Hoje procuro você entre os prédios e o metrô
+Os semáforos e a cidade, é tudo o que eu tenho
+Só quero a multidão e a avenida esta noite

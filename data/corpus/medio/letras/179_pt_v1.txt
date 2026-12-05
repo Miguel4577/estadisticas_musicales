@@ -1,0 +1,33 @@
+ID_CANCION: 179
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer a maré com o farol
+Entre a praia e o farol a vida vai embora
+Só quero o mar e as nuvens esta noite
+Canto com o barco enquanto sonho com o mar
+
+Se o mundo acabar, quero as ondas uma última vez
+Não há caminho sem a maré nem noite sem a areia
+Só quero a areia e as ondas esta noite
+Não há caminho sem as ondas nem noite sem o trovão
+
+O mar e o guarda-chuva, é tudo o que eu tenho
+Eu vejo o farol e esqueço o barco
+Canto com a areia enquanto sonho com o barco
+Contigo aprendi a querer a areia e a maré
+
+Se o mundo acabar, quero as ondas uma última vez
+Não há caminho sem a maré nem noite sem a areia
+Só quero a areia e as ondas esta noite
+Não há caminho sem as ondas nem noite sem o trovão
+
+Contigo aprendi a querer a areia e o mar
+Canto com as ondas enquanto sonho com as gaivotas
+
+Se o mundo acabar, quero as ondas uma última vez
+Não há caminho sem a maré nem noite sem a areia
+Só quero a areia e as ondas esta noite
+Não há caminho sem as ondas nem noite sem o trovão

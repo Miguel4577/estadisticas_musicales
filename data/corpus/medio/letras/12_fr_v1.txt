@@ -1,0 +1,33 @@
+ID_CANCION: 12
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si la vieille maison garde encore le village
+Je chante avec l'enfance et je garde le village
+Je chante avec les années passées et je garde la grand-mère
+Je chante avec l'enfance et je garde la liberté
+
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je reviendrai toujours vers l'enfance et vers le temps
+Le village et la grand-mère, c'est tout ce que j'ai
+Je vois la vieille maison et j'oublie les années passées
+
+La vieille maison et les années passées, c'est tout ce que j'ai
+Les années passées et les ailes, c'est tout ce que j'ai
+Sans les vieilles photos pas de chanson, sans l'hier pas de raison
+Il n'y a pas de chemin sans l'hier ni de nuit sans les années passées
+
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je reviendrai toujours vers l'enfance et vers le temps
+Le village et la grand-mère, c'est tout ce que j'ai
+Je vois la vieille maison et j'oublie les années passées
+
+Je vois la vieille maison et j'oublie la liberté
+Sans les années passées pas de chanson, sans la vieille maison pas de raison
+
+Il n'y a pas de chemin sans le temps ni de nuit sans l'enfance
+Je reviendrai toujours vers l'enfance et vers le temps
+Le village et la grand-mère, c'est tout ce que j'ai
+Je vois la vieille maison et j'oublie les années passées

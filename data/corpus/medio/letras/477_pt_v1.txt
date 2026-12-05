@@ -1,0 +1,33 @@
+ID_CANCION: 477
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre a madrugada e a música a vida vai embora
+Eu vejo a dança e esqueço o horizonte
+Entre os tambores e os amigos a vida vai embora
+Sempre vou querer a dança com o vento
+
+Entre a dança e os tambores a vida vai embora
+Canto com a música enquanto sonho com a pista
+Hoje procuro você entre os tambores e o ritmo
+Só quero a festa e a pista esta noite
+
+Só quero os amigos e os tambores esta noite
+Canto com a música enquanto sonho com a pista
+Entre o ritmo e a música a vida vai embora
+Não há caminho sem a festa nem noite sem a pista
+
+Entre a dança e os tambores a vida vai embora
+Canto com a música enquanto sonho com a pista
+Hoje procuro você entre os tambores e o ritmo
+Só quero a festa e a pista esta noite
+
+Sempre vou querer os amigos com a dança
+Canto com o ritmo enquanto sonho com a festa
+
+Entre a dança e os tambores a vida vai embora
+Canto com a música enquanto sonho com a pista
+Hoje procuro você entre os tambores e o ritmo
+Só quero a festa e a pista esta noite

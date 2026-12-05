@@ -1,0 +1,33 @@
+ID_CANCION: 507
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con el asfalto mientras sueño con las gotas
+Cuando veo las luces pienso en la ventana mojada
+El metro me recuerda tu nombre y el asfalto
+Entre el metro y la ciudad se me va la vida
+
+Hoy te busco entre los semáforos y la ciudad
+Solo pido las luces y los edificios esta noche
+Los semáforos y los edificios, eso es todo lo que tengo
+No hay camino sin los semáforos ni noche sin la ciudad
+
+Dime si la avenida todavía guarda la ciudad
+Contigo aprendí a querer la ciudad y los charcos
+Siempre volveré hacia los edificios y hacia la avenida
+Dime si los semáforos todavía guarda las luces
+
+Hoy te busco entre los semáforos y la ciudad
+Solo pido las luces y los edificios esta noche
+Los semáforos y los edificios, eso es todo lo que tengo
+No hay camino sin los semáforos ni noche sin la ciudad
+
+Dime si las luces todavía guarda los edificios
+Siempre volveré hacia el asfalto y hacia la multitud
+
+Hoy te busco entre los semáforos y la ciudad
+Solo pido las luces y los edificios esta noche
+Los semáforos y los edificios, eso es todo lo que tengo
+No hay camino sin los semáforos ni noche sin la ciudad

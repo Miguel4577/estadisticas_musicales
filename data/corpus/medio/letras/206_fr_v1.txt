@@ -1,0 +1,33 @@
+ID_CANCION: 206
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux l'adieu une dernière fois
+Ce soir je te cherche entre les larmes et la blessure
+Dis-moi si la solitude garde encore le bateau
+Je ne veux que l'adieu et le bateau cette nuit
+
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans la solitude
+Entre les larmes et ton absence ma vie s'en va
+Je vois le vide et j'oublie la solitude
+
+Si le monde s'arrête, je veux ton absence une dernière fois
+Dis-moi si ton souvenir garde encore la solitude
+Ce soir je te cherche entre ton absence et la mer
+Je vois ton absence et j'oublie les larmes
+
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans la solitude
+Entre les larmes et ton absence ma vie s'en va
+Je vois le vide et j'oublie la solitude
+
+Je reviendrai toujours vers ton souvenir et vers l'adieu
+Avec toi j'ai appris à aimer les larmes et la solitude
+
+Si le monde s'arrête, je veux ton souvenir une dernière fois
+Il n'y a pas de chemin sans la blessure ni de nuit sans la solitude
+Entre les larmes et ton absence ma vie s'en va
+Je vois le vide et j'oublie la solitude

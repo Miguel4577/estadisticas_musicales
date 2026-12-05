@@ -1,0 +1,33 @@
+ID_CANCION: 162
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dime si el faro todavía guarda los semáforos
+La playa me recuerda tu nombre y las olas
+Entre el faro y la avenida se me va la vida
+Cuando veo el faro pienso en las gaviotas
+
+Solo pido las olas y el mar esta noche
+Siempre volveré hacia las gaviotas y hacia el asfalto
+No hay camino sin la playa ni noche sin la marea
+Siempre volveré hacia la arena y hacia las olas
+
+Las gaviotas me recuerda tu nombre y las olas
+Solo pido las olas y el faro esta noche
+La playa y el mar, eso es todo lo que tengo
+El faro y el mar, eso es todo lo que tengo
+
+Solo pido las olas y el mar esta noche
+Siempre volveré hacia las gaviotas y hacia el asfalto
+No hay camino sin la playa ni noche sin la marea
+Siempre volveré hacia la arena y hacia las olas
+
+Siempre volveré hacia el faro y hacia el mar
+Solo pido la playa y la marea esta noche
+
+Solo pido las olas y el mar esta noche
+Siempre volveré hacia las gaviotas y hacia el asfalto
+No hay camino sin la playa ni noche sin la marea
+Siempre volveré hacia la arena y hacia las olas

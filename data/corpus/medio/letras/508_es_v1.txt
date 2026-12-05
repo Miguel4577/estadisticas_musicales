@@ -1,0 +1,33 @@
+ID_CANCION: 508
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+La soledad me recuerda tu nombre y la herida
+Y si el mundo se acaba, quiero tu ausencia por última vez
+El adiós y el olvido, eso es todo lo que tengo
+Entre el vacío y tu recuerdo se me va la vida
+
+Dime si la soledad todavía guarda las lágrimas
+No hay camino sin la soledad ni noche sin tu recuerdo
+Solo pido la soledad y el vacío esta noche
+Solo pido las lágrimas y el adiós esta noche
+
+La herida me recuerda tu nombre y el faro
+La herida me recuerda tu nombre y las lágrimas
+Canto con la soledad mientras sueño con tu ausencia
+El adiós me recuerda tu nombre y la soledad
+
+Dime si la soledad todavía guarda las lágrimas
+No hay camino sin la soledad ni noche sin tu recuerdo
+Solo pido la soledad y el vacío esta noche
+Solo pido las lágrimas y el adiós esta noche
+
+La soledad me recuerda tu nombre y tu recuerdo
+El olvido y el vacío, eso es todo lo que tengo
+
+Dime si la soledad todavía guarda las lágrimas
+No hay camino sin la soledad ni noche sin tu recuerdo
+Solo pido la soledad y el vacío esta noche
+Solo pido las lágrimas y el adiós esta noche

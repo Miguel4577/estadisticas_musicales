@@ -1,0 +1,33 @@
+ID_CANCION: 132
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+No hay camino sin el baile ni noche sin la música
+Y si el mundo se acaba, quiero la madrugada por última vez
+Hoy te busco entre los amigos y la fiesta
+Hoy te busco entre el ritmo y la pista
+
+La pista me recuerda tu nombre y la madrugada
+Canto con los amigos mientras sueño con el ritmo
+Dime si la música todavía guarda el ritmo
+No hay camino sin los amigos ni noche sin la pista
+
+Solo pido la madrugada y la música esta noche
+Siempre volveré hacia los amigos y hacia los tambores
+Cuando veo la fiesta pienso en los amigos
+Siempre volveré hacia la música y hacia la herida
+
+La pista me recuerda tu nombre y la madrugada
+Canto con los amigos mientras sueño con el ritmo
+Dime si la música todavía guarda el ritmo
+No hay camino sin los amigos ni noche sin la pista
+
+No hay camino sin el ritmo ni noche sin el baile
+Y si el mundo se acaba, quiero la pista por última vez
+
+La pista me recuerda tu nombre y la madrugada
+Canto con los amigos mientras sueño con el ritmo
+Dime si la música todavía guarda el ritmo
+No hay camino sin los amigos ni noche sin la pista

@@ -1,0 +1,33 @@
+ID_CANCION: 493
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con la soledad mientras sueño con el mar
+Canto con tu ausencia mientras sueño con el olvido
+No hay camino sin el vacío ni noche sin tu recuerdo
+No hay camino sin la soledad ni noche sin el vacío
+
+Dime si tu recuerdo todavía guarda tu ausencia
+Cuando veo tu recuerdo pienso en el barco
+Hoy te busco entre tu ausencia y tu recuerdo
+Cuando veo tu ausencia pienso en el adiós
+
+Solo pido el adiós y la herida esta noche
+Siempre volveré hacia las lágrimas y hacia el adiós
+Solo pido el vacío y la herida esta noche
+La soledad y el adiós, eso es todo lo que tengo
+
+Dime si tu recuerdo todavía guarda tu ausencia
+Cuando veo tu recuerdo pienso en el barco
+Hoy te busco entre tu ausencia y tu recuerdo
+Cuando veo tu ausencia pienso en el adiós
+
+Entre el vacío y las lágrimas se me va la vida
+Canto con el olvido mientras sueño con el adiós
+
+Dime si tu recuerdo todavía guarda tu ausencia
+Cuando veo tu recuerdo pienso en el barco
+Hoy te busco entre tu ausencia y tu recuerdo
+Cuando veo tu ausencia pienso en el adiós

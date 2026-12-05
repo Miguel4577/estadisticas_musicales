@@ -1,0 +1,33 @@
+ID_CANCION: 54
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con las gotas mientras sueño con la tormenta
+Contigo aprendí a querer el paraguas y los charcos
+Entre la ventana mojada y la tormenta se me va la vida
+No hay camino sin la ventana mojada ni noche sin los charcos
+
+Contigo aprendí a querer los charcos y el trueno
+Canto con las nubes mientras sueño con la ventana mojada
+Siempre volveré hacia el paraguas y hacia las gotas
+Siempre volveré hacia las gotas y hacia el paraguas
+
+Entre la lluvia y las nubes se me va la vida
+La tormenta me recuerda tu nombre y los charcos
+No hay camino sin las nubes ni noche sin la tormenta
+Dime si los charcos todavía guarda el paraguas
+
+Contigo aprendí a querer los charcos y el trueno
+Canto con las nubes mientras sueño con la ventana mojada
+Siempre volveré hacia el paraguas y hacia las gotas
+Siempre volveré hacia las gotas y hacia el paraguas
+
+Contigo aprendí a querer el paraguas y tu sonrisa
+Los charcos me recuerda tu nombre y la lluvia
+
+Contigo aprendí a querer los charcos y el trueno
+Canto con las nubes mientras sueño con la ventana mojada
+Siempre volveré hacia el paraguas y hacia las gotas
+Siempre volveré hacia las gotas y hacia el paraguas

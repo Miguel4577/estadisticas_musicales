@@ -1,0 +1,33 @@
+ID_CANCION: 105
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido tus besos y el abrazo esta noche
+El amor y tu sonrisa, eso es todo lo que tengo
+Cuando veo tus manos pienso en los tambores
+No hay camino sin el abrazo ni noche sin tus besos
+
+Y si el mundo se acaba, quiero tu sonrisa por última vez
+Hoy te busco entre el amor y la pista
+Hoy te busco entre tu mirada y tus besos
+El abrazo y la fiesta, eso es todo lo que tengo
+
+El amor me recuerda tu nombre y el ritmo
+No hay camino sin tus besos ni noche sin la ternura
+Tu mirada me recuerda tu nombre y el corazón
+Hoy te busco entre tus besos y el ritmo
+
+Y si el mundo se acaba, quiero tu sonrisa por última vez
+Hoy te busco entre el amor y la pista
+Hoy te busco entre tu mirada y tus besos
+El abrazo y la fiesta, eso es todo lo que tengo
+
+Dime si el abrazo todavía guarda tu sonrisa
+No hay camino sin tus manos ni noche sin el abrazo
+
+Y si el mundo se acaba, quiero tu sonrisa por última vez
+Hoy te busco entre el amor y la pista
+Hoy te busco entre tu mirada y tus besos
+El abrazo y la fiesta, eso es todo lo que tengo

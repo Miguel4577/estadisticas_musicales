@@ -1,0 +1,33 @@
+ID_CANCION: 205
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero a chuva e as nuvens esta noite
+Eu vejo a janela molhada e esqueço as gotas
+Só quero a janela molhada e a tempestade esta noite
+Só quero a chuva e as poças esta noite
+
+As nuvens e as gotas, é tudo o que eu tenho
+O guarda-chuva e a chuva, é tudo o que eu tenho
+Se o mundo acabar, quero as nuvens uma última vez
+Me diz se as nuvens ainda guarda a praia
+
+Contigo aprendi a querer as nuvens e o trovão
+Se o mundo acabar, quero as nuvens uma última vez
+Eu vejo as poças e esqueço a janela molhada
+Me diz se o trovão ainda guarda as poças
+
+As nuvens e as gotas, é tudo o que eu tenho
+O guarda-chuva e a chuva, é tudo o que eu tenho
+Se o mundo acabar, quero as nuvens uma última vez
+Me diz se as nuvens ainda guarda a praia
+
+Se o mundo acabar, quero o guarda-chuva uma última vez
+Hoje procuro você entre a tempestade e as poças
+
+As nuvens e as gotas, é tudo o que eu tenho
+O guarda-chuva e a chuva, é tudo o que eu tenho
+Se o mundo acabar, quero as nuvens uma última vez
+Me diz se as nuvens ainda guarda a praia

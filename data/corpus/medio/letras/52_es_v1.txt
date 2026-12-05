@@ -1,0 +1,33 @@
+ID_CANCION: 52
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido la soledad y la herida esta noche
+Y si el mundo se acaba, quiero tu recuerdo por última vez
+Tu recuerdo me recuerda tu nombre y la música
+Y si el mundo se acaba, quiero la soledad por última vez
+
+No hay camino sin la soledad ni noche sin tu recuerdo
+Entre tu recuerdo y la herida se me va la vida
+Hoy te busco entre las lágrimas y la herida
+Solo pido las lágrimas y el vacío esta noche
+
+Contigo aprendí a querer tu ausencia y el olvido
+Entre el olvido y tu recuerdo se me va la vida
+Solo pido tu recuerdo y las lágrimas esta noche
+Cuando veo tu recuerdo pienso en tu ausencia
+
+No hay camino sin la soledad ni noche sin tu recuerdo
+Entre tu recuerdo y la herida se me va la vida
+Hoy te busco entre las lágrimas y la herida
+Solo pido las lágrimas y el vacío esta noche
+
+Entre tu recuerdo y las lágrimas se me va la vida
+Y si el mundo se acaba, quiero tu ausencia por última vez
+
+No hay camino sin la soledad ni noche sin tu recuerdo
+Entre tu recuerdo y la herida se me va la vida
+Hoy te busco entre las lágrimas y la herida
+Solo pido las lágrimas y el vacío esta noche

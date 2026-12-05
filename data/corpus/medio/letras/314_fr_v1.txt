@@ -1,0 +1,33 @@
+ID_CANCION: 314
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux le phare une dernière fois
+Je ne veux que le phare et le bateau cette nuit
+Je vois la marée et j'oublie le bateau
+Il n'y a pas de chemin sans le bateau ni de nuit sans les larmes
+
+Je chante avec le phare et je garde la plage
+Le sable et les mouettes, c'est tout ce que j'ai
+La marée et le bateau, c'est tout ce que j'ai
+Je ne veux que le bateau et la plage cette nuit
+
+Le bateau et les larmes, c'est tout ce que j'ai
+Je vois le bateau et j'oublie le phare
+La plage et le bateau, c'est tout ce que j'ai
+Je reviendrai toujours vers le bateau et vers les larmes
+
+Je chante avec le phare et je garde la plage
+Le sable et les mouettes, c'est tout ce que j'ai
+La marée et le bateau, c'est tout ce que j'ai
+Je ne veux que le bateau et la plage cette nuit
+
+Avec toi j'ai appris à aimer les mouettes et les vagues
+Je vois la marée et j'oublie les mouettes
+
+Je chante avec le phare et je garde la plage
+Le sable et les mouettes, c'est tout ce que j'ai
+La marée et le bateau, c'est tout ce que j'ai
+Je ne veux que le bateau et la plage cette nuit

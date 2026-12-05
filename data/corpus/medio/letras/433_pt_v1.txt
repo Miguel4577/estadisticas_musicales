@@ -1,0 +1,33 @@
+ID_CANCION: 433
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero o vento e a festa esta noite
+O céu aberto e a liberdade, é tudo o que eu tenho
+Eu vejo o caminho e esqueço a estrada
+Entre o caminho e o céu aberto a vida vai embora
+
+Contigo aprendi a querer a liberdade e o horizonte
+Contigo aprendi a querer o caminho e a estrada
+Entre as montanhas e o vento a vida vai embora
+As montanhas e o céu aberto, é tudo o que eu tenho
+
+Canto com o céu aberto enquanto sonho com o caminho
+O horizonte e as montanhas, é tudo o que eu tenho
+Me diz se o céu aberto ainda guarda o caminho
+Não há caminho sem o vento nem noite sem o caminho
+
+Contigo aprendi a querer a liberdade e o horizonte
+Contigo aprendi a querer o caminho e a estrada
+Entre as montanhas e o vento a vida vai embora
+As montanhas e o céu aberto, é tudo o que eu tenho
+
+Só quero o céu aberto e a liberdade esta noite
+Sem o vento não há canção, sem a liberdade não há razão
+
+Contigo aprendi a querer a liberdade e o horizonte
+Contigo aprendi a querer o caminho e a estrada
+Entre as montanhas e o vento a vida vai embora
+As montanhas e o céu aberto, é tudo o que eu tenho

@@ -1,0 +1,33 @@
+ID_CANCION: 441
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con el camino mientras sueño con el cielo abierto
+Contigo aprendí a querer las montañas y la carretera
+Dime si la carretera todavía guarda la libertad
+Dime si la carretera todavía guarda el viento
+
+Hoy te busco entre el horizonte y el camino
+Siempre volveré hacia las alas y hacia la libertad
+Dime si la libertad todavía guarda tu recuerdo
+Cuando veo las alas pienso en la libertad
+
+El cielo abierto me recuerda tu nombre y el viento
+Cuando veo el horizonte pienso en la libertad
+Contigo aprendí a querer la libertad y el cielo abierto
+Y si el mundo se acaba, quiero la libertad por última vez
+
+Hoy te busco entre el horizonte y el camino
+Siempre volveré hacia las alas y hacia la libertad
+Dime si la libertad todavía guarda tu recuerdo
+Cuando veo las alas pienso en la libertad
+
+Y si el mundo se acaba, quiero el horizonte por última vez
+Entre el horizonte y la libertad se me va la vida
+
+Hoy te busco entre el horizonte y el camino
+Siempre volveré hacia las alas y hacia la libertad
+Dime si la libertad todavía guarda tu recuerdo
+Cuando veo las alas pienso en la libertad

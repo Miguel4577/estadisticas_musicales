@@ -1,0 +1,33 @@
+ID_CANCION: 16
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sans les larmes pas de chanson, sans ton souvenir pas de raison
+Avec toi j'ai appris à aimer ton souvenir et la vieille maison
+Avec toi j'ai appris à aimer la promesse brisée et ton absence
+Si le monde s'arrête, je veux la promesse brisée une dernière fois
+
+Je chante avec le vide et je garde la solitude
+Il n'y a pas de chemin sans l'adieu ni de nuit sans ton souvenir
+Les larmes et le vide, c'est tout ce que j'ai
+Je ne veux que les larmes et la solitude cette nuit
+
+Dis-moi si la promesse brisée garde encore la blessure
+Entre la solitude et ton absence ma vie s'en va
+Dis-moi si les larmes garde encore la solitude
+Entre la promesse brisée et l'hier ma vie s'en va
+
+Je chante avec le vide et je garde la solitude
+Il n'y a pas de chemin sans l'adieu ni de nuit sans ton souvenir
+Les larmes et le vide, c'est tout ce que j'ai
+Je ne veux que les larmes et la solitude cette nuit
+
+Si le monde s'arrête, je veux ton absence une dernière fois
+Il n'y a pas de chemin sans le vide ni de nuit sans la blessure
+
+Je chante avec le vide et je garde la solitude
+Il n'y a pas de chemin sans l'adieu ni de nuit sans ton souvenir
+Les larmes et le vide, c'est tout ce que j'ai
+Je ne veux que les larmes et la solitude cette nuit

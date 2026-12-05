@@ -1,0 +1,33 @@
+ID_CANCION: 424
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido tu ausencia y la herida esta noche
+Cuando veo el olvido pienso en las gotas
+Solo pido el vacío y la soledad esta noche
+Canto con el olvido mientras sueño con tu recuerdo
+
+Entre el adiós y tu ausencia se me va la vida
+El adiós me recuerda tu nombre y el olvido
+Hoy te busco entre tu recuerdo y el vacío
+Canto con el vacío mientras sueño con la soledad
+
+Dime si el adiós todavía guarda el paraguas
+Siempre volveré hacia el adiós y hacia tu ausencia
+Siempre volveré hacia el adiós y hacia el olvido
+Dime si el vacío todavía guarda la soledad
+
+Entre el adiós y tu ausencia se me va la vida
+El adiós me recuerda tu nombre y el olvido
+Hoy te busco entre tu recuerdo y el vacío
+Canto con el vacío mientras sueño con la soledad
+
+Canto con el olvido mientras sueño con la soledad
+Y si el mundo se acaba, quiero la herida por última vez
+
+Entre el adiós y tu ausencia se me va la vida
+El adiós me recuerda tu nombre y el olvido
+Hoy te busco entre tu recuerdo y el vacío
+Canto con el vacío mientras sueño con la soledad

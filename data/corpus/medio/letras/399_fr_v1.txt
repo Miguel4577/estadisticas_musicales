@@ -1,0 +1,33 @@
+ID_CANCION: 399
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux la ville une dernière fois
+Je vois la foule et j'oublie l'avenue
+Je reviendrai toujours vers les immeubles et vers l'avenue
+Dis-moi si l'avenue garde encore la blessure
+
+Entre les immeubles et les larmes ma vie s'en va
+Je reviendrai toujours vers les immeubles et vers l'avenue
+Je vois l'avenue et j'oublie le métro
+Dis-moi si l'asphalte garde encore le métro
+
+Je chante avec l'avenue et je garde la solitude
+Les lumières et l'avenue, c'est tout ce que j'ai
+Je reviendrai toujours vers l'asphalte et vers la foule
+Ce soir je te cherche entre les feux rouges et l'avenue
+
+Entre les immeubles et les larmes ma vie s'en va
+Je reviendrai toujours vers les immeubles et vers l'avenue
+Je vois l'avenue et j'oublie le métro
+Dis-moi si l'asphalte garde encore le métro
+
+Je reviendrai toujours vers la ville et vers les immeubles
+Je reviendrai toujours vers le métro et vers les immeubles
+
+Entre les immeubles et les larmes ma vie s'en va
+Je reviendrai toujours vers les immeubles et vers l'avenue
+Je vois l'avenue et j'oublie le métro
+Dis-moi si l'asphalte garde encore le métro

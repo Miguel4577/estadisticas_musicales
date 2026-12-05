@@ -1,0 +1,33 @@
+ID_CANCION: 101
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer los edificios y la ciudad
+Hoy te busco entre las luces y la ciudad
+Solo pido las luces y las nubes esta noche
+Canto con la avenida mientras sueño con los semáforos
+
+Las luces me recuerda tu nombre y la multitud
+Canto con la avenida mientras sueño con la ciudad
+Cuando veo el metro pienso en las luces
+No hay camino sin el asfalto ni noche sin la multitud
+
+Dime si los semáforos todavía guarda la avenida
+El asfalto me recuerda tu nombre y las nubes
+No hay camino sin la avenida ni noche sin el asfalto
+Y si el mundo se acaba, quiero los edificios por última vez
+
+Las luces me recuerda tu nombre y la multitud
+Canto con la avenida mientras sueño con la ciudad
+Cuando veo el metro pienso en las luces
+No hay camino sin el asfalto ni noche sin la multitud
+
+Y si el mundo se acaba, quiero el metro por última vez
+Hoy te busco entre la ciudad y la avenida
+
+Las luces me recuerda tu nombre y la multitud
+Canto con la avenida mientras sueño con la ciudad
+Cuando veo el metro pienso en las luces
+No hay camino sin el asfalto ni noche sin la multitud

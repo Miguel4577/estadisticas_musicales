@@ -1,0 +1,33 @@
+ID_CANCION: 24
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si les montagnes garde encore l'horizon
+Dis-moi si la liberté garde encore le vent
+Si le monde s'arrête, je veux l'horizon une dernière fois
+Sans le ciel ouvert pas de chanson, sans le vent pas de raison
+
+Dis-moi si le ciel ouvert garde encore le vent
+Entre le vent et la liberté ma vie s'en va
+Je reviendrai toujours vers la liberté et vers le vent
+Dis-moi si la liberté garde encore la mer
+
+Entre l'horizon et la route ma vie s'en va
+Entre les ailes et le ciel ouvert ma vie s'en va
+Je reviendrai toujours vers la route et vers la liberté
+Les montagnes et la route, c'est tout ce que j'ai
+
+Dis-moi si le ciel ouvert garde encore le vent
+Entre le vent et la liberté ma vie s'en va
+Je reviendrai toujours vers la liberté et vers le vent
+Dis-moi si la liberté garde encore la mer
+
+Si le monde s'arrête, je veux les montagnes une dernière fois
+Je chante avec les ailes et je garde les montagnes
+
+Dis-moi si le ciel ouvert garde encore le vent
+Entre le vent et la liberté ma vie s'en va
+Je reviendrai toujours vers la liberté et vers le vent
+Dis-moi si la liberté garde encore la mer

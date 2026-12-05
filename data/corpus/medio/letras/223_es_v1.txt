@@ -1,0 +1,33 @@
+ID_CANCION: 223
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre el ritmo y la música
+Siempre volveré hacia la música y hacia los amigos
+Solo pido los amigos y la música esta noche
+El baile y los tambores, eso es todo lo que tengo
+
+Dime si la madrugada todavía guarda la música
+Contigo aprendí a querer la madrugada y los amigos
+Canto con los tambores mientras sueño con el baile
+Contigo aprendí a querer la fiesta y los tambores
+
+Solo pido el ritmo y el baile esta noche
+Cuando veo los amigos pienso en el trueno
+La pista me recuerda tu nombre y el baile
+Entre la madrugada y el ritmo se me va la vida
+
+Dime si la madrugada todavía guarda la música
+Contigo aprendí a querer la madrugada y los amigos
+Canto con los tambores mientras sueño con el baile
+Contigo aprendí a querer la fiesta y los tambores
+
+Solo pido los amigos y el baile esta noche
+Dime si los amigos todavía guarda la fiesta
+
+Dime si la madrugada todavía guarda la música
+Contigo aprendí a querer la madrugada y los amigos
+Canto con los tambores mientras sueño con el baile
+Contigo aprendí a querer la fiesta y los tambores

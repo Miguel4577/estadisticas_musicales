@@ -1,0 +1,33 @@
+ID_CANCION: 422
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre la carretera y el horizonte
+Siempre volveré hacia el horizonte y hacia el viento
+Entre la libertad y las montañas se me va la vida
+Canto con el horizonte mientras sueño con tu ausencia
+
+Contigo aprendí a querer la libertad y las montañas
+Dime si el viento todavía guarda la carretera
+No hay camino sin el cielo abierto ni noche sin la libertad
+Contigo aprendí a querer el camino y las lágrimas
+
+Cuando veo el viento pienso en el cielo abierto
+Entre el cielo abierto y las lágrimas se me va la vida
+Y si el mundo se acaba, quiero el camino por última vez
+Solo pido el camino y la carretera esta noche
+
+Contigo aprendí a querer la libertad y las montañas
+Dime si el viento todavía guarda la carretera
+No hay camino sin el cielo abierto ni noche sin la libertad
+Contigo aprendí a querer el camino y las lágrimas
+
+Siempre volveré hacia la libertad y hacia las alas
+Hoy te busco entre las alas y la carretera
+
+Contigo aprendí a querer la libertad y las montañas
+Dime si el viento todavía guarda la carretera
+No hay camino sin el cielo abierto ni noche sin la libertad
+Contigo aprendí a querer el camino y las lágrimas

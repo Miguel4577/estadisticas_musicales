@@ -1,0 +1,33 @@
+ID_CANCION: 545
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que ton souvenir et la blessure cette nuit
+Entre ton absence et le vide ma vie s'en va
+L'adieu et ton souvenir, c'est tout ce que j'ai
+Ce soir je te cherche entre le vide et les amis
+
+Avec toi j'ai appris à aimer les larmes et la promesse brisée
+Ce soir je te cherche entre ton absence et ton souvenir
+Dis-moi si la solitude garde encore la blessure
+L'adieu et ton absence, c'est tout ce que j'ai
+
+Je chante avec la promesse brisée et je garde les larmes
+Ce soir je te cherche entre le vide et les tambours
+Je reviendrai toujours vers la solitude et vers la fête
+Ce soir je te cherche entre le vide et la solitude
+
+Avec toi j'ai appris à aimer les larmes et la promesse brisée
+Ce soir je te cherche entre ton absence et ton souvenir
+Dis-moi si la solitude garde encore la blessure
+L'adieu et ton absence, c'est tout ce que j'ai
+
+Je reviendrai toujours vers ton souvenir et vers la solitude
+Le vide et la blessure, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer les larmes et la promesse brisée
+Ce soir je te cherche entre ton absence et ton souvenir
+Dis-moi si la solitude garde encore la blessure
+L'adieu et ton absence, c'est tout ce que j'ai

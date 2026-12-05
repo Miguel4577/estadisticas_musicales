@@ -1,0 +1,33 @@
+ID_CANCION: 446
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si les ailes garde encore la liberté
+La liberté et la route, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer le vent et la route
+Je chante avec la liberté et je garde les ailes
+
+Entre le ciel ouvert et le vent ma vie s'en va
+Je reviendrai toujours vers le vent et vers la promesse brisée
+Je chante avec le chemin et je garde le ciel ouvert
+Je vois les ailes et j'oublie le vent
+
+Sans le chemin pas de chanson, sans les montagnes pas de raison
+La route et la liberté, c'est tout ce que j'ai
+Le chemin et la liberté, c'est tout ce que j'ai
+Sans les montagnes pas de chanson, sans l'horizon pas de raison
+
+Entre le ciel ouvert et le vent ma vie s'en va
+Je reviendrai toujours vers le vent et vers la promesse brisée
+Je chante avec le chemin et je garde le ciel ouvert
+Je vois les ailes et j'oublie le vent
+
+Ce soir je te cherche entre les montagnes et le chemin
+Je vois le vent et j'oublie la liberté
+
+Entre le ciel ouvert et le vent ma vie s'en va
+Je reviendrai toujours vers le vent et vers la promesse brisée
+Je chante avec le chemin et je garde le ciel ouvert
+Je vois les ailes et j'oublie le vent

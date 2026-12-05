@@ -1,0 +1,33 @@
+ID_CANCION: 302
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que l'hier et les vieilles photos cette nuit
+Dis-moi si la grand-mère garde encore le village
+Entre la grand-mère et le temps ma vie s'en va
+Ce soir je te cherche entre la grand-mère et la vieille maison
+
+Entre la vieille maison et les vieilles photos ma vie s'en va
+Je vois la vieille maison et j'oublie les ailes
+La grand-mère et l'enfance, c'est tout ce que j'ai
+Dis-moi si les années passées garde encore le village
+
+Dis-moi si l'enfance garde encore l'hier
+Je vois la vieille maison et j'oublie le temps
+Avec toi j'ai appris à aimer le temps et l'hier
+Dis-moi si l'hier garde encore les vieilles photos
+
+Entre la vieille maison et les vieilles photos ma vie s'en va
+Je vois la vieille maison et j'oublie les ailes
+La grand-mère et l'enfance, c'est tout ce que j'ai
+Dis-moi si les années passées garde encore le village
+
+Je vois la vieille maison et j'oublie le village
+Je ne veux que les vieilles photos et le village cette nuit
+
+Entre la vieille maison et les vieilles photos ma vie s'en va
+Je vois la vieille maison et j'oublie les ailes
+La grand-mère et l'enfance, c'est tout ce que j'ai
+Dis-moi si les années passées garde encore le village

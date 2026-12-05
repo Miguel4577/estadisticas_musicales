@@ -1,0 +1,33 @@
+ID_CANCION: 385
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero o asfalto uma última vez
+Entre a avenida e os prédios a vida vai embora
+Me diz se as luzes ainda guarda a multidão
+Sempre vou querer a cidade com a vila
+
+Me diz se a cidade ainda guarda a vila
+Contigo aprendi a querer o metrô e as luzes
+Me diz se a multidão ainda guarda a vila
+Sempre vou querer a multidão com a cidade
+
+Se o mundo acabar, quero a cidade uma última vez
+Só quero o metrô e o ontem esta noite
+Se o mundo acabar, quero os prédios uma última vez
+Só quero o metrô e a cidade esta noite
+
+Me diz se a cidade ainda guarda a vila
+Contigo aprendi a querer o metrô e as luzes
+Me diz se a multidão ainda guarda a vila
+Sempre vou querer a multidão com a cidade
+
+Se o mundo acabar, quero o asfalto uma última vez
+Se o mundo acabar, quero o asfalto uma última vez
+
+Me diz se a cidade ainda guarda a vila
+Contigo aprendi a querer o metrô e as luzes
+Me diz se a multidão ainda guarda a vila
+Sempre vou querer a multidão com a cidade

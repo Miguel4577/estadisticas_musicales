@@ -1,0 +1,33 @@
+ID_CANCION: 64
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre les années passées et la grand-mère ma vie s'en va
+Entre la grand-mère et le village ma vie s'en va
+Je vois le village et j'oublie la vieille maison
+Je reviendrai toujours vers les vieilles photos et vers le temps
+
+Sans l'enfance pas de chanson, sans les années passées pas de raison
+Il n'y a pas de chemin sans l'enfance ni de nuit sans les vieilles photos
+Si le monde s'arrête, je veux l'enfance une dernière fois
+Je ne veux que l'enfance et les vieilles photos cette nuit
+
+Je vois le village et j'oublie la vieille maison
+Je ne veux que l'enfance et les vieilles photos cette nuit
+Avec toi j'ai appris à aimer la vieille maison et le temps
+Il n'y a pas de chemin sans le village ni de nuit sans l'hier
+
+Sans l'enfance pas de chanson, sans les années passées pas de raison
+Il n'y a pas de chemin sans l'enfance ni de nuit sans les vieilles photos
+Si le monde s'arrête, je veux l'enfance une dernière fois
+Je ne veux que l'enfance et les vieilles photos cette nuit
+
+Sans les vieilles photos pas de chanson, sans la promesse brisée pas de raison
+Je reviendrai toujours vers la grand-mère et vers l'hier
+
+Sans l'enfance pas de chanson, sans les années passées pas de raison
+Il n'y a pas de chemin sans l'enfance ni de nuit sans les vieilles photos
+Si le monde s'arrête, je veux l'enfance une dernière fois
+Je ne veux que l'enfance et les vieilles photos cette nuit

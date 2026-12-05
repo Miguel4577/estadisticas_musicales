@@ -1,0 +1,33 @@
+ID_CANCION: 26
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sem teus beijos não há canção, sem o coração não há razão
+Sempre vou querer teus beijos com o abraço
+Só quero a ternura e o amor esta noite
+Sempre vou querer teu olhar com o tempo
+
+Sem teu olhar não há canção, sem o amor não há razão
+Não há caminho sem o abraço nem noite sem teus beijos
+Eu vejo o coração e esqueço teu olhar
+Só quero tuas mãos e a casa velha esta noite
+
+Só quero o coração e teu sorriso esta noite
+Não há caminho sem o amor nem noite sem teus beijos
+Me diz se a ternura ainda guarda teu olhar
+Hoje procuro você entre teu sorriso e a ternura
+
+Sem teu olhar não há canção, sem o amor não há razão
+Não há caminho sem o abraço nem noite sem teus beijos
+Eu vejo o coração e esqueço teu olhar
+Só quero tuas mãos e a casa velha esta noite
+
+Eu vejo teu olhar e esqueço tuas mãos
+O abraço e a vila, é tudo o que eu tenho
+
+Sem teu olhar não há canção, sem o amor não há razão
+Não há caminho sem o abraço nem noite sem teus beijos
+Eu vejo o coração e esqueço teu olhar
+Só quero tuas mãos e a casa velha esta noite

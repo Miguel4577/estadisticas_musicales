@@ -1,0 +1,33 @@
+ID_CANCION: 570
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sempre vou querer o caminho com o vento
+Entre o horizonte e a estrada a vida vai embora
+Me diz se a liberdade ainda guarda o céu aberto
+Se o mundo acabar, quero o horizonte uma última vez
+
+Se o mundo acabar, quero o vento uma última vez
+Sem as montanhas não há canção, sem o horizonte não há razão
+Hoje procuro você entre o horizonte e a liberdade
+Eu vejo o céu aberto e esqueço a liberdade
+
+Contigo aprendi a querer o caminho e a vovó
+Contigo aprendi a querer o vento e as montanhas
+Se o mundo acabar, quero o caminho uma última vez
+Hoje procuro você entre o caminho e o horizonte
+
+Se o mundo acabar, quero o vento uma última vez
+Sem as montanhas não há canção, sem o horizonte não há razão
+Hoje procuro você entre o horizonte e a liberdade
+Eu vejo o céu aberto e esqueço a liberdade
+
+Entre o horizonte e a vovó a vida vai embora
+Se o mundo acabar, quero o caminho uma última vez
+
+Se o mundo acabar, quero o vento uma última vez
+Sem as montanhas não há canção, sem o horizonte não há razão
+Hoje procuro você entre o horizonte e a liberdade
+Eu vejo o céu aberto e esqueço a liberdade

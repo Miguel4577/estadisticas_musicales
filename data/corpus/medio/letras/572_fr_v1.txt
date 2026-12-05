@@ -1,0 +1,33 @@
+ID_CANCION: 572
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois les lumières et j'oublie les mouettes
+Entre le métro et la ville ma vie s'en va
+Si le monde s'arrête, je veux les immeubles une dernière fois
+Je chante avec la ville et je garde les feux rouges
+
+Le métro et la foule, c'est tout ce que j'ai
+Sans les lumières pas de chanson, sans les mouettes pas de raison
+Avec toi j'ai appris à aimer la foule et les vagues
+L'avenue et les lumières, c'est tout ce que j'ai
+
+Je ne veux que les lumières et le métro cette nuit
+Je vois l'avenue et j'oublie le métro
+Sans l'asphalte pas de chanson, sans l'avenue pas de raison
+Je vois les feux rouges et j'oublie l'asphalte
+
+Le métro et la foule, c'est tout ce que j'ai
+Sans les lumières pas de chanson, sans les mouettes pas de raison
+Avec toi j'ai appris à aimer la foule et les vagues
+L'avenue et les lumières, c'est tout ce que j'ai
+
+Les feux rouges et la marée, c'est tout ce que j'ai
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+
+Le métro et la foule, c'est tout ce que j'ai
+Sans les lumières pas de chanson, sans les mouettes pas de raison
+Avec toi j'ai appris à aimer la foule et les vagues
+L'avenue et les lumières, c'est tout ce que j'ai

@@ -1,0 +1,33 @@
+ID_CANCION: 177
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Só quero os amigos e a dança esta noite
+Eu vejo os amigos e esqueço o ritmo
+Não há caminho sem a madrugada nem noite sem a dança
+Sem os tambores não há canção, sem o ritmo não há razão
+
+Se o mundo acabar, quero a dança uma última vez
+Hoje procuro você entre a música e o ritmo
+Me diz se o ritmo ainda guarda os tambores
+Não há caminho sem o ritmo nem noite sem a pista
+
+Hoje procuro você entre a dança e os tambores
+Canto com a pista enquanto sonho com a dança
+Só quero os tambores e a pista esta noite
+Sempre vou querer os tambores com o adeus
+
+Se o mundo acabar, quero a dança uma última vez
+Hoje procuro você entre a música e o ritmo
+Me diz se o ritmo ainda guarda os tambores
+Não há caminho sem o ritmo nem noite sem a pista
+
+Hoje procuro você entre os tambores e a dança
+Sempre vou querer a pista com tua ausência
+
+Se o mundo acabar, quero a dança uma última vez
+Hoje procuro você entre a música e o ritmo
+Me diz se o ritmo ainda guarda os tambores
+Não há caminho sem o ritmo nem noite sem a pista

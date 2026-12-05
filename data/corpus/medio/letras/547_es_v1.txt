@@ -1,0 +1,33 @@
+ID_CANCION: 547
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Cuando veo la arena pienso en la ciudad
+Dime si el faro todavía guarda las gaviotas
+Hoy te busco entre las gaviotas y las olas
+Y si el mundo se acaba, quiero el barco por última vez
+
+Las olas me recuerda tu nombre y la arena
+Siempre volveré hacia la playa y hacia el faro
+Cuando veo la marea pienso en la playa
+El faro me recuerda tu nombre y la marea
+
+Solo pido el mar y el barco esta noche
+Contigo aprendí a querer el barco y la marea
+Solo pido el barco y el mar esta noche
+Hoy te busco entre el barco y la playa
+
+Las olas me recuerda tu nombre y la arena
+Siempre volveré hacia la playa y hacia el faro
+Cuando veo la marea pienso en la playa
+El faro me recuerda tu nombre y la marea
+
+Siempre volveré hacia el barco y hacia las gaviotas
+Entre las gaviotas y el faro se me va la vida
+
+Las olas me recuerda tu nombre y la arena
+Siempre volveré hacia la playa y hacia el faro
+Cuando veo la marea pienso en la playa
+El faro me recuerda tu nombre y la marea

@@ -1,0 +1,33 @@
+ID_CANCION: 35
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre le bateau et les vagues
+La marée et la plage, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les vagues ni de nuit sans le phare
+Je reviendrai toujours vers la plage et vers les vagues
+
+Entre les vagues et les mouettes ma vie s'en va
+Sans la mer pas de chanson, sans le bateau pas de raison
+Ce soir je te cherche entre les mouettes et la plage
+Je ne veux que la plage et le bateau cette nuit
+
+Si le monde s'arrête, je veux le bateau une dernière fois
+Avec toi j'ai appris à aimer le phare et la plage
+Il n'y a pas de chemin sans la mer ni de nuit sans la plage
+Dis-moi si le phare garde encore la marée
+
+Entre les vagues et les mouettes ma vie s'en va
+Sans la mer pas de chanson, sans le bateau pas de raison
+Ce soir je te cherche entre les mouettes et la plage
+Je ne veux que la plage et le bateau cette nuit
+
+Je vois la marée et j'oublie le phare
+Avec toi j'ai appris à aimer le sable et la marée
+
+Entre les vagues et les mouettes ma vie s'en va
+Sans la mer pas de chanson, sans le bateau pas de raison
+Ce soir je te cherche entre les mouettes et la plage
+Je ne veux que la plage et le bateau cette nuit

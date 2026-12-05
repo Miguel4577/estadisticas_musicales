@@ -1,0 +1,33 @@
+ID_CANCION: 298
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la tormenta y el paraguas se me va la vida
+La lluvia y las gotas, eso es todo lo que tengo
+Y si el mundo se acaba, quiero los charcos por última vez
+Dime si el paraguas todavía guarda los charcos
+
+Entre la ventana mojada y el paraguas se me va la vida
+Solo pido las gotas y el trueno esta noche
+Y si el mundo se acaba, quiero los charcos por última vez
+El trueno y los charcos, eso es todo lo que tengo
+
+Hoy te busco entre las nubes y las gotas
+Hoy te busco entre la tormenta y la ventana mojada
+Los charcos y la ventana mojada, eso es todo lo que tengo
+Las nubes y el paraguas, eso es todo lo que tengo
+
+Entre la ventana mojada y el paraguas se me va la vida
+Solo pido las gotas y el trueno esta noche
+Y si el mundo se acaba, quiero los charcos por última vez
+El trueno y los charcos, eso es todo lo que tengo
+
+Siempre volveré hacia la lluvia y hacia las nubes
+No hay camino sin la tormenta ni noche sin la ventana mojada
+
+Entre la ventana mojada y el paraguas se me va la vida
+Solo pido las gotas y el trueno esta noche
+Y si el mundo se acaba, quiero los charcos por última vez
+El trueno y los charcos, eso es todo lo que tengo

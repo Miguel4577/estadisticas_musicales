@@ -1,0 +1,33 @@
+ID_CANCION: 376
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre la foule et l'asphalte
+Si le monde s'arrête, je veux les immeubles une dernière fois
+Entre l'avenue et les feux rouges ma vie s'en va
+Si le monde s'arrête, je veux la ville une dernière fois
+
+Ce soir je te cherche entre les lumières et la ville
+L'avenue et l'asphalte, c'est tout ce que j'ai
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Avec toi j'ai appris à aimer l'asphalte et les immeubles
+
+Je vois les feux rouges et j'oublie la ville
+Entre l'asphalte et les lumières ma vie s'en va
+Je vois les immeubles et j'oublie l'asphalte
+Sans le métro pas de chanson, sans l'avenue pas de raison
+
+Ce soir je te cherche entre les lumières et la ville
+L'avenue et l'asphalte, c'est tout ce que j'ai
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Avec toi j'ai appris à aimer l'asphalte et les immeubles
+
+Sans l'asphalte pas de chanson, sans la ville pas de raison
+L'avenue et le métro, c'est tout ce que j'ai
+
+Ce soir je te cherche entre les lumières et la ville
+L'avenue et l'asphalte, c'est tout ce que j'ai
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Avec toi j'ai appris à aimer l'asphalte et les immeubles

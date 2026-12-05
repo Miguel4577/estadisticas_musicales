@@ -1,0 +1,33 @@
+ID_CANCION: 47
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre el asfalto y los edificios se me va la vida
+Cuando veo la ciudad pienso en el metro
+Siempre volveré hacia la multitud y hacia el metro
+Hoy te busco entre el asfalto y la avenida
+
+Entre los semáforos y el camino se me va la vida
+Y si el mundo se acaba, quiero las luces por última vez
+Siempre volveré hacia los edificios y hacia la avenida
+Dime si los semáforos todavía guarda el viento
+
+Hoy te busco entre la avenida y las montañas
+Siempre volveré hacia los edificios y hacia el asfalto
+Siempre volveré hacia el metro y hacia los edificios
+Hoy te busco entre el metro y el cielo abierto
+
+Entre los semáforos y el camino se me va la vida
+Y si el mundo se acaba, quiero las luces por última vez
+Siempre volveré hacia los edificios y hacia la avenida
+Dime si los semáforos todavía guarda el viento
+
+Los edificios y las luces, eso es todo lo que tengo
+No hay camino sin el metro ni noche sin la avenida
+
+Entre los semáforos y el camino se me va la vida
+Y si el mundo se acaba, quiero las luces por última vez
+Siempre volveré hacia los edificios y hacia la avenida
+Dime si los semáforos todavía guarda el viento

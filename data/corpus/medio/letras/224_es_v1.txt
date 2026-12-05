@@ -1,0 +1,33 @@
+ID_CANCION: 224
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoy te busco entre las lágrimas y el olvido
+No hay camino sin el adiós ni noche sin el vacío
+Entre tu recuerdo y las lágrimas se me va la vida
+Tu recuerdo y la soledad, eso es todo lo que tengo
+
+El vacío me recuerda tu nombre y el adiós
+Cuando veo la herida pienso en el adiós
+Hoy te busco entre tu recuerdo y la soledad
+Canto con tu recuerdo mientras sueño con el olvido
+
+Contigo aprendí a querer el vacío y tu mirada
+Dime si las lágrimas todavía guarda la soledad
+Hoy te busco entre el adiós y el corazón
+Canto con la herida mientras sueño con el olvido
+
+El vacío me recuerda tu nombre y el adiós
+Cuando veo la herida pienso en el adiós
+Hoy te busco entre tu recuerdo y la soledad
+Canto con tu recuerdo mientras sueño con el olvido
+
+Cuando veo tu recuerdo pienso en las lágrimas
+Canto con la herida mientras sueño con el vacío
+
+El vacío me recuerda tu nombre y el adiós
+Cuando veo la herida pienso en el adiós
+Hoy te busco entre tu recuerdo y la soledad
+Canto con tu recuerdo mientras sueño con el olvido

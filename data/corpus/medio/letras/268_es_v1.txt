@@ -1,0 +1,33 @@
+ID_CANCION: 268
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El barco y la marea, eso es todo lo que tengo
+Canto con la arena mientras sueño con las olas
+Solo pido la marea y las olas esta noche
+Canto con las olas mientras sueño con el mar
+
+Cuando veo las olas pienso en la marea
+Siempre volveré hacia las olas y hacia el barco
+Cuando veo la arena pienso en el mar
+Hoy te busco entre las olas y la ternura
+
+Dime si las olas todavía guarda tu sonrisa
+Entre la playa y la arena se me va la vida
+Contigo aprendí a querer el barco y las gaviotas
+La arena me recuerda tu nombre y el faro
+
+Cuando veo las olas pienso en la marea
+Siempre volveré hacia las olas y hacia el barco
+Cuando veo la arena pienso en el mar
+Hoy te busco entre las olas y la ternura
+
+Dime si las olas todavía guarda las gaviotas
+Contigo aprendí a querer las gaviotas y la arena
+
+Cuando veo las olas pienso en la marea
+Siempre volveré hacia las olas y hacia el barco
+Cuando veo la arena pienso en el mar
+Hoy te busco entre las olas y la ternura

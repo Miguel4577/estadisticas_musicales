@@ -1,0 +1,33 @@
+ID_CANCION: 281
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem a multidão nem noite sem os prédios
+Só quero a cidade e a música esta noite
+Hoje procuro você entre as luzes e os prédios
+Hoje procuro você entre o asfalto e os prédios
+
+Canto com a multidão enquanto sonho com a avenida
+Entre os semáforos e a festa a vida vai embora
+Só quero as luzes e a avenida esta noite
+Eu vejo os semáforos e esqueço a multidão
+
+Me diz se o metrô ainda guarda o asfalto
+Entre os semáforos e a avenida a vida vai embora
+Sempre vou querer o metrô com o asfalto
+Se o mundo acabar, quero a multidão uma última vez
+
+Canto com a multidão enquanto sonho com a avenida
+Entre os semáforos e a festa a vida vai embora
+Só quero as luzes e a avenida esta noite
+Eu vejo os semáforos e esqueço a multidão
+
+Não há caminho sem o metrô nem noite sem os semáforos
+Sempre vou querer o asfalto com a multidão
+
+Canto com a multidão enquanto sonho com a avenida
+Entre os semáforos e a festa a vida vai embora
+Só quero as luzes e a avenida esta noite
+Eu vejo os semáforos e esqueço a multidão

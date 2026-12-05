@@ -1,0 +1,33 @@
+ID_CANCION: 291
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je ne veux que le chemin et l'horizon cette nuit
+Sans la route pas de chanson, sans la marée pas de raison
+Je vois l'horizon et j'oublie la liberté
+Si le monde s'arrête, je veux la route une dernière fois
+
+La liberté et les montagnes, c'est tout ce que j'ai
+Je ne veux que la liberté et les montagnes cette nuit
+Ce soir je te cherche entre les montagnes et le vent
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+
+Je vois le chemin et j'oublie les montagnes
+Je vois le chemin et j'oublie la route
+Sans la liberté pas de chanson, sans le chemin pas de raison
+Sans le ciel ouvert pas de chanson, sans les montagnes pas de raison
+
+La liberté et les montagnes, c'est tout ce que j'ai
+Je ne veux que la liberté et les montagnes cette nuit
+Ce soir je te cherche entre les montagnes et le vent
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+
+Le chemin et le sable, c'est tout ce que j'ai
+Je chante avec les montagnes et je garde les ailes
+
+La liberté et les montagnes, c'est tout ce que j'ai
+Je ne veux que la liberté et les montagnes cette nuit
+Ce soir je te cherche entre les montagnes et le vent
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois

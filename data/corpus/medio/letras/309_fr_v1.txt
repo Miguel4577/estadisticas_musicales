@@ -1,0 +1,33 @@
+ID_CANCION: 309
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre les feux rouges et la foule ma vie s'en va
+Avec toi j'ai appris à aimer l'asphalte et le métro
+Ce soir je te cherche entre les immeubles et la ville
+Je ne veux que l'avenue et les immeubles cette nuit
+
+Ce soir je te cherche entre la ville et l'asphalte
+Il n'y a pas de chemin sans l'avenue ni de nuit sans les lumières
+Entre l'avenue et la plage ma vie s'en va
+Si le monde s'arrête, je veux les lumières une dernière fois
+
+Si le monde s'arrête, je veux la ville une dernière fois
+Dis-moi si les lumières garde encore l'avenue
+Je chante avec la foule et je garde le sable
+Sans la ville pas de chanson, sans l'asphalte pas de raison
+
+Ce soir je te cherche entre la ville et l'asphalte
+Il n'y a pas de chemin sans l'avenue ni de nuit sans les lumières
+Entre l'avenue et la plage ma vie s'en va
+Si le monde s'arrête, je veux les lumières une dernière fois
+
+L'avenue et les immeubles, c'est tout ce que j'ai
+Le métro et l'avenue, c'est tout ce que j'ai
+
+Ce soir je te cherche entre la ville et l'asphalte
+Il n'y a pas de chemin sans l'avenue ni de nuit sans les lumières
+Entre l'avenue et la plage ma vie s'en va
+Si le monde s'arrête, je veux les lumières une dernière fois

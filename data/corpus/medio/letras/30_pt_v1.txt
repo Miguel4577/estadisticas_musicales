@@ -1,0 +1,33 @@
+ID_CANCION: 30
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Se o mundo acabar, quero as ondas uma última vez
+Se o mundo acabar, quero o mar uma última vez
+Sem a areia não há canção, sem as gaivotas não há razão
+Não há caminho sem a areia nem noite sem a praia
+
+Contigo aprendi a querer as ondas e o farol
+Hoje procuro você entre a areia e a praia
+Hoje procuro você entre o farol e as ondas
+Contigo aprendi a querer as gaivotas e o farol
+
+Hoje procuro você entre a maré e o barco
+Não há caminho sem as ondas nem noite sem o barco
+Me diz se a maré ainda guarda o barco
+Sem o barco não há canção, sem as ondas não há razão
+
+Contigo aprendi a querer as ondas e o farol
+Hoje procuro você entre a areia e a praia
+Hoje procuro você entre o farol e as ondas
+Contigo aprendi a querer as gaivotas e o farol
+
+Eu vejo a areia e esqueço a casa velha
+Hoje procuro você entre o farol e as gaivotas
+
+Contigo aprendi a querer as ondas e o farol
+Hoje procuro você entre a areia e a praia
+Hoje procuro você entre o farol e as ondas
+Contigo aprendi a querer as gaivotas e o farol

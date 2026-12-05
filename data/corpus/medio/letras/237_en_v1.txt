@@ -1,0 +1,33 @@
+ID_CANCION: 237
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+The beach reminds me of your name and the ship
+I only ask for the sea and the tide tonight
+You taught me to love the tide and the seagulls
+Tonight I'm looking for you between the seagulls and the sand
+
+You taught me to love the beach and the waves
+Tell me if the lighthouse still keeps the tide
+Tonight I'm looking for you between the seagulls and the beach
+I sing with the seagulls while I dream of the sea
+
+Between the ship and the rhythm my life slips away
+I will always come back to the seagulls and the sea
+The sea reminds me of your name and the tide
+When I see the tide I think of the ship
+
+You taught me to love the beach and the waves
+Tell me if the lighthouse still keeps the tide
+Tonight I'm looking for you between the seagulls and the beach
+I sing with the seagulls while I dream of the sea
+
+Tonight I'm looking for you between the waves and the sea
+Tell me if the sea still keeps the seagulls
+
+You taught me to love the beach and the waves
+Tell me if the lighthouse still keeps the tide
+Tonight I'm looking for you between the seagulls and the beach
+I sing with the seagulls while I dream of the sea

@@ -1,0 +1,33 @@
+ID_CANCION: 546
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+L'aube et les amis, c'est tout ce que j'ai
+Je chante avec la fête et je garde la route
+Il n'y a pas de chemin sans les tambours ni de nuit sans l'aube
+Je reviendrai toujours vers la piste et vers les tambours
+
+La musique et la route, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la fête et la musique
+Je ne veux que les amis et les ailes cette nuit
+Je reviendrai toujours vers la piste et vers les montagnes
+
+Je ne veux que la danse et la musique cette nuit
+Entre l'aube et la fête ma vie s'en va
+Je reviendrai toujours vers l'aube et vers la musique
+La piste et la musique, c'est tout ce que j'ai
+
+La musique et la route, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la fête et la musique
+Je ne veux que les amis et les ailes cette nuit
+Je reviendrai toujours vers la piste et vers les montagnes
+
+Je vois la fête et j'oublie la piste
+Ce soir je te cherche entre la fête et le ciel ouvert
+
+La musique et la route, c'est tout ce que j'ai
+Avec toi j'ai appris à aimer la fête et la musique
+Je ne veux que les amis et les ailes cette nuit
+Je reviendrai toujours vers la piste et vers les montagnes

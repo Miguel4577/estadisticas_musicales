@@ -1,0 +1,33 @@
+ID_CANCION: 323
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois ton absence et j'oublie ton souvenir
+Si le monde s'arrête, je veux les larmes une dernière fois
+Avec toi j'ai appris à aimer l'adieu et ton absence
+Entre la solitude et ton souvenir ma vie s'en va
+
+Il n'y a pas de chemin sans la solitude ni de nuit sans la promesse brisée
+Je reviendrai toujours vers le vide et vers la pluie
+Je ne veux que ton souvenir et ton absence cette nuit
+Je chante avec la blessure et je garde la promesse brisée
+
+Sans le vide pas de chanson, sans ton souvenir pas de raison
+Je vois la blessure et j'oublie la promesse brisée
+Sans l'adieu pas de chanson, sans ton souvenir pas de raison
+Ton absence et la solitude, c'est tout ce que j'ai
+
+Il n'y a pas de chemin sans la solitude ni de nuit sans la promesse brisée
+Je reviendrai toujours vers le vide et vers la pluie
+Je ne veux que ton souvenir et ton absence cette nuit
+Je chante avec la blessure et je garde la promesse brisée
+
+Je reviendrai toujours vers le vide et vers la blessure
+Je reviendrai toujours vers ton souvenir et vers la blessure
+
+Il n'y a pas de chemin sans la solitude ni de nuit sans la promesse brisée
+Je reviendrai toujours vers le vide et vers la pluie
+Je ne veux que ton souvenir et ton absence cette nuit
+Je chante avec la blessure et je garde la promesse brisée

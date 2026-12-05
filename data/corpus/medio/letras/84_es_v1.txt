@@ -1,0 +1,33 @@
+ID_CANCION: 84
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las olas me recuerda tu nombre y el barco
+Dime si el barco todavía guarda las gaviotas
+El barco y las olas, eso es todo lo que tengo
+Hoy te busco entre la arena y la soledad
+
+Siempre volveré hacia las olas y hacia la arena
+La arena y el mar, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las olas por última vez
+Solo pido el faro y la arena esta noche
+
+Siempre volveré hacia el mar y hacia la arena
+Contigo aprendí a querer las olas y la playa
+Contigo aprendí a querer la arena y la playa
+Hoy te busco entre la marea y el barco
+
+Siempre volveré hacia las olas y hacia la arena
+La arena y el mar, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las olas por última vez
+Solo pido el faro y la arena esta noche
+
+Canto con el mar mientras sueño con el olvido
+La arena y la playa, eso es todo lo que tengo
+
+Siempre volveré hacia las olas y hacia la arena
+La arena y el mar, eso es todo lo que tengo
+Y si el mundo se acaba, quiero las olas por última vez
+Solo pido el faro y la arena esta noche

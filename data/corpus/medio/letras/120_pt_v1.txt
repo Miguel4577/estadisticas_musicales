@@ -1,0 +1,33 @@
+ID_CANCION: 120
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Não há caminho sem o ritmo nem noite sem a vila
+Entre os amigos e a dança a vida vai embora
+Me diz se a festa ainda guarda o ritmo
+Canto com a música enquanto sonho com a infância
+
+Me diz se os amigos ainda guarda a pista
+Eu vejo os tambores e esqueço o ritmo
+Não há caminho sem a festa nem noite sem a dança
+Hoje procuro você entre a madrugada e a dança
+
+Sem o ritmo não há canção, sem a festa não há razão
+Sem a dança não há canção, sem a vila não há razão
+Hoje procuro você entre a música e a casa velha
+Não há caminho sem os amigos nem noite sem a vila
+
+Me diz se os amigos ainda guarda a pista
+Eu vejo os tambores e esqueço o ritmo
+Não há caminho sem a festa nem noite sem a dança
+Hoje procuro você entre a madrugada e a dança
+
+Contigo aprendi a querer a pista e os tambores
+Só quero a madrugada e os amigos esta noite
+
+Me diz se os amigos ainda guarda a pista
+Eu vejo os tambores e esqueço o ritmo
+Não há caminho sem a festa nem noite sem a dança
+Hoje procuro você entre a madrugada e a dança

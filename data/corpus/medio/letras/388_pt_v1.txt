@@ -1,0 +1,33 @@
+ID_CANCION: 388
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto com a estrada enquanto sonho com o horizonte
+Canto com a estrada enquanto sonho com a liberdade
+O céu aberto e o caminho, é tudo o que eu tenho
+Só quero o céu aberto e o horizonte esta noite
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o vento uma última vez
+Me diz se o caminho ainda guarda as montanhas
+Me diz se a estrada ainda guarda a liberdade
+
+Sem o caminho não há canção, sem as asas não há razão
+Contigo aprendi a querer o céu aberto e o caminho
+Eu vejo o céu aberto e esqueço a liberdade
+O horizonte e o céu aberto, é tudo o que eu tenho
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o vento uma última vez
+Me diz se o caminho ainda guarda as montanhas
+Me diz se a estrada ainda guarda a liberdade
+
+Sempre vou querer o vento com o horizonte
+Não há caminho sem o céu aberto nem noite sem as montanhas
+
+Se o mundo acabar, quero o vento uma última vez
+Se o mundo acabar, quero o vento uma última vez
+Me diz se o caminho ainda guarda as montanhas
+Me diz se a estrada ainda guarda a liberdade

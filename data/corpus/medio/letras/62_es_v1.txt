@@ -1,0 +1,33 @@
+ID_CANCION: 62
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer la multitud y el metro
+La ciudad y los edificios, eso es todo lo que tengo
+Y si el mundo se acaba, quiero la ciudad por última vez
+Hoy te busco entre los edificios y la herida
+
+Y si el mundo se acaba, quiero el metro por última vez
+Dime si las luces todavía guarda el asfalto
+Entre la avenida y las luces se me va la vida
+Los edificios y el metro, eso es todo lo que tengo
+
+Cuando veo la ciudad pienso en la multitud
+Siempre volveré hacia la avenida y hacia los semáforos
+Los semáforos me recuerda tu nombre y tu recuerdo
+Contigo aprendí a querer las luces y el asfalto
+
+Y si el mundo se acaba, quiero el metro por última vez
+Dime si las luces todavía guarda el asfalto
+Entre la avenida y las luces se me va la vida
+Los edificios y el metro, eso es todo lo que tengo
+
+Entre las luces y la multitud se me va la vida
+No hay camino sin la multitud ni noche sin el metro
+
+Y si el mundo se acaba, quiero el metro por última vez
+Dime si las luces todavía guarda el asfalto
+Entre la avenida y las luces se me va la vida
+Los edificios y el metro, eso es todo lo que tengo

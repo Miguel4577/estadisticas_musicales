@@ -1,0 +1,33 @@
+ID_CANCION: 57
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la musique et les années passées ma vie s'en va
+Avec toi j'ai appris à aimer l'aube et les amis
+Avec toi j'ai appris à aimer les amis et l'aube
+Entre la fête et la piste ma vie s'en va
+
+Je reviendrai toujours vers les amis et vers la piste
+Je reviendrai toujours vers la piste et vers la musique
+Avec toi j'ai appris à aimer la danse et les tambours
+Entre la piste et la danse ma vie s'en va
+
+Les amis et les tambours, c'est tout ce que j'ai
+Dis-moi si les amis garde encore l'aube
+Je ne veux que la danse et les tambours cette nuit
+Je reviendrai toujours vers la piste et vers la musique
+
+Je reviendrai toujours vers les amis et vers la piste
+Je reviendrai toujours vers la piste et vers la musique
+Avec toi j'ai appris à aimer la danse et les tambours
+Entre la piste et la danse ma vie s'en va
+
+Je reviendrai toujours vers la piste et vers les tambours
+Dis-moi si la musique garde encore la danse
+
+Je reviendrai toujours vers les amis et vers la piste
+Je reviendrai toujours vers la piste et vers la musique
+Avec toi j'ai appris à aimer la danse et les tambours
+Entre la piste et la danse ma vie s'en va

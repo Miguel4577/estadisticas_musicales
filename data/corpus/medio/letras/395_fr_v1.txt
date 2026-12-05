@@ -1,0 +1,33 @@
+ID_CANCION: 395
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans la solitude
+Sans ton souvenir pas de chanson, sans la solitude pas de raison
+Je ne veux que ton souvenir et l'amour cette nuit
+Ce soir je te cherche entre ton absence et la tendresse
+
+Ton souvenir et la promesse brisée, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les larmes ni de nuit sans le vide
+La solitude et la blessure, c'est tout ce que j'ai
+Je vois les larmes et j'oublie la solitude
+
+Dis-moi si la promesse brisée garde encore le vide
+Je reviendrai toujours vers ton souvenir et vers le vide
+Je chante avec ton absence et je garde la solitude
+Je ne veux que la blessure et la solitude cette nuit
+
+Ton souvenir et la promesse brisée, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les larmes ni de nuit sans le vide
+La solitude et la blessure, c'est tout ce que j'ai
+Je vois les larmes et j'oublie la solitude
+
+Je chante avec la promesse brisée et je garde ton souvenir
+Il n'y a pas de chemin sans l'adieu ni de nuit sans la promesse brisée
+
+Ton souvenir et la promesse brisée, c'est tout ce que j'ai
+Il n'y a pas de chemin sans les larmes ni de nuit sans le vide
+La solitude et la blessure, c'est tout ce que j'ai
+Je vois les larmes et j'oublie la solitude

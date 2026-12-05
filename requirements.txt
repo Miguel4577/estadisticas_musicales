@@ -1,0 +1,7 @@
+# Núcleo: conexión, vectores, corpus sintético y pruebas (suficiente para EMBEDDING_BACKEND=sintetico)
+psycopg2-binary>=2.9
+pgvector>=0.2.5
+numpy>=1.26
+pillow>=10.0
+python-dotenv>=1.0
+pytest>=8.0

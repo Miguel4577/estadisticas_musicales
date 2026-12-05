@@ -1,0 +1,33 @@
+ID_CANCION: 431
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con los amigos mientras sueño con los tambores
+Dime si el baile todavía guarda el ritmo
+Contigo aprendí a querer la música y las fotos viejas
+No hay camino sin la madrugada ni noche sin el ritmo
+
+Hoy te busco entre la música y la fiesta
+La fiesta me recuerda tu nombre y la madrugada
+Entre la fiesta y el baile se me va la vida
+Cuando veo la pista pienso en el ritmo
+
+Dime si el baile todavía guarda los tambores
+Canto con el baile mientras sueño con la música
+No hay camino sin el baile ni noche sin la pista
+Solo pido el baile y la vieja casa esta noche
+
+Hoy te busco entre la música y la fiesta
+La fiesta me recuerda tu nombre y la madrugada
+Entre la fiesta y el baile se me va la vida
+Cuando veo la pista pienso en el ritmo
+
+Cuando veo la música pienso en el baile
+La música me recuerda tu nombre y el baile
+
+Hoy te busco entre la música y la fiesta
+La fiesta me recuerda tu nombre y la madrugada
+Entre la fiesta y el baile se me va la vida
+Cuando veo la pista pienso en el ritmo

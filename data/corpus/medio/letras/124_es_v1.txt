@@ -1,0 +1,33 @@
+ID_CANCION: 124
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el amor y tu mirada esta noche
+Dime si tu sonrisa todavía guarda las fotos viejas
+La ternura y el abrazo, eso es todo lo que tengo
+Siempre volveré hacia tus manos y hacia tu sonrisa
+
+Hoy te busco entre tus besos y el amor
+No hay camino sin el abrazo ni noche sin la ternura
+Tu mirada y tu sonrisa, eso es todo lo que tengo
+Siempre volveré hacia el abrazo y hacia tus besos
+
+Dime si tu mirada todavía guarda la abuela
+Dime si tu mirada todavía guarda tu sonrisa
+Siempre volveré hacia tus manos y hacia el corazón
+Canto con tus besos mientras sueño con el amor
+
+Hoy te busco entre tus besos y el amor
+No hay camino sin el abrazo ni noche sin la ternura
+Tu mirada y tu sonrisa, eso es todo lo que tengo
+Siempre volveré hacia el abrazo y hacia tus besos
+
+El amor me recuerda tu nombre y la abuela
+Tus besos me recuerda tu nombre y el corazón
+
+Hoy te busco entre tus besos y el amor
+No hay camino sin el abrazo ni noche sin la ternura
+Tu mirada y tu sonrisa, eso es todo lo que tengo
+Siempre volveré hacia el abrazo y hacia tus besos

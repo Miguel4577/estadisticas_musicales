@@ -1,0 +1,33 @@
+ID_CANCION: 226
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendi a querer a música e os amigos
+Contigo aprendi a querer a madrugada e a praia
+Entre a festa e os amigos a vida vai embora
+Não há caminho sem os amigos nem noite sem o ritmo
+
+Não há caminho sem a madrugada nem noite sem o farol
+Se o mundo acabar, quero os amigos uma última vez
+Se o mundo acabar, quero a música uma última vez
+Sem a pista não há canção, sem a música não há razão
+
+Entre a música e a dança a vida vai embora
+Se o mundo acabar, quero a madrugada uma última vez
+Se o mundo acabar, quero a dança uma última vez
+Não há caminho sem a madrugada nem noite sem a festa
+
+Não há caminho sem a madrugada nem noite sem o farol
+Se o mundo acabar, quero os amigos uma última vez
+Se o mundo acabar, quero a música uma última vez
+Sem a pista não há canção, sem a música não há razão
+
+Só quero a música e a pista esta noite
+Me diz se a festa ainda guarda o ritmo
+
+Não há caminho sem a madrugada nem noite sem o farol
+Se o mundo acabar, quero os amigos uma última vez
+Se o mundo acabar, quero a música uma última vez
+Sem a pista não há canção, sem a música não há razão

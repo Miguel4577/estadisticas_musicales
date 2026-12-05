@@ -1,0 +1,33 @@
+ID_CANCION: 186
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Dis-moi si la plage garde encore les mouettes
+Je chante avec le bateau et je garde les mouettes
+Il n'y a pas de chemin sans les vagues ni de nuit sans l'enfance
+Je chante avec les mouettes et je garde la mer
+
+Je ne veux que les mouettes et la mer cette nuit
+Les vagues et la plage, c'est tout ce que j'ai
+Dis-moi si les mouettes garde encore le sable
+Je vois le bateau et j'oublie les mouettes
+
+Sans la mer pas de chanson, sans les mouettes pas de raison
+Avec toi j'ai appris à aimer la plage et les mouettes
+La marée et les mouettes, c'est tout ce que j'ai
+Je vois la plage et j'oublie l'hier
+
+Je ne veux que les mouettes et la mer cette nuit
+Les vagues et la plage, c'est tout ce que j'ai
+Dis-moi si les mouettes garde encore le sable
+Je vois le bateau et j'oublie les mouettes
+
+Il n'y a pas de chemin sans les vagues ni de nuit sans l'enfance
+Dis-moi si le bateau garde encore les mouettes
+
+Je ne veux que les mouettes et la mer cette nuit
+Les vagues et la plage, c'est tout ce que j'ai
+Dis-moi si les mouettes garde encore le sable
+Je vois le bateau et j'oublie les mouettes

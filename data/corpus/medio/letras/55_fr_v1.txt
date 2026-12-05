@@ -1,0 +1,33 @@
+ID_CANCION: 55
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Si le monde s'arrête, je veux les années passées une dernière fois
+Je vois le village et j'oublie la vieille maison
+Je ne veux que l'hier et le village cette nuit
+Je ne veux que le village et les années passées cette nuit
+
+Si le monde s'arrête, je veux l'hier une dernière fois
+Avec toi j'ai appris à aimer le temps et le village
+Sans la vieille maison pas de chanson, sans ton absence pas de raison
+Les années passées et les vieilles photos, c'est tout ce que j'ai
+
+Je chante avec la vieille maison et je garde la grand-mère
+Il n'y a pas de chemin sans la vieille maison ni de nuit sans les années passées
+Je ne veux que la vieille maison et les vieilles photos cette nuit
+Sans l'enfance pas de chanson, sans la solitude pas de raison
+
+Si le monde s'arrête, je veux l'hier une dernière fois
+Avec toi j'ai appris à aimer le temps et le village
+Sans la vieille maison pas de chanson, sans ton absence pas de raison
+Les années passées et les vieilles photos, c'est tout ce que j'ai
+
+Avec toi j'ai appris à aimer l'hier et la promesse brisée
+Entre l'enfance et la vieille maison ma vie s'en va
+
+Si le monde s'arrête, je veux l'hier une dernière fois
+Avec toi j'ai appris à aimer le temps et le village
+Sans la vieille maison pas de chanson, sans ton absence pas de raison
+Les années passées et les vieilles photos, c'est tout ce que j'ai

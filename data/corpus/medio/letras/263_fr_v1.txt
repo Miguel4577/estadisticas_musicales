@@ -1,0 +1,33 @@
+ID_CANCION: 263
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Avec toi j'ai appris à aimer le vide et les larmes
+Je vois le vide et j'oublie la solitude
+Je ne veux que les larmes et ton souvenir cette nuit
+Ce soir je te cherche entre les larmes et la pluie
+
+Je chante avec le vide et je garde ton absence
+Ce soir je te cherche entre le vide et la solitude
+Je reviendrai toujours vers ton souvenir et vers les flaques
+Dis-moi si la solitude garde encore l'adieu
+
+Je chante avec ton absence et je garde ton souvenir
+Si le monde s'arrête, je veux les larmes une dernière fois
+Dis-moi si le vide garde encore l'adieu
+Je chante avec la solitude et je garde ton absence
+
+Je chante avec le vide et je garde ton absence
+Ce soir je te cherche entre le vide et la solitude
+Je reviendrai toujours vers ton souvenir et vers les flaques
+Dis-moi si la solitude garde encore l'adieu
+
+Ce soir je te cherche entre ton absence et la blessure
+Entre les larmes et la blessure ma vie s'en va
+
+Je chante avec le vide et je garde ton absence
+Ce soir je te cherche entre le vide et la solitude
+Je reviendrai toujours vers ton souvenir et vers les flaques
+Dis-moi si la solitude garde encore l'adieu

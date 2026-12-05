@@ -1,0 +1,33 @@
+ID_CANCION: 384
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendi a querer a janela molhada e as poças
+Se o mundo acabar, quero a janela molhada uma última vez
+Canto com a tempestade enquanto sonho com o tempo
+Canto com a chuva enquanto sonho com a tempestade
+
+Se o mundo acabar, quero o trovão uma última vez
+Entre o guarda-chuva e a janela molhada a vida vai embora
+Sem a janela molhada não há canção, sem o trovão não há razão
+Só quero o trovão e a casa velha esta noite
+
+Entre o trovão e o guarda-chuva a vida vai embora
+Canto com a tempestade enquanto sonho com o guarda-chuva
+Se o mundo acabar, quero a janela molhada uma última vez
+Se o mundo acabar, quero a janela molhada uma última vez
+
+Se o mundo acabar, quero o trovão uma última vez
+Entre o guarda-chuva e a janela molhada a vida vai embora
+Sem a janela molhada não há canção, sem o trovão não há razão
+Só quero o trovão e a casa velha esta noite
+
+Entre o guarda-chuva e as nuvens a vida vai embora
+Entre as nuvens e o trovão a vida vai embora
+
+Se o mundo acabar, quero o trovão uma última vez
+Entre o guarda-chuva e a janela molhada a vida vai embora
+Sem a janela molhada não há canção, sem o trovão não há razão
+Só quero o trovão e a casa velha esta noite

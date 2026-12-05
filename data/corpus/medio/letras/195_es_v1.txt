@@ -1,0 +1,33 @@
+ID_CANCION: 195
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre la ciudad y las luces se me va la vida
+Cuando veo los semáforos pienso en el metro
+Dime si los edificios todavía guarda el baile
+Los semáforos y el asfalto, eso es todo lo que tengo
+
+Contigo aprendí a querer los semáforos y la ciudad
+Las luces me recuerda tu nombre y la multitud
+Canto con los edificios mientras sueño con los semáforos
+Solo pido el asfalto y la avenida esta noche
+
+Los edificios y la avenida, eso es todo lo que tengo
+Siempre volveré hacia la avenida y hacia la ciudad
+Siempre volveré hacia los edificios y hacia las luces
+Dime si la avenida todavía guarda la madrugada
+
+Contigo aprendí a querer los semáforos y la ciudad
+Las luces me recuerda tu nombre y la multitud
+Canto con los edificios mientras sueño con los semáforos
+Solo pido el asfalto y la avenida esta noche
+
+No hay camino sin la multitud ni noche sin las luces
+Siempre volveré hacia la ciudad y hacia la avenida
+
+Contigo aprendí a querer los semáforos y la ciudad
+Las luces me recuerda tu nombre y la multitud
+Canto con los edificios mientras sueño con los semáforos
+Solo pido el asfalto y la avenida esta noche

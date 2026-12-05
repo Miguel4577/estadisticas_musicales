@@ -1,0 +1,33 @@
+ID_CANCION: 440
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Sem teus beijos não há canção, sem o abraço não há razão
+Sem teu olhar não há canção, sem o abraço não há razão
+Sem o abraço não há canção, sem a música não há razão
+Sempre vou querer o amor com teus beijos
+
+Só quero o coração e tuas mãos esta noite
+Entre o coração e a ternura a vida vai embora
+Eu vejo a ternura e esqueço o coração
+Se o mundo acabar, quero teu olhar uma última vez
+
+Me diz se o abraço ainda guarda a ternura
+Sempre vou querer a ternura com o abraço
+Não há caminho sem teu sorriso nem noite sem o coração
+Hoje procuro você entre teu sorriso e o amor
+
+Só quero o coração e tuas mãos esta noite
+Entre o coração e a ternura a vida vai embora
+Eu vejo a ternura e esqueço o coração
+Se o mundo acabar, quero teu olhar uma última vez
+
+Entre tuas mãos e teu olhar a vida vai embora
+Sempre vou querer teus beijos com a ternura
+
+Só quero o coração e tuas mãos esta noite
+Entre o coração e a ternura a vida vai embora
+Eu vejo a ternura e esqueço o coração
+Se o mundo acabar, quero teu olhar uma última vez

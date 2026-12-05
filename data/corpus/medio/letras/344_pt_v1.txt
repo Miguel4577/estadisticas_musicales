@@ -1,0 +1,33 @@
+ID_CANCION: 344
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo o horizonte e esqueço o caminho
+Hoje procuro você entre o vento e as montanhas
+Sem o céu aberto não há canção, sem a estrada não há razão
+Me diz se o caminho ainda guarda as asas
+
+Hoje procuro você entre as asas e o vento
+Eu vejo o vento e esqueço os prédios
+Se o mundo acabar, quero o caminho uma última vez
+Eu vejo a estrada e esqueço a liberdade
+
+Não há caminho sem o vento nem noite sem as asas
+Contigo aprendi a querer a liberdade e as asas
+Me diz se as asas ainda guarda o caminho
+Me diz se o vento ainda guarda o céu aberto
+
+Hoje procuro você entre as asas e o vento
+Eu vejo o vento e esqueço os prédios
+Se o mundo acabar, quero o caminho uma última vez
+Eu vejo a estrada e esqueço a liberdade
+
+Só quero a liberdade e as montanhas esta noite
+Eu vejo o horizonte e esqueço o vento
+
+Hoje procuro você entre as asas e o vento
+Eu vejo o vento e esqueço os prédios
+Se o mundo acabar, quero o caminho uma última vez
+Eu vejo a estrada e esqueço a liberdade

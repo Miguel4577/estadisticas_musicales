@@ -1,0 +1,33 @@
+ID_CANCION: 239
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je reviendrai toujours vers la plage et vers les vagues
+Sans le bateau pas de chanson, sans la mer pas de raison
+Je ne veux que la marée et les vagues cette nuit
+Le bateau et les vagues, c'est tout ce que j'ai
+
+Je chante avec le sable et je garde le tonnerre
+Je chante avec la mer et je garde la marée
+Il n'y a pas de chemin sans le phare ni de nuit sans la plage
+Je chante avec la plage et je garde la marée
+
+Je reviendrai toujours vers les mouettes et vers le bateau
+Dis-moi si les vagues garde encore la pluie
+Entre les mouettes et la plage ma vie s'en va
+Il n'y a pas de chemin sans la mer ni de nuit sans le sable
+
+Je chante avec le sable et je garde le tonnerre
+Je chante avec la mer et je garde la marée
+Il n'y a pas de chemin sans le phare ni de nuit sans la plage
+Je chante avec la plage et je garde la marée
+
+Je reviendrai toujours vers le phare et vers le bateau
+Il n'y a pas de chemin sans la marée ni de nuit sans les vagues
+
+Je chante avec le sable et je garde le tonnerre
+Je chante avec la mer et je garde la marée
+Il n'y a pas de chemin sans le phare ni de nuit sans la plage
+Je chante avec la plage et je garde la marée

@@ -1,0 +1,33 @@
+ID_CANCION: 292
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Le métro et la ville, c'est tout ce que j'ai
+Je ne veux que les feux rouges et l'avenue cette nuit
+Il n'y a pas de chemin sans les immeubles ni de nuit sans l'avenue
+Sans l'avenue pas de chanson, sans les immeubles pas de raison
+
+Entre l'asphalte et la foule ma vie s'en va
+Je ne veux que la foule et la ville cette nuit
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Dis-moi si la foule garde encore la ville
+
+Entre le métro et les immeubles ma vie s'en va
+Ce soir je te cherche entre l'avenue et le métro
+Je ne veux que le métro et la foule cette nuit
+Je ne veux que les immeubles et la ville cette nuit
+
+Entre l'asphalte et la foule ma vie s'en va
+Je ne veux que la foule et la ville cette nuit
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Dis-moi si la foule garde encore la ville
+
+Je vois la foule et j'oublie les lumières
+Dis-moi si les lumières garde encore la ville
+
+Entre l'asphalte et la foule ma vie s'en va
+Je ne veux que la foule et la ville cette nuit
+Si le monde s'arrête, je veux l'asphalte une dernière fois
+Dis-moi si la foule garde encore la ville

@@ -1,0 +1,33 @@
+ID_CANCION: 111
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Las alas y la libertad, eso es todo lo que tengo
+Contigo aprendí a querer las montañas y el cielo abierto
+Entre las montañas y el horizonte se me va la vida
+El camino me recuerda tu nombre y las alas
+
+No hay camino sin las montañas ni noche sin la libertad
+Dime si el horizonte todavía guarda las montañas
+El horizonte y el cielo abierto, eso es todo lo que tengo
+Las alas y la ternura, eso es todo lo que tengo
+
+Las montañas y la libertad, eso es todo lo que tengo
+Hoy te busco entre la libertad y las montañas
+Las alas y el camino, eso es todo lo que tengo
+Hoy te busco entre la carretera y las alas
+
+No hay camino sin las montañas ni noche sin la libertad
+Dime si el horizonte todavía guarda las montañas
+El horizonte y el cielo abierto, eso es todo lo que tengo
+Las alas y la ternura, eso es todo lo que tengo
+
+Hoy te busco entre el horizonte y el cielo abierto
+Solo pido el viento y tu mirada esta noche
+
+No hay camino sin las montañas ni noche sin la libertad
+Dime si el horizonte todavía guarda las montañas
+El horizonte y el cielo abierto, eso es todo lo que tengo
+Las alas y la ternura, eso es todo lo que tengo

@@ -1,0 +1,33 @@
+ID_CANCION: 44
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre el vacío y el adiós se me va la vida
+Solo pido el vacío y el adiós esta noche
+Dime si las lágrimas todavía guarda tu recuerdo
+Siempre volveré hacia el adiós y hacia la música
+
+Cuando veo el adiós pienso en el olvido
+Solo pido el adiós y el ritmo esta noche
+Canto con tu recuerdo mientras sueño con la pista
+Hoy te busco entre el olvido y la pista
+
+No hay camino sin las lágrimas ni noche sin el olvido
+Dime si el olvido todavía guarda el adiós
+Solo pido el olvido y la herida esta noche
+Cuando veo el olvido pienso en la soledad
+
+Cuando veo el adiós pienso en el olvido
+Solo pido el adiós y el ritmo esta noche
+Canto con tu recuerdo mientras sueño con la pista
+Hoy te busco entre el olvido y la pista
+
+La soledad y el baile, eso es todo lo que tengo
+Contigo aprendí a querer las lágrimas y tu ausencia
+
+Cuando veo el adiós pienso en el olvido
+Solo pido el adiós y el ritmo esta noche
+Canto con tu recuerdo mientras sueño con la pista
+Hoy te busco entre el olvido y la pista

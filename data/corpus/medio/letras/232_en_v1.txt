@@ -1,0 +1,33 @@
+ID_CANCION: 232
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+You taught me to love freedom and the wind
+The mountains reminds me of your name and the clouds
+Tonight I'm looking for you between freedom and the wings
+I only ask for the highway and the wings tonight
+
+There is no road without the wind and no night without freedom
+When I see freedom I think of the road
+When I see the mountains I think of the highway
+I only ask for the horizon and the storm tonight
+
+If the world ends, let it be with the highway one last time
+If the world ends, let it be with the wind one last time
+If the world ends, let it be with the mountains one last time
+Tonight I'm looking for you between the horizon and the mountains
+
+There is no road without the wind and no night without freedom
+When I see freedom I think of the road
+When I see the mountains I think of the highway
+I only ask for the horizon and the storm tonight
+
+There is no road without the wings and no night without the mountains
+When I see the wings I think of the horizon
+
+There is no road without the wind and no night without freedom
+When I see freedom I think of the road
+When I see the mountains I think of the highway
+I only ask for the horizon and the storm tonight

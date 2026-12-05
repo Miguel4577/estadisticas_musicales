@@ -1,0 +1,33 @@
+ID_CANCION: 230
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+O vazio e tua lembrança, é tudo o que eu tenho
+Não há caminho sem o adeus nem noite sem a promessa quebrada
+Sempre vou querer a promessa quebrada com o coração
+Hoje procuro você entre a solidão e o amor
+
+Sempre vou querer tua lembrança com teu sorriso
+Sem a solidão não há canção, sem o adeus não há razão
+Sempre vou querer as lágrimas com tua lembrança
+Hoje procuro você entre tua lembrança e tua ausência
+
+Não há caminho sem tua lembrança nem noite sem tua ausência
+Sem tua lembrança não há canção, sem a solidão não há razão
+Sempre vou querer o vazio com a ferida
+Sempre vou querer tua lembrança com o adeus
+
+Sempre vou querer tua lembrança com teu sorriso
+Sem a solidão não há canção, sem o adeus não há razão
+Sempre vou querer as lágrimas com tua lembrança
+Hoje procuro você entre tua lembrança e tua ausência
+
+Contigo aprendi a querer a promessa quebrada e o adeus
+Contigo aprendi a querer as lágrimas e a ferida
+
+Sempre vou querer tua lembrança com teu sorriso
+Sem a solidão não há canção, sem o adeus não há razão
+Sempre vou querer as lágrimas com tua lembrança
+Hoje procuro você entre tua lembrança e tua ausência

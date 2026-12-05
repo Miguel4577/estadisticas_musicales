@@ -1,0 +1,33 @@
+ID_CANCION: 154
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Siempre volveré hacia las gaviotas y hacia la arena
+El faro me recuerda tu nombre y las luces
+El barco y la marea, eso es todo lo que tengo
+Dime si la arena todavía guarda la multitud
+
+Siempre volveré hacia las olas y hacia la marea
+Y si el mundo se acaba, quiero el mar por última vez
+Entre el mar y la playa se me va la vida
+Siempre volveré hacia el mar y hacia la playa
+
+No hay camino sin la marea ni noche sin las gaviotas
+Las gaviotas y los edificios, eso es todo lo que tengo
+Canto con las gaviotas mientras sueño con la playa
+Entre el faro y las gaviotas se me va la vida
+
+Siempre volveré hacia las olas y hacia la marea
+Y si el mundo se acaba, quiero el mar por última vez
+Entre el mar y la playa se me va la vida
+Siempre volveré hacia el mar y hacia la playa
+
+Cuando veo la playa pienso en el faro
+Canto con la marea mientras sueño con la avenida
+
+Siempre volveré hacia las olas y hacia la marea
+Y si el mundo se acaba, quiero el mar por última vez
+Entre el mar y la playa se me va la vida
+Siempre volveré hacia el mar y hacia la playa

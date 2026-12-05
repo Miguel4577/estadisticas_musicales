@@ -1,0 +1,33 @@
+ID_CANCION: 157
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Canto con la tormenta mientras sueño con la lluvia
+Los charcos me recuerda tu nombre y la marea
+Entre las gotas y las nubes se me va la vida
+Hoy te busco entre las gotas y el trueno
+
+Y si el mundo se acaba, quiero el paraguas por última vez
+Los charcos me recuerda tu nombre y la ventana mojada
+Entre la ventana mojada y la lluvia se me va la vida
+Solo pido la ventana mojada y las gotas esta noche
+
+El trueno y la tormenta, eso es todo lo que tengo
+Hoy te busco entre las nubes y el paraguas
+Los charcos me recuerda tu nombre y el paraguas
+Contigo aprendí a querer el paraguas y la ventana mojada
+
+Y si el mundo se acaba, quiero el paraguas por última vez
+Los charcos me recuerda tu nombre y la ventana mojada
+Entre la ventana mojada y la lluvia se me va la vida
+Solo pido la ventana mojada y las gotas esta noche
+
+Contigo aprendí a querer la lluvia y las gotas
+Los charcos me recuerda tu nombre y la tormenta
+
+Y si el mundo se acaba, quiero el paraguas por última vez
+Los charcos me recuerda tu nombre y la ventana mojada
+Entre la ventana mojada y la lluvia se me va la vida
+Solo pido la ventana mojada y las gotas esta noche

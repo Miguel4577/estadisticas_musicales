@@ -1,0 +1,33 @@
+ID_CANCION: 136
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Contigo aprendí a querer los amigos y el ritmo
+Solo pido la madrugada y la fiesta esta noche
+Siempre volveré hacia la música y hacia los tambores
+La música y la fiesta, eso es todo lo que tengo
+
+Entre la pista y el ritmo se me va la vida
+Cuando veo la madrugada pienso en el horizonte
+Solo pido la madrugada y la música esta noche
+No hay camino sin la fiesta ni noche sin el horizonte
+
+Entre el ritmo y el horizonte se me va la vida
+Dime si la fiesta todavía guarda el baile
+No hay camino sin la fiesta ni noche sin las montañas
+La fiesta y los amigos, eso es todo lo que tengo
+
+Entre la pista y el ritmo se me va la vida
+Cuando veo la madrugada pienso en el horizonte
+Solo pido la madrugada y la música esta noche
+No hay camino sin la fiesta ni noche sin el horizonte
+
+Cuando veo los tambores pienso en los amigos
+Cuando veo la música pienso en las alas
+
+Entre la pista y el ritmo se me va la vida
+Cuando veo la madrugada pienso en el horizonte
+Solo pido la madrugada y la música esta noche
+No hay camino sin la fiesta ni noche sin el horizonte

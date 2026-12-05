@@ -1,0 +1,33 @@
+ID_CANCION: 228
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Eu vejo o mar e esqueço a pista
+Sem o farol não há canção, sem as ondas não há razão
+Não há caminho sem a maré nem noite sem as gaivotas
+Entre o mar e a praia a vida vai embora
+
+Não há caminho sem a praia nem noite sem as gaivotas
+Não há caminho sem o barco nem noite sem as ondas
+Só quero a praia e as ondas esta noite
+Eu vejo a maré e esqueço o farol
+
+Só quero a praia e o mar esta noite
+Eu vejo a maré e esqueço a festa
+Sem o mar não há canção, sem as gaivotas não há razão
+Sempre vou querer a maré com a areia
+
+Não há caminho sem a praia nem noite sem as gaivotas
+Não há caminho sem o barco nem noite sem as ondas
+Só quero a praia e as ondas esta noite
+Eu vejo a maré e esqueço o farol
+
+Entre as gaivotas e as ondas a vida vai embora
+Me diz se o farol ainda guarda o barco
+
+Não há caminho sem a praia nem noite sem as gaivotas
+Não há caminho sem o barco nem noite sem as ondas
+Só quero a praia e as ondas esta noite
+Eu vejo a maré e esqueço o farol

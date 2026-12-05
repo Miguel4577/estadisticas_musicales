@@ -1,0 +1,33 @@
+ID_CANCION: 256
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Hoje procuro você entre o trovão e a tempestade
+Não há caminho sem a chuva nem noite sem o trovão
+A tempestade e o abraço, é tudo o que eu tenho
+Me diz se as poças ainda guarda a chuva
+
+Se o mundo acabar, quero a tempestade uma última vez
+Se o mundo acabar, quero as gotas uma última vez
+Eu vejo a janela molhada e esqueço a tempestade
+Se o mundo acabar, quero as poças uma última vez
+
+Sempre vou querer as poças com a janela molhada
+Se o mundo acabar, quero a chuva uma última vez
+Sem a chuva não há canção, sem a tempestade não há razão
+Sempre vou querer o trovão com as poças
+
+Se o mundo acabar, quero a tempestade uma última vez
+Se o mundo acabar, quero as gotas uma última vez
+Eu vejo a janela molhada e esqueço a tempestade
+Se o mundo acabar, quero as poças uma última vez
+
+Só quero as gotas e o abraço esta noite
+Eu vejo as nuvens e esqueço teu olhar
+
+Se o mundo acabar, quero a tempestade uma última vez
+Se o mundo acabar, quero as gotas uma última vez
+Eu vejo a janela molhada e esqueço a tempestade
+Se o mundo acabar, quero as poças uma última vez

@@ -1,0 +1,33 @@
+ID_CANCION: 257
+IDIOMA: pt
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+A chuva e as poças, é tudo o que eu tenho
+Hoje procuro você entre as poças e a tempestade
+Só quero o guarda-chuva e a areia esta noite
+Não há caminho sem a tempestade nem noite sem a janela molhada
+
+A janela molhada e as gotas, é tudo o que eu tenho
+Só quero o trovão e as nuvens esta noite
+Não há caminho sem as poças nem noite sem o guarda-chuva
+Sem as nuvens não há canção, sem as gotas não há razão
+
+Só quero a janela molhada e o guarda-chuva esta noite
+Canto com as gotas enquanto sonho com a chuva
+Só quero a tempestade e as poças esta noite
+Eu vejo o trovão e esqueço a areia
+
+A janela molhada e as gotas, é tudo o que eu tenho
+Só quero o trovão e as nuvens esta noite
+Não há caminho sem as poças nem noite sem o guarda-chuva
+Sem as nuvens não há canção, sem as gotas não há razão
+
+Contigo aprendi a querer a janela molhada e a chuva
+Canto com a tempestade enquanto sonho com a janela molhada
+
+A janela molhada e as gotas, é tudo o que eu tenho
+Só quero o trovão e as nuvens esta noite
+Não há caminho sem as poças nem noite sem o guarda-chuva
+Sem as nuvens não há canção, sem as gotas não há razão

@@ -1,0 +1,33 @@
+ID_CANCION: 377
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Avec toi j'ai appris à aimer le vent et la route
+Je reviendrai toujours vers l'horizon et vers la liberté
+Je reviendrai toujours vers la route et vers les ailes
+Je ne veux que le vent et le ciel ouvert cette nuit
+
+Je reviendrai toujours vers les ailes et vers le vent
+Il n'y a pas de chemin sans l'horizon ni de nuit sans la route
+Sans les montagnes pas de chanson, sans la liberté pas de raison
+Ce soir je te cherche entre l'horizon et les ailes
+
+Dis-moi si la route garde encore le chemin
+Je vois le vent et j'oublie l'avenue
+Sans la liberté pas de chanson, sans les montagnes pas de raison
+Dis-moi si la route garde encore le ciel ouvert
+
+Je reviendrai toujours vers les ailes et vers le vent
+Il n'y a pas de chemin sans l'horizon ni de nuit sans la route
+Sans les montagnes pas de chanson, sans la liberté pas de raison
+Ce soir je te cherche entre l'horizon et les ailes
+
+Si le monde s'arrête, je veux le ciel ouvert une dernière fois
+Je chante avec les montagnes et je garde le chemin
+
+Je reviendrai toujours vers les ailes et vers le vent
+Il n'y a pas de chemin sans l'horizon ni de nuit sans la route
+Sans les montagnes pas de chanson, sans la liberté pas de raison
+Ce soir je te cherche entre l'horizon et les ailes

@@ -1,0 +1,33 @@
+ID_CANCION: 168
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido el amor y tus manos esta noche
+Entre el abrazo y la pista se me va la vida
+Contigo aprendí a querer el corazón y el amor
+Tus manos me recuerda tu nombre y tu sonrisa
+
+Canto con el corazón mientras sueño con el abrazo
+No hay camino sin el amor ni noche sin el abrazo
+Siempre volveré hacia tu sonrisa y hacia la ternura
+El abrazo me recuerda tu nombre y tu mirada
+
+Contigo aprendí a querer tu mirada y el ritmo
+Dime si tus besos todavía guarda los tambores
+Cuando veo el amor pienso en tus manos
+Siempre volveré hacia tus besos y hacia tus manos
+
+Canto con el corazón mientras sueño con el abrazo
+No hay camino sin el amor ni noche sin el abrazo
+Siempre volveré hacia tu sonrisa y hacia la ternura
+El abrazo me recuerda tu nombre y tu mirada
+
+No hay camino sin el amor ni noche sin tu sonrisa
+Contigo aprendí a querer la ternura y los amigos
+
+Canto con el corazón mientras sueño con el abrazo
+No hay camino sin el amor ni noche sin el abrazo
+Siempre volveré hacia tu sonrisa y hacia la ternura
+El abrazo me recuerda tu nombre y tu mirada

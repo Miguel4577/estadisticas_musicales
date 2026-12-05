@@ -1,0 +1,33 @@
+ID_CANCION: 60
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Il n'y a pas de chemin sans le ciel ouvert ni de nuit sans la route
+Avec toi j'ai appris à aimer les montagnes et la liberté
+Je chante avec les montagnes et je garde le chemin
+La route et les ailes, c'est tout ce que j'ai
+
+Entre l'horizon et les vieilles photos ma vie s'en va
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le vent
+Dis-moi si l'horizon garde encore le chemin
+Je reviendrai toujours vers les montagnes et vers le ciel ouvert
+
+Le ciel ouvert et les montagnes, c'est tout ce que j'ai
+Les montagnes et la route, c'est tout ce que j'ai
+Sans l'horizon pas de chanson, sans le chemin pas de raison
+Si le monde s'arrête, je veux le chemin une dernière fois
+
+Entre l'horizon et les vieilles photos ma vie s'en va
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le vent
+Dis-moi si l'horizon garde encore le chemin
+Je reviendrai toujours vers les montagnes et vers le ciel ouvert
+
+Avec toi j'ai appris à aimer les montagnes et la liberté
+Sans le chemin pas de chanson, sans l'enfance pas de raison
+
+Entre l'horizon et les vieilles photos ma vie s'en va
+Il n'y a pas de chemin sans les montagnes ni de nuit sans le vent
+Dis-moi si l'horizon garde encore le chemin
+Je reviendrai toujours vers les montagnes et vers le ciel ouvert

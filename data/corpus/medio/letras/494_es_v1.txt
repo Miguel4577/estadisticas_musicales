@@ -1,0 +1,33 @@
+ID_CANCION: 494
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Tu recuerdo y la soledad, eso es todo lo que tengo
+El vacío me recuerda tu nombre y las lágrimas
+Contigo aprendí a querer las lágrimas y tu ausencia
+Las lágrimas y el vacío, eso es todo lo que tengo
+
+No hay camino sin la herida ni noche sin el olvido
+Dime si tu ausencia todavía guarda el vacío
+Hoy te busco entre tu ausencia y la herida
+Canto con el vacío mientras sueño con el olvido
+
+Contigo aprendí a querer la soledad y el vacío
+Cuando veo tu recuerdo pienso en tu ausencia
+Cuando veo las lágrimas pienso en tu recuerdo
+Hoy te busco entre las lágrimas y la herida
+
+No hay camino sin la herida ni noche sin el olvido
+Dime si tu ausencia todavía guarda el vacío
+Hoy te busco entre tu ausencia y la herida
+Canto con el vacío mientras sueño con el olvido
+
+No hay camino sin el vacío ni noche sin tu ausencia
+Contigo aprendí a querer la soledad y el olvido
+
+No hay camino sin la herida ni noche sin el olvido
+Dime si tu ausencia todavía guarda el vacío
+Hoy te busco entre tu ausencia y la herida
+Canto con el vacío mientras sueño con el olvido

@@ -1,0 +1,33 @@
+ID_CANCION: 259
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+El pueblo me recuerda tu nombre y el tiempo
+Dime si la vieja casa todavía guarda la abuela
+Contigo aprendí a querer la infancia y los años idos
+Entre los años idos y la infancia se me va la vida
+
+No hay camino sin la infancia ni noche sin el ayer
+Solo pido el tiempo y las fotos viejas esta noche
+Cuando veo los años idos pienso en la infancia
+Cuando veo el tiempo pienso en la pista
+
+Solo pido el pueblo y la abuela esta noche
+Canto con el tiempo mientras sueño con la infancia
+Y si el mundo se acaba, quiero el tiempo por última vez
+Los años idos y la abuela, eso es todo lo que tengo
+
+No hay camino sin la infancia ni noche sin el ayer
+Solo pido el tiempo y las fotos viejas esta noche
+Cuando veo los años idos pienso en la infancia
+Cuando veo el tiempo pienso en la pista
+
+Y si el mundo se acaba, quiero el pueblo por última vez
+Dime si el tiempo todavía guarda la pista
+
+No hay camino sin la infancia ni noche sin el ayer
+Solo pido el tiempo y las fotos viejas esta noche
+Cuando veo los años idos pienso en la infancia
+Cuando veo el tiempo pienso en la pista

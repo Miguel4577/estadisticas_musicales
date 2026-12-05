@@ -1,0 +1,33 @@
+ID_CANCION: 284
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Je vois la solitude et j'oublie l'adieu
+Ce soir je te cherche entre la promesse brisée et la vieille maison
+Je reviendrai toujours vers la promesse brisée et vers les larmes
+Ce soir je te cherche entre ton absence et la solitude
+
+Avec toi j'ai appris à aimer le vide et la solitude
+Ce soir je te cherche entre le vide et la blessure
+Entre les larmes et la vieille maison ma vie s'en va
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans ton souvenir
+
+Je vois les larmes et j'oublie l'adieu
+Je chante avec ton absence et je garde le vide
+Dis-moi si la blessure garde encore ton absence
+Avec toi j'ai appris à aimer le vide et le village
+
+Avec toi j'ai appris à aimer le vide et la solitude
+Ce soir je te cherche entre le vide et la blessure
+Entre les larmes et la vieille maison ma vie s'en va
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans ton souvenir
+
+Entre le vide et les larmes ma vie s'en va
+Avec toi j'ai appris à aimer l'adieu et la solitude
+
+Avec toi j'ai appris à aimer le vide et la solitude
+Ce soir je te cherche entre le vide et la blessure
+Entre les larmes et la vieille maison ma vie s'en va
+Il n'y a pas de chemin sans la promesse brisée ni de nuit sans ton souvenir

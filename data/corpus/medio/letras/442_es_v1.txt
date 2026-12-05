@@ -1,0 +1,33 @@
+ID_CANCION: 442
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+No hay camino sin la marea ni noche sin el tiempo
+Dime si la marea todavía guarda la infancia
+No hay camino sin el mar ni noche sin el barco
+Contigo aprendí a querer el mar y el barco
+
+Hoy te busco entre las gaviotas y el pueblo
+El faro me recuerda tu nombre y la playa
+Hoy te busco entre la marea y el faro
+Siempre volveré hacia la playa y hacia las olas
+
+Siempre volveré hacia el faro y hacia el mar
+Entre la playa y el barco se me va la vida
+La arena y el mar, eso es todo lo que tengo
+Cuando veo el barco pienso en la arena
+
+Hoy te busco entre las gaviotas y el pueblo
+El faro me recuerda tu nombre y la playa
+Hoy te busco entre la marea y el faro
+Siempre volveré hacia la playa y hacia las olas
+
+Solo pido las gaviotas y la playa esta noche
+Dime si la marea todavía guarda el mar
+
+Hoy te busco entre las gaviotas y el pueblo
+El faro me recuerda tu nombre y la playa
+Hoy te busco entre la marea y el faro
+Siempre volveré hacia la playa y hacia las olas

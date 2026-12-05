@@ -1,0 +1,33 @@
+ID_CANCION: 10
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre tu mirada y el amor se me va la vida
+Entre tu sonrisa y el corazón se me va la vida
+Siempre volveré hacia la ternura y hacia tus manos
+Canto con tus manos mientras sueño con la ternura
+
+Hoy te busco entre tus besos y tu sonrisa
+Siempre volveré hacia el abrazo y hacia la ternura
+Y si el mundo se acaba, quiero la ternura por última vez
+Entre el amor y tus manos se me va la vida
+
+Entre tus manos y el ayer se me va la vida
+Y si el mundo se acaba, quiero tu sonrisa por última vez
+Solo pido el amor y tu sonrisa esta noche
+Solo pido el amor y tu sonrisa esta noche
+
+Hoy te busco entre tus besos y tu sonrisa
+Siempre volveré hacia el abrazo y hacia la ternura
+Y si el mundo se acaba, quiero la ternura por última vez
+Entre el amor y tus manos se me va la vida
+
+Tu sonrisa y tus manos, eso es todo lo que tengo
+No hay camino sin el corazón ni noche sin tus besos
+
+Hoy te busco entre tus besos y tu sonrisa
+Siempre volveré hacia el abrazo y hacia la ternura
+Y si el mundo se acaba, quiero la ternura por última vez
+Entre el amor y tus manos se me va la vida

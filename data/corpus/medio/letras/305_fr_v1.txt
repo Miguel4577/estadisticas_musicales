@@ -1,0 +1,33 @@
+ID_CANCION: 305
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Ce soir je te cherche entre les années passées et le tonnerre
+Ce soir je te cherche entre la grand-mère et le temps
+Je ne veux que la grand-mère et les années passées cette nuit
+Ce soir je te cherche entre les vieilles photos et les années passées
+
+Ce soir je te cherche entre la grand-mère et la vieille maison
+Je vois les vieilles photos et j'oublie le village
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je vois les vieilles photos et j'oublie la grand-mère
+
+Je vois les années passées et j'oublie les gouttes
+Dis-moi si l'hier garde encore le village
+Si le monde s'arrête, je veux le village une dernière fois
+Dis-moi si les vieilles photos garde encore la vieille maison
+
+Ce soir je te cherche entre la grand-mère et la vieille maison
+Je vois les vieilles photos et j'oublie le village
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je vois les vieilles photos et j'oublie la grand-mère
+
+Ce soir je te cherche entre les vieilles photos et la vieille maison
+Je vois la grand-mère et j'oublie les gouttes
+
+Ce soir je te cherche entre la grand-mère et la vieille maison
+Je vois les vieilles photos et j'oublie le village
+Si le monde s'arrête, je veux la grand-mère une dernière fois
+Je vois les vieilles photos et j'oublie la grand-mère

@@ -1,0 +1,33 @@
+ID_CANCION: 456
+IDIOMA: en
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+The ship and the lighthouse, that's all I have
+The sea reminds me of your name and the tenderness
+When I see the beach I think of your eyes
+When I see the sea I think of the seagulls
+
+There is no road without the beach and no night without the seagulls
+I sing with the lighthouse while I dream of the waves
+You taught me to love the seagulls and the sea
+Tell me if the tide still keeps the beach
+
+If the world ends, let it be with the sea one last time
+You taught me to love the sand and the beach
+I only ask for the waves and the seagulls tonight
+There is no road without the ship and no night without the tide
+
+There is no road without the beach and no night without the seagulls
+I sing with the lighthouse while I dream of the waves
+You taught me to love the seagulls and the sea
+Tell me if the tide still keeps the beach
+
+I only ask for the tide and the embrace tonight
+Tonight I'm looking for you between the waves and the lighthouse
+
+There is no road without the beach and no night without the seagulls
+I sing with the lighthouse while I dream of the waves
+You taught me to love the seagulls and the sea
+Tell me if the tide still keeps the beach

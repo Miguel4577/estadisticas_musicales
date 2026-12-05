@@ -1,0 +1,33 @@
+ID_CANCION: 346
+IDIOMA: es
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Solo pido la playa y las gaviotas esta noche
+Hoy te busco entre el faro y los tambores
+Canto con la playa mientras sueño con la arena
+Siempre volveré hacia el mar y hacia el faro
+
+Cuando veo el mar pienso en el faro
+No hay camino sin la playa ni noche sin el mar
+La arena me recuerda tu nombre y el barco
+Cuando veo la marea pienso en la madrugada
+
+Solo pido el faro y la arena esta noche
+Solo pido las olas y el barco esta noche
+Solo pido el mar y la playa esta noche
+Cuando veo la arena pienso en la playa
+
+Cuando veo el mar pienso en el faro
+No hay camino sin la playa ni noche sin el mar
+La arena me recuerda tu nombre y el barco
+Cuando veo la marea pienso en la madrugada
+
+Contigo aprendí a querer la marea y los tambores
+Entre la marea y el barco se me va la vida
+
+Cuando veo el mar pienso en el faro
+No hay camino sin la playa ni noche sin el mar
+La arena me recuerda tu nombre y el barco
+Cuando veo la marea pienso en la madrugada

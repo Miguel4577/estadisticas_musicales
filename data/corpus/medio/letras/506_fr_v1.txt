@@ -1,0 +1,33 @@
+ID_CANCION: 506
+IDIOMA: fr
+VERSION: v1
+FUENTE: generador sintetico
+LICENCIA: sintetica
+---
+Entre le phare et le sable ma vie s'en va
+Si le monde s'arrête, je veux les mouettes une dernière fois
+Sans le bateau pas de chanson, sans les vagues pas de raison
+Je ne veux que le sable et les mouettes cette nuit
+
+Je chante avec la marée et je garde la plage
+Ce soir je te cherche entre le sable et le chemin
+Avec toi j'ai appris à aimer la marée et la plage
+Dis-moi si le bateau garde encore les mouettes
+
+La marée et les mouettes, c'est tout ce que j'ai
+Ce soir je te cherche entre la marée et le phare
+Dis-moi si la marée garde encore la mer
+Ce soir je te cherche entre les mouettes et la marée
+
+Je chante avec la marée et je garde la plage
+Ce soir je te cherche entre le sable et le chemin
+Avec toi j'ai appris à aimer la marée et la plage
+Dis-moi si le bateau garde encore les mouettes
+
+Avec toi j'ai appris à aimer la mer et la marée
+Dis-moi si la plage garde encore le vent
+
+Je chante avec la marée et je garde la plage
+Ce soir je te cherche entre le sable et le chemin
+Avec toi j'ai appris à aimer la marée et la plage
+Dis-moi si le bateau garde encore les mouettes
