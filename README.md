@@ -3,22 +3,6 @@
 Base de datos PostgreSQL con **pgvector** para estadísticas y búsqueda musical: consultas SQL clásicas,
 búsqueda semántica en letras, búsqueda de portadas por texto/imagen (CLIP), canciones con audio similar (CLAP),
 recomendaciones y un RAG que **guarda la trazabilidad completa** (consulta → vector → resultado → respuesta → contexto → evaluación).
-
-## Qué se probó y qué no (léelo primero)
-
-| Componente | Estado |
-|---|---|
-| Esquema, restricciones, 12 triggers, funciones y procedimientos | **Probado**: 57 pruebas automáticas en PostgreSQL 16 + pgvector 0.6.0 |
-| Ingesta, chunking, búsquedas, router, RAG con plantilla, evaluación, recomendación | **Probado** con el backend sintético (corpus `tiny` y `medio`) |
-| `db/consultas_musicales.sql` (20 consultas) | **Probado**: se ejecuta sin errores sobre el corpus `medio` |
-| Embeddings **reales** (MiniLM, CLIP, CLAP) | **No probado**: el entorno de desarrollo no podía descargar modelos. El código está escrito, pero la primera ejecución real es tuya |
-| Respuestas con **Gemini** y el **agente** (`agent`) | **No probado** (requiere clave y red) |
-| `Dockerfile` y `docker-compose.yml` | **No probados** (no había Docker); el YAML se validó sintácticamente |
-| Neon | **No probado**; el esquema usa solo funciones estándar de PostgreSQL 15+ y pgvector 0.5+ |
-
-El backend sintético (`EMBEDDING_BACKEND=sintetico`) prueba la **lógica**, no la **calidad semántica**: sus resultados
-(p. ej. precisión@5 ≈ 0,93 en `medio`) no predicen los de los modelos reales. Para eso está el experimento de chunking (abajo).
-
 ## Arquitectura
 
 ```
