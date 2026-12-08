@@ -31,6 +31,11 @@ class PlantillaSinLLM:
                 lineas.append(f"{r.posicion}. {r.titulo} — {r.artistas or 'artista desconocido'}{sim}{extra}")
         return "\n".join(lineas)
 
+def _texto(contenido) -> str:
+    """Gemini puede devolver un str o una lista de bloques [{'type': 'text', 'text': ...}]."""
+    if isinstance(contenido, str):
+        return contenido
+    return "".join(b.get("text", "") if isinstance(b, dict) else str(b) for b in contenido)
 
 class GeminiLLM:
     def __init__(self, cfg: Config):
@@ -46,7 +51,7 @@ class GeminiLLM:
             "pregunta y de forma breve. Si el contexto no alcanza para responder, dilo.\n\n"
             f"Contexto:\n{contexto}\n\nPregunta: {pregunta}\nRespuesta:"
         )
-        return str(self._llm.invoke(prompt).content).strip()
+        return _texto(self._llm.invoke(prompt).content).strip()
 
 
 def construir_contexto(resultados: list[Resultado], max_chars: int = 400) -> str:

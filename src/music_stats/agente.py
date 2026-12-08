@@ -3,6 +3,7 @@
 El router de reglas resuelve los casos claros; el agente decide qué herramientas combinar en los demás.
 Requiere: GEMINI_API_KEY, langgraph y langchain-google-genai (requirements-ml.txt).
 """
+from .rag import _texto
 from __future__ import annotations
 
 import json
@@ -79,4 +80,4 @@ def crear_agente(conn, emb: Embedders, cfg: Config | None = None):
 
 def preguntar_al_agente(agente, pregunta: str, limite_recursion: int = 8) -> str:
     estado = agente.invoke({"messages": [("user", pregunta)]}, {"recursion_limit": limite_recursion})
-    return str(estado["messages"][-1].content)
+    return _texto(estado["messages"][-1].content)
