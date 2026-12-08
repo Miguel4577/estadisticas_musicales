@@ -17,6 +17,9 @@ RUN pip install --no-cache-dir -r requirements.txt \
          pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-ml.txt; \
        fi
 
+COPY requirements-web.txt ./
+RUN pip install --no-cache-dir -r requirements-web.txt
+
 COPY src ./src
 COPY db ./db
 COPY scripts ./scripts

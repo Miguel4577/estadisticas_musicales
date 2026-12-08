@@ -20,9 +20,12 @@ services:
       args:
         INSTALAR_ML: "true"      # "false" = solo backend sintético (imagen mucho más liviana)
     env_file: .env
+    ports:
+      - "8501:8501"
     volumes:
       - ./data:/app/data               # corpus generado y resultados de experimentos
-      - modelos:/models                # caché de modelos de Hugging Face (se descargan una sola vez)
+      - ./app:/app/app                 # código de la interfaz web
+      - modelos:/models                # caché de modelos de Hugging Face
 
   db-local:
     profiles: ["local"]
